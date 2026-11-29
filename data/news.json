@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-29T04:27:04.778381+00:00",
-  "count": 79,
+  "generated_at": "2026-11-29T14:42:23.897777+00:00",
+  "count": 78,
   "theme_counts": {
-    "moveis": 38,
-    "fibra": 12,
+    "moveis": 37,
+    "fibra": 13,
     "antenas": 2,
     "iot": 2,
     "satelite": 25,
     "radar_militar": 8,
     "radiocom": 0,
     "tv": 1,
-    "geral": 13
+    "geral": 12
   },
   "country_counts": {
     "br": 1,
     "ru": 0,
     "il": 0,
     "in": 3,
-    "jp": 5,
+    "jp": 4,
     "kr": 3,
     "cn": 8
   },
@@ -60,7 +60,7 @@
     },
     {
       "source": "The Fast Mode",
-      "status": "ok (0 itens)",
+      "status": "ERRO: HTTP Error 415: Unsupported Media Type",
       "kept": 0
     },
     {
@@ -106,7 +106,7 @@
     {
       "source": "IEEE Spectrum (Telecom)",
       "status": "ok (30 itens)",
-      "kept": 8
+      "kept": 7
     },
     {
       "source": "Ericsson Blog",
@@ -201,6 +201,20 @@
   ],
   "items": [
     {
+      "title": "Telco Play launches standalone 5G network in Poland",
+      "link": "https://www.datacenterdynamics.com/en/news/telco-play-launches-standalone-5g-network-in-poland/",
+      "summary": "The network is now operational in the Polish cities of Warsaw, Białystok, and Łódź",
+      "source": "DataCenterDynamics",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 49,
+      "date": "2026-11-29T12:00:43+00:00",
+      "ts": 1795953643.0
+    },
+    {
       "title": "Huawei’s AI Challenge: Semiconductor Manufacturing Barriers to Competing With Nvidia Without TSMC or ASML",
       "link": "https://techblog.comsoc.org/2026/11/28/huaweis-ai-challenge-semiconductor-manufacturing-barriers-to-competing-with-nvidia-without-tsmc-or-asml/",
       "summary": "Disclaimer: ChatGPT was used extensively to assist with topic development, research, technical analysis, and drafting of this article. The author reviewed, edited, and fact-checked the material and is solely responsible for its accuracy and conclusions. The drafting process also required the author to repeatedly...",
@@ -243,20 +257,6 @@
       "relevance": 51,
       "date": "2026-11-27T15:48:48+00:00",
       "ts": 1795794528.0
-    },
-    {
-      "title": "du deploys 5G+ network at Dubai International Airport",
-      "link": "https://www.datacenterdynamics.com/en/news/du-deploys-5g-network-at-dubai-international-airport/",
-      "summary": "Connectivity boost for one of the world's busiest airports",
-      "source": "DataCenterDynamics",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 46,
-      "date": "2026-11-27T13:50:45+00:00",
-      "ts": 1795787445.0
     },
     {
       "title": "South Korea wraps up nationwide 5G SA deployment, eyes tiered service plans",
@@ -1076,6 +1076,20 @@
       "ts": 1794567602.0
     },
     {
+      "title": "What Will It Take to Lay Fiber-Optic Cables Across the Arctic?",
+      "link": "https://spectrum.ieee.org/undersea-cables-arctic-european-commission",
+      "summary": "Europe is eyeing the Arctic for a new data pipeline. A European telecommunications strategy plan, released last month, announced intentions to build an “Arctic cable hub”—which would start by connecting Greenland to mainland Europe via undersea fiber-optic cables. Future fiber cables could extend the high-speed data...",
+      "source": "IEEE Spectrum (Telecom)",
+      "themes": [
+        "fibra"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 22,
+      "date": "2026-11-12T17:06:44+00:00",
+      "ts": 1794503204.0
+    },
+    {
       "title": "one6G supports TU Berlin workshop on new waveforms, integrated sensing and connected agents",
       "link": "https://one6g.org/one6g-supports-tu-berlin-workshop-on-new-waveforms-integrated-sensing-and-connected-agents/",
       "summary": "On November 11, 2026, the Communications and Information Theory Chair (CommIT) at TU Berlin hosted the workshop “6G and Beyond: New Waveforms, Integrated Sensing, and Connected Agents”. The workshop was technically supported by one6G, and one6G WG3 […] The post one6G supports TU Berlin workshop on new waveforms,...",
@@ -1165,36 +1179,6 @@
       "relevance": 53,
       "date": "2026-10-16T09:16:40+00:00",
       "ts": 1792142200.0
-    },
-    {
-      "title": "Sceye Flies Floating Cell Tower to Japan to Set Up Test 4G Network",
-      "link": "https://spectrum.ieee.org/high-altitude-platform-station",
-      "summary": "Providing wireless connectivity from the sky has been the dream of a number of commercial ventures like the shuttered Google Project Loon . Now, Japanese telecom giant SoftBank has moved a step closer to selling phone service from the sky. In a partnership with an American aerospace startup, the pair recently sent a...",
-      "source": "IEEE Spectrum (Telecom)",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [
-        "jp"
-      ],
-      "relevance": 58,
-      "date": "2026-10-15T14:02:56+00:00",
-      "ts": 1792072976.0
-    },
-    {
-      "title": "Compact Analog Signal Generators for Fast RF Testing",
-      "link": "https://content.knowledgehub.wiley.com/fast-rf-device-testing-with-analog-sources-a-practical-guide-to-amplifier-and-receiver-characterization/",
-      "summary": "This White Paper shows RF and microwave engineers and technicians how compact analog signal generators support core amplifier and receiver test tasks, from gain and distortion measurements to blocker rejection, power calibration, and local oscillator substitution. What you will learn about: How to measure amplifier...",
-      "source": "IEEE Spectrum (Telecom)",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 29,
-      "date": "2026-10-15T10:00:04+00:00",
-      "ts": 1792058404.0
     },
     {
       "title": "GeoLinks, Intracom Telecom expand licensed mmWave FWA partnership",
