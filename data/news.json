@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T14:42:23.897777+00:00",
-  "count": 78,
+  "generated_at": "2026-11-29T23:27:37.441881+00:00",
+  "count": 77,
   "theme_counts": {
-    "moveis": 37,
-    "fibra": 13,
-    "antenas": 2,
+    "moveis": 38,
+    "fibra": 12,
+    "antenas": 3,
     "iot": 2,
     "satelite": 25,
-    "radar_militar": 8,
+    "radar_militar": 9,
     "radiocom": 0,
     "tv": 1,
     "geral": 12
@@ -18,10 +18,10 @@
     "il": 0,
     "in": 3,
     "jp": 4,
-    "kr": 3,
-    "cn": 8
+    "kr": 4,
+    "cn": 9
   },
-  "research_count": 1,
+  "research_count": 2,
   "sources": [
     {
       "source": "Light Reading",
@@ -60,7 +60,7 @@
     },
     {
       "source": "The Fast Mode",
-      "status": "ERRO: HTTP Error 415: Unsupported Media Type",
+      "status": "ok (0 itens)",
       "kept": 0
     },
     {
@@ -191,7 +191,7 @@
     {
       "source": "SatNews",
       "status": "ok (10 itens)",
-      "kept": 1
+      "kept": 0
     },
     {
       "source": "European Spaceflight",
@@ -200,6 +200,57 @@
     }
   ],
   "items": [
+    {
+      "title": "Leading 6G Companies and Countries: The Vendors, Chipmakers, Operators and Nations Shaping 6G",
+      "link": "https://tecknexus.com/leading-6g-companies/",
+      "summary": "Who is leading 6G? TeckNexus profiles the companies and countries shaping 6G: network vendors Ericsson, Nokia, Samsung, Huawei and ZTE; chip and compute companies Qualcomm, MediaTek and Nvidia; test specialists; operators including Verizon, T-Mobile, SK Telecom, KT, NTT DOCOMO and China Mobile; and national programmes...",
+      "source": "TeckNexus",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [
+        "jp",
+        "kr",
+        "cn"
+      ],
+      "relevance": 70,
+      "date": "2026-11-29T15:05:30+00:00",
+      "ts": 1795964730.0
+    },
+    {
+      "title": "6G Technologies: AI-Native Networks, Integrated Sensing, Giant MIMO, NTN and the Building Blocks of 6G",
+      "link": "https://tecknexus.com/6g-technologies/",
+      "summary": "What technologies will 6G use? TeckNexus explains the building blocks of 6G: the new 6G radio, AI-native networks and AI-RAN, integrated sensing and communication, giant MIMO for upper mid-band spectrum, non-terrestrial networks, energy efficiency, quantum-safe security, network exposure and the longer-term research...",
+      "source": "TeckNexus",
+      "themes": [
+        "moveis",
+        "antenas",
+        "satelite",
+        "radar_militar"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 72,
+      "date": "2026-11-29T15:00:04+00:00",
+      "ts": 1795964404.0
+    },
+    {
+      "title": "6G vs 5G vs 5G-Advanced: Key Differences in Speed, Latency, Spectrum and Architecture",
+      "link": "https://tecknexus.com/6g-vs-5g/",
+      "summary": "What is the difference between 6G and 5G? TeckNexus compares 6G, 5G and 5G-Advanced side by side: ITU speed, latency and reliability targets, the move from three to six usage scenarios, upper mid-band spectrum and 400 MHz channels, standalone architecture and migration, AI-native design, integrated sensing, satellite,...",
+      "source": "TeckNexus",
+      "themes": [
+        "moveis",
+        "satelite",
+        "radar_militar"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 70,
+      "date": "2026-11-29T14:42:53+00:00",
+      "ts": 1795963373.0
+    },
     {
       "title": "Telco Play launches standalone 5G network in Poland",
       "link": "https://www.datacenterdynamics.com/en/news/telco-play-launches-standalone-5g-network-in-poland/",
@@ -683,21 +734,6 @@
       "ts": 1795537480.0
     },
     {
-      "title": "Ericsson Tactical 5G at Atlas 26: Counter-Drone Defence Moves From Cables to Wireless",
-      "link": "https://tecknexus.com/ericsson-tactical-5g-counter-drone-atlas-26/",
-      "summary": "At Spain's Atlas 26 exercise, an Ericsson tactical 5G network running on its Ultra Compact Core wirelessly connected counter-drone and air-defence sensors, radars, command posts and effectors over military-exclusive spectrum, replacing fixed cabling. TeckNexus explains how the network was built, how it complements 5G...",
-      "source": "TeckNexus",
-      "themes": [
-        "moveis",
-        "radar_militar"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 60,
-      "date": "2026-11-24T14:49:08+00:00",
-      "ts": 1795531748.0
-    },
-    {
       "title": "AT&T calls HFC 'old-fashioned' as legal slugfest with Spectrum continues",
       "link": "https://www.lightreading.com/broadband/at-t-calls-hfc-old-fashioned-as-legal-slugfest-with-spectrum-continues",
       "summary": "AT&T is labeling Charter's HFC network 'old-fashioned copper' in its latest court filing, part of an escalating legal battle over cable's use of 'fiber-powered' marketing that AT&T claims misleads broadband customers.",
@@ -783,20 +819,6 @@
       "ts": 1795469305.0
     },
     {
-      "title": "United States Finalizes 20 Agenda Item Positions Ahead of WRC-27 Spectrum Negotiations",
-      "link": "https://satnews.com/2026/11/23/united-states-finalizes-20-agenda-item-positions-ahead-of-wrc-27-spectrum-negotiations/",
-      "summary": "Aiming to avoid the delayed interagency preparation that hindered its diplomacy during the previous global spectrum cycle, the United States has finalized and submitted positions for 20 agenda items ahead […]",
-      "source": "SatNews",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 40,
-      "date": "2026-11-23T18:03:05+00:00",
-      "ts": 1795456985.0
-    },
-    {
       "title": "Eutelsat Wins $60 Million US Space Force Contract",
       "link": "https://europeanspaceflight.com/eutelsat-wins-60-million-us-space-force-contract/",
       "summary": "The US arm of European satellite operator Eutelsat has secured a two-year contract worth more than $60 million to provide satellite communications services to the US armed forces. Announced on 17 November, the contract covers the provision of satellite connectivity through Eutelsat’s OneWeb low Earth orbit...",
@@ -809,21 +831,6 @@
       "relevance": 47,
       "date": "2026-11-23T15:02:19+00:00",
       "ts": 1795446139.0
-    },
-    {
-      "title": "Telecom and Tech M&A Tracker: 2026 Deals in Fibre, Spectrum, Towers, Satellites and AI Infrastructure",
-      "link": "https://tecknexus.com/telecom-and-tech-merger-and-acquisition-tracker/",
-      "summary": "TeckNexus's Telecom and Tech M&A Tracker records the year's most significant mergers, acquisitions, stake sales and divestments month by month, from Charter and Cox, the SFR carve-up and Verizon's Frontier deal to SpaceX's spectrum purchase, Amazon's Globalstar bid and MTN's IHS Towers buyout, with deal values,...",
-      "source": "TeckNexus",
-      "themes": [
-        "fibra",
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 59,
-      "date": "2026-11-23T15:00:27+00:00",
-      "ts": 1795446027.0
     },
     {
       "title": "Learn How 5G NTN Architecture, Mobility, and Testing Shape 6G",
@@ -839,22 +846,6 @@
       "relevance": 65,
       "date": "2026-11-23T14:08:53+00:00",
       "ts": 1795442933.0
-    },
-    {
-      "title": "Top Open RAN Vendors: Leaders in Radios, vRAN Software, RIC, Silicon and Testing",
-      "link": "https://tecknexus.com/top-open-ran-vendors-by-category/",
-      "summary": "TeckNexus's updated guide to the top Open RAN vendors in 2026 covers end-to-end suppliers Samsung, Ericsson, Nokia and NEC, radio specialists 1Finity and Airspan, RAN software from Rakuten Symphony, Mavenir, Parallel Wireless and Radisys, RIC and SMO consolidation, silicon and cloud platforms from Intel, NVIDIA, AMD...",
-      "source": "TeckNexus",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [
-        "jp"
-      ],
-      "relevance": 60,
-      "date": "2026-11-22T15:05:02+00:00",
-      "ts": 1795359902.0
     },
     {
       "title": "How Could Thermal Noise Transmit Data?",
