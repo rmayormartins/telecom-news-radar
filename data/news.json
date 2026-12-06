@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T14:50:30.717151+00:00",
+  "generated_at": "2026-12-06T23:42:55.099486+00:00",
   "count": 82,
   "theme_counts": {
-    "moveis": 44,
-    "fibra": 12,
+    "moveis": 45,
+    "fibra": 14,
     "antenas": 6,
     "iot": 2,
-    "satelite": 30,
-    "radar_militar": 10,
+    "satelite": 29,
+    "radar_militar": 9,
     "radiocom": 0,
     "tv": 1,
     "geral": 11
@@ -16,9 +16,9 @@
     "br": 2,
     "ru": 1,
     "il": 0,
-    "in": 3,
+    "in": 4,
     "jp": 2,
-    "kr": 1,
+    "kr": 2,
     "cn": 8
   },
   "research_count": 2,
@@ -60,13 +60,13 @@
     },
     {
       "source": "The Fast Mode",
-      "status": "ERRO: HTTP Error 415: Unsupported Media Type",
+      "status": "ok (0 itens)",
       "kept": 0
     },
     {
       "source": "Total Telecom",
-      "status": "ok (10 itens)",
-      "kept": 5
+      "status": "ERRO: HTTP Error 403: Forbidden",
+      "kept": 0
     },
     {
       "source": "TeckNexus",
@@ -75,7 +75,7 @@
     },
     {
       "source": "Telecoms Tech News",
-      "status": "ok (0 itens)",
+      "status": "ERRO: HTTP Error 502: Bad Gateway",
       "kept": 0
     },
     {
@@ -95,8 +95,8 @@
     },
     {
       "source": "Telecom Lead",
-      "status": "ERRO: <urlopen error [Errno 101] Network is unreachable>",
-      "kept": 0
+      "status": "ok (10 itens)",
+      "kept": 5
     },
     {
       "source": "3G4G Blog",
@@ -130,7 +130,7 @@
     },
     {
       "source": "6G-IA",
-      "status": "ERRO: The read operation timed out",
+      "status": "ok (10 itens)",
       "kept": 0
     },
     {
@@ -201,6 +201,20 @@
   ],
   "items": [
     {
+      "title": "Eutelsat Prepares First 32-Satellite Launch for OneWeb Renewal Fleet",
+      "link": "https://satnews.com/2026/12/06/eutelsat-prepares-first-32-satellite-launch-for-oneweb-renewal-fleet/",
+      "summary": "Reported on Friday, Dec. 4, 2026, satellite operator Eutelsat is preparing to launch the first 32 satellites of its OneWeb low Earth orbit (LEO) constellation renewal program aboard a SpaceX […]",
+      "source": "SatNews",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 59,
+      "date": "2026-12-06T14:50:00+00:00",
+      "ts": 1796568600.0
+    },
+    {
       "title": "AI-RAN on Live Commercial 5G Networks: Measured Gains, Shared Compute Reality, and the Open Questions on Scale",
       "link": "https://techblog.comsoc.org/2026/12/05/ai-ran-on-live-commercial-5g-networks-measured-gains-shared-compute-reality-and-the-open-questions-on-scale/",
       "summary": "Disclaimer: Grok (xAI) provided many of the references and assisted with research and drafting of this article. The author is solely responsible for the analysis, framing, the sidebar, and conclusions herein. ………………………………………………………………………………………………………………………………………………….. Introduction: In the final weeks of 2026 a series of...",
@@ -243,20 +257,6 @@
       "relevance": 42,
       "date": "2026-12-05T20:20:42+00:00",
       "ts": 1796502042.0
-    },
-    {
-      "title": "Eutelsat Prepares First 32-Satellite Launch for OneWeb Renewal Fleet",
-      "link": "https://satnews.com/2026/12/04/eutelsat-prepares-first-32-satellite-launch-for-oneweb-renewal-fleet/",
-      "summary": "Reported on Friday, Dec. 4, 2026, satellite operator Eutelsat is preparing to launch the first 32 satellites of its OneWeb low Earth orbit (LEO) constellation renewal program aboard a SpaceX […]",
-      "source": "SatNews",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 59,
-      "date": "2026-12-04T22:50:12+00:00",
-      "ts": 1796424612.0
     },
     {
       "title": "Space ISAC Signs New Asia Partnership Deal",
@@ -337,6 +337,68 @@
       "ts": 1796407318.0
     },
     {
+      "title": "How Telecom Operators Are Monetizing AI: Orange, Jio, Airtel, T-Mobile, SK Telecom and Other Global Players",
+      "link": "https://telecomlead.com/5g/how-telecom-operators-are-monetizing-ai-orange-jio-airtel-t-mobile-sk-telecom-and-other-global-players-129001",
+      "summary": "Global telecom operators are expanding their artificial intelligence strategies beyond network automation and customer service to generate new revenue, improve subscriber retention and differentiate mobile and broadband offerings. Operators including Orange, Reliance Jio, Bharti Airtel, T-Mobile, SK Telecom, Deutsche...",
+      "source": "Telecom Lead",
+      "themes": [
+        "moveis",
+        "fibra"
+      ],
+      "research": false,
+      "countries": [
+        "in",
+        "kr"
+      ],
+      "relevance": 49,
+      "date": "2026-12-04T16:31:12+00:00",
+      "ts": 1796401872.0
+    },
+    {
+      "title": "Top 6 Telecom Timing and Synchronization Equipment Manufacturers for 5G Advanced, Open RAN and AI Data Centers in 2027",
+      "link": "https://telecomlead.com/telecom-equipment/top-6-telecom-timing-and-synchronization-equipment-manufacturers-for-5g-advanced-open-ran-and-ai-data-centers-in-2027-128995",
+      "summary": "Telecom timing and synchronization equipment manufacturers are targeting new business opportunities as mobile operators invest in 5G Standalone, 5G Advanced, Open RAN and high-capacity optical transport networks. Microchip Technology, ADTRAN’s Oscilloquartz, Safran, SiTime, Bourns-owned Rakon and Meinberg are...",
+      "source": "Telecom Lead",
+      "themes": [
+        "moveis",
+        "fibra"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 64,
+      "date": "2026-12-04T16:21:24+00:00",
+      "ts": 1796401284.0
+    },
+    {
+      "title": "Top 6 EMI Shielding Companies for 5G Networks, AI Data Centers and Electronics in 2027",
+      "link": "https://telecomlead.com/telecom-equipment/top-6-emi-shielding-companies-for-5g-networks-ai-data-centers-and-electronics-in-2027-128992",
+      "summary": "Electromagnetic interference (EMI) shielding manufacturers are targeting new business opportunities as telecom operators expand 5G networks, hyperscalers invest in AI data centers and electronics manufacturers develop increasingly compact devices. Leading EMI shielding companies include 3M, Parker Chomerics, Qnity...",
+      "source": "Telecom Lead",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 43,
+      "date": "2026-12-04T16:14:44+00:00",
+      "ts": 1796400884.0
+    },
+    {
+      "title": "Top 9 Telecom Equipment Enclosure Manufacturers for 5G, Fiber Networks and Mobile Towers in 2027",
+      "link": "https://telecomlead.com/telecom-equipment/top-9-telecom-equipment-enclosure-manufacturers-for-5g-fiber-networks-and-mobile-towers-in-2027-128989",
+      "summary": "Telecom equipment enclosure manufacturers are experiencing new business opportunities as mobile operators invest in 5G networks, fiber broadband, tower modernization, battery backup and edge computing infrastructure. Eaton, nVent, Rittal, Vertiv, Schneider Electric President Systems, Hammond Manufacturing, Pace...",
+      "source": "Telecom Lead",
+      "themes": [
+        "moveis",
+        "fibra"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 59,
+      "date": "2026-12-04T16:07:47+00:00",
+      "ts": 1796400467.0
+    },
+    {
       "title": "Drei Austria and Ericsson Private 5G: What the Launch Means for Austrian Enterprises",
       "link": "https://tecknexus.com/5gusecase/drei-austria-ericsson-private-5g-enterprises/",
       "summary": "Drei Austria has launched Ericsson Private 5G and compact IMS for Austrian enterprises, built on a new Ericsson 5G Core. TeckNexus analyses the three deployment models, the hospital DECT migration case, Drei’s campus network track record and how Austria’s planned 3.8 to 4.2 GHz local spectrum could reshape the market....",
@@ -392,6 +454,21 @@
       "relevance": 57,
       "date": "2026-12-04T11:12:59+00:00",
       "ts": 1796382779.0
+    },
+    {
+      "title": "Telecom news: Ericsson, Leonardo, TSMC, Broadband Equipment Revenue",
+      "link": "https://telecomlead.com/news/telecom-news-ericsson-leonardo-tsmc-broadband-equipment-revenue-128981",
+      "summary": "The latest telecom news includes announcements on Ericsson, Leonardo, TSMC, Broadband Equipment Revenue, and others. Ericsson, Leonardo and Italian Navy Test 5G Standalone Across Land, Sea and Air Ericsson, Leonardo and the Italian Navy announced on December 1 the results of their latest 5G Standalone network trials...",
+      "source": "Telecom Lead",
+      "themes": [
+        "moveis",
+        "fibra"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 44,
+      "date": "2026-12-04T05:49:44+00:00",
+      "ts": 1796363384.0
     },
     {
       "title": "The UK Sanctions Russian Equivalent to Starlink",
@@ -656,20 +733,6 @@
       "ts": 1796224153.0
     },
     {
-      "title": "Verizon and Boldyn switch on 5G in New York City Subway tunnels",
-      "link": "https://totaltele.com/verizon-and-boldyn-switch-on-5g-in-new-york-city-subway-tunnels/",
-      "summary": "The partnership brings Verizon cell service to key segments of the G and 4/5 lines, enhancing connectivity for riders across Brooklyn, Queens, and Lower Manhattan The post Verizon and Boldyn switch on 5G in New York City Subway tunnels appeared first on Total Telecom .",
-      "source": "Total Telecom",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 51,
-      "date": "2026-12-02T15:07:59+00:00",
-      "ts": 1796224079.0
-    },
-    {
       "title": "Verizon teams with Boldyn to bring 5G to NYC subway tunnels",
       "link": "https://www.lightreading.com/5g/verizon-teams-with-boldyn-to-bring-5g-to-nyc-subway-tunnels",
       "summary": "Boldyn Networks said Verizon has tapped into its 5G DAS (distributed antenna system) to connect sections of the New York City subway. #pressrelease",
@@ -756,21 +819,6 @@
       "ts": 1796143772.0
     },
     {
-      "title": "GeoLinks Expands Intracom Telecom Partnership to Scale Licensed mmWave FWA Across the U.S.",
-      "link": "https://totaltele.com/geolinks-expands-intracom-telecom-partnership-to-scale-licensed-mmwave-fwa-across-the-u-s/",
-      "summary": "Spectrum as a Service meets fiber-class FWA, creating new opportunities for U.S. service providers The post GeoLinks Expands Intracom Telecom Partnership to Scale Licensed mmWave FWA Across the U.S. appeared first on Total Telecom .",
-      "source": "Total Telecom",
-      "themes": [
-        "moveis",
-        "fibra"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 60,
-      "date": "2026-12-01T09:29:28+00:00",
-      "ts": 1796117368.0
-    },
-    {
       "title": "Huawei has AI-RAN options that Ericsson and Nokia lack",
       "link": "https://www.lightreading.com/5g/huawei-has-ai-ran-options-that-ericsson-and-nokia-lack",
       "summary": "China's Huawei has clung to custom silicon for its 4G and 5G products, but new economic, market and technical forces could shape its next steps.",
@@ -845,21 +893,6 @@
       "relevance": 62,
       "date": "2026-11-30T15:00:00+00:00",
       "ts": 1796050800.0
-    },
-    {
-      "title": "Viettel brings Starlink broadband to Vietnam",
-      "link": "https://totaltele.com/viettel-brings-starlink-broadband-to-vietnam/",
-      "summary": "The move will offer additional connectivity options to customers in remote, isolated, or maritime locations The post Viettel brings Starlink broadband to Vietnam appeared first on Total Telecom .",
-      "source": "Total Telecom",
-      "themes": [
-        "fibra",
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 51,
-      "date": "2026-11-30T14:28:41+00:00",
-      "ts": 1796048921.0
     },
     {
       "title": "The TeckNexus 6G Guide: Download Our Complete Guide to 6G Standards, Spectrum, Technologies and Use Cases",
@@ -1022,21 +1055,6 @@
       "ts": 1795672381.0
     },
     {
-      "title": "Ericsson demos counter-drone and air-defense systems over 5G",
-      "link": "https://totaltele.com/ericsson-demos-counter-drone-and-air-defense-systems-over-5g/",
-      "summary": "Ericsson has demonstrated the use of a tactical 5G network to wirelessly interconnect counter-drone and air-defense systems The post Ericsson demos counter-drone and air-defense systems over 5G appeared first on Total Telecom .",
-      "source": "Total Telecom",
-      "themes": [
-        "moveis",
-        "radar_militar"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 54,
-      "date": "2026-11-25T15:44:19+00:00",
-      "ts": 1795621459.0
-    },
-    {
       "title": "T-Mobile goes all-in to connect Las Vegas Grand Prix",
       "link": "https://www.lightreading.com/5g/t-mobile-goes-all-in-to-connect-las-vegas-grand-prix",
       "summary": "T-Mobile's 5G network underpins nearly everything at the Las Vegas Grand Prix – from the live TV feed to ticketing, security, crowd monitoring and transportation – via a mix of network slicing and private and public connections.",
@@ -1092,20 +1110,6 @@
       "relevance": 22,
       "date": "2026-11-22T14:00:02+00:00",
       "ts": 1795356002.0
-    },
-    {
-      "title": "Ericsson: 5G must shift focus from consumers to citizens, says UK chief",
-      "link": "https://totaltele.com/ericsson-5g-must-shift-focus-from-consumers-to-citizens-says-uk-chief/",
-      "summary": "The future of 5G in the UK depends on recognising mobile networks as critical national infrastructure and moving beyond the narrow confines of consumer connectivity, according to Nadine Allen, Ericsson's Head of UK. The post Ericsson: 5G must shift focus from consumers to citizens, says UK chief appeared first on...",
-      "source": "Total Telecom",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 54,
-      "date": "2026-11-19T16:17:02+00:00",
-      "ts": 1795105022.0
     },
     {
       "title": "How Railways Are Developing 5G Networks for Self-Driving Trains",
