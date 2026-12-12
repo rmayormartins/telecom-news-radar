@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-11T22:36:38.306436+00:00",
-  "count": 112,
+  "generated_at": "2026-12-12T12:51:27.090745+00:00",
+  "count": 83,
   "theme_counts": {
-    "moveis": 55,
-    "fibra": 21,
-    "antenas": 7,
-    "iot": 5,
-    "satelite": 27,
+    "moveis": 47,
+    "fibra": 18,
+    "antenas": 2,
+    "iot": 3,
+    "satelite": 25,
     "radar_militar": 6,
     "radiocom": 0,
     "tv": 1,
-    "geral": 25
+    "geral": 11
   },
   "country_counts": {
     "br": 1,
@@ -21,7 +21,7 @@
     "kr": 3,
     "cn": 5
   },
-  "research_count": 30,
+  "research_count": 1,
   "sources": [
     {
       "source": "Light Reading",
@@ -60,7 +60,7 @@
     },
     {
       "source": "The Fast Mode",
-      "status": "ok (0 itens)",
+      "status": "ERRO: HTTP Error 415: Unsupported Media Type",
       "kept": 0
     },
     {
@@ -150,23 +150,23 @@
     },
     {
       "source": "arXiv eess.SP",
-      "status": "ok (49 itens)",
-      "kept": 8
+      "status": "ok (0 itens)",
+      "kept": 0
     },
     {
       "source": "arXiv cs.NI",
-      "status": "ok (26 itens)",
-      "kept": 8
+      "status": "ok (0 itens)",
+      "kept": 0
     },
     {
       "source": "arXiv cs.IT",
-      "status": "ok (37 itens)",
-      "kept": 8
+      "status": "ok (0 itens)",
+      "kept": 0
     },
     {
       "source": "arXiv eess.SY",
-      "status": "ok (60 itens)",
-      "kept": 5
+      "status": "ok (0 itens)",
+      "kept": 0
     },
     {
       "source": "FCC Headlines",
@@ -175,7 +175,7 @@
     },
     {
       "source": "SpaceNews",
-      "status": "ok (12 itens)",
+      "status": "ok (13 itens)",
       "kept": 2
     },
     {
@@ -371,417 +371,6 @@
       "relevance": 62,
       "date": "2026-12-11T07:19:59+00:00",
       "ts": 1796973599.0
-    },
-    {
-      "title": "HyperRT: An End-to-End Ray Tracing and Physics-AI Integrated Radio Channel Digital Twin Framework for 6G and Beyond",
-      "link": "https://arxiv.org/abs/2612.16405",
-      "summary": "arXiv:2612.16405v1 Announce Type: new Abstract: Wireless systems are moving toward integrated communication, sensing, and intelligence, requiring radio propagation models that can be continuously aligned with the propagation environment for autonomous network operations. Radio channel digital twins (RCDTs) extend...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 69,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Multi-Antenna Chirp Spread Spectrum NOMA: Joint Detection and Synchronization at Ultra-Low SNR",
-      "link": "https://arxiv.org/abs/2612.16450",
-      "summary": "arXiv:2612.16450v1 Announce Type: new Abstract: Detecting and synchronizing weak transmissions amid collisions and interference is a foundational problem in wireless communications, spanning a wide range of applications such as low-power wide-area networks (LPWANs) for massive IoT. Chirp-spread-spectrum (CSS) is a...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "antenas",
-        "iot"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 69,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Machine Learning Based Broadband Path Loss Modeling for Terahertz Band Aerial Networks",
-      "link": "https://arxiv.org/abs/2612.16434",
-      "summary": "arXiv:2612.16434v1 Announce Type: new Abstract: Accurate path loss modeling is important for link-budget analysis and routing in terahertz (THz) aerial networks, but radiative transfer tools are computationally expensive for repeated network simulations. To address this issue, this paper proposes three models for...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "fibra"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 68,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Latent Quantization and Entropy Coding for CSI Feedback in Time-Varying Massive MIMO",
-      "link": "https://arxiv.org/abs/2612.15879",
-      "summary": "arXiv:2612.15879v1 Announce Type: cross Abstract: We study digital channel state information feedback for time-varying wireless channels using the $k$-memory Markov variational autoencoder. The framework combines latent quantization with fixed-length packing or Huffman coding to form independently decodable reports....",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 68,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Analog RF Computing: A New Paradigm for Energy-Efficient Edge AI Over MU-MIMO Systems",
-      "link": "https://arxiv.org/abs/2605.14331",
-      "summary": "arXiv:2605.14331v4 Announce Type: replace Abstract: Modern edge devices increasingly rely on neural networks for intelligent applications. However, conventional digital computing-based edge inference requires substantial memory and energy consumption. In analog radio frequency (RF) computing, a base station (BS)...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 66,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "A Protocol-Based XAI Framework for 5G Intrusion Detection",
-      "link": "https://arxiv.org/abs/2612.15844",
-      "summary": "arXiv:2612.15844v1 Announce Type: cross Abstract: Machine learning intrusion detection in 5G networks needs explanations that analysts can trust. This work proposes an XAI framework based on interventional TreeSHAP in which each flow is explained against a background set of the same protocol, so that values of...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "moveis"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 66,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Mobile channel sensing: Holography-enabled channel prediction for efficient 6G communications",
-      "link": "https://arxiv.org/abs/2612.16157",
-      "summary": "arXiv:2612.16157v1 Announce Type: new Abstract: Holographic principle-enabled communication is envisioned as a revolutionary technology with the potential to transform future wireless communication systems. As a key implementation of this paradigm, the holographic interference surface (HIS) aims to explore...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 60,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Joint Localization, Synchronization, and Mapping with Distributed Noncoherent Reception",
-      "link": "https://arxiv.org/abs/2612.16363",
-      "summary": "arXiv:2612.16363v1 Announce Type: new Abstract: In this paper, a novel estimation framework for joint localization, synchronization, and mapping with distributed wideband multi-antenna Receivers (RXs) is presented. Focusing on unknown reception-dependent carrier-phase offsets necessitating noncoherent processing,...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 60,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection",
-      "link": "https://arxiv.org/abs/2612.17247",
-      "summary": "arXiv:2612.17247v1 Announce Type: cross Abstract: While deep learning algorithms have achieved impressive performance for automatic arrhythmia detection, they typically require significant computational resources, making them infeasible for continuous on-device monitoring. In this work we introduce a neuromorphic...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 60,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Connections between Information Theory and Estimation Theory in Noisy Coded Networks: Precoding on Network Level",
-      "link": "https://arxiv.org/abs/2612.15913",
-      "summary": "arXiv:2612.15913v1 Announce Type: new Abstract: In this paper, a new class of problems are high- lighted capitalizing on recent proofs of fundamental relations between information theory and estimation theory in noisy linear network-coded flows. Capitalizing on such relations, we provide precoding designs that are...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 60,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Caerus: Data-Plane Localized Failure Recovery for LEO Satellite Traffic Engineering",
-      "link": "https://arxiv.org/abs/2612.16766",
-      "summary": "arXiv:2612.16766v1 Announce Type: new Abstract: The rapid deployment of low Earth orbit (LEO) satellite constellations has established high-throughput space-based networking as a core objective of 6G evolution. However, frequent inter-satellite link (ISL) disruptions pose significant challenges for traffic engineering...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "moveis",
-        "satelite"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 58,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Deadline-Aware LLM-Assisted Task Offloading for Multi-access Edge Computing",
-      "link": "https://arxiv.org/abs/2612.17007",
-      "summary": "arXiv:2612.17007v1 Announce Type: new Abstract: Large language models (LLMs) are emerging as flexible decision modules for complex orchestration tasks and have recently been applied to task offloading in Multi-access edge computing (MEC). However, their inference latency remains a major challenge in delay-constrained...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 58,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "From Semantic Intent to Validated Core Actions: GenAI and Agentic AI for 6G Core Management",
-      "link": "https://arxiv.org/abs/2612.15522",
-      "summary": "arXiv:2612.15522v1 Announce Type: new Abstract: Semantic 6G Core management requires translating user, service, application, and session intent into validated mobility and session actions rather than free-form model outputs. We systematize a frozen 148-source evidence base spanning GenAI, Agentic AI, intent-based...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "moveis"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 57,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Agent Traffic as a 6G Workload: A Two-Level Empirical Characterization from Real Platform Telemetry",
-      "link": "https://arxiv.org/abs/2612.15561",
-      "summary": "arXiv:2612.15561v1 Announce Type: new Abstract: The defining workload of 6G is expected to be machine-native intelligence rather than human-driven data transfer, yet no study has measured the arrival process a deployed autonomous agent generates on a real radio link. This letter contributes the first empirical...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "moveis"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 57,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Incremental Lyapunov Optimization for Queue Dispersion Aware Dynamic Power Allocation in Wireless Networks",
-      "link": "https://arxiv.org/abs/2612.16646",
-      "summary": "arXiv:2612.16646v1 Announce Type: new Abstract: The conventional Lyapunov-based drift-plus-penalty (DPP) framework is a standard tool for stabilizing stochastic net- works and optimizing power and resource allocation in wireless networks. It acts on network queue backlogs, but in modern wire- less networks supporting...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 54,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "A National View into Starlink's Evolving Pricing and Affordability",
-      "link": "https://arxiv.org/abs/2611.34050",
-      "summary": "arXiv:2611.34050v2 Announce Type: replace Abstract: Starlink positions itself as \"fast affordable Internet\" that can provide service to nearly every household in the United States, and is slated to be responsible for providing the only broadband service to a significant number of US households via the NTIA's BEAD...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "fibra",
-        "satelite"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 54,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Air-Ground Cooperative Mobile Rotatable Antenna Arrays for Reliable Post-Disaster UAV Delivery",
-      "link": "https://arxiv.org/abs/2612.15537",
-      "summary": "arXiv:2612.15537v1 Announce Type: cross Abstract: We consider an unmanned aerial vehicle (UAV)-enabled post-disaster emergency supply delivery scenario, where damaged terrestrial infrastructure and obstructed radio propagation make it difficult to maintain reliable command-and-control (C2) connectivity for delivery...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 52,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Open Industrial IoT Datasets for Smart Manufacturing Systems",
-      "link": "https://arxiv.org/abs/2612.16578",
-      "summary": "arXiv:2612.16578v1 Announce Type: new Abstract: The Industrial Internet of Things (IIoT) is transforming manufacturing by interconnecting machines, sensors, mobile robots, controllers, and computing platforms into connected smart manufacturing environments. These environments generate large volumes of data that enable...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "iot"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 51,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Distributed Proximal Parameterized Optimization with Applications to Safe Distributed Control",
-      "link": "https://arxiv.org/abs/2612.15790",
-      "summary": "arXiv:2612.15790v1 Announce Type: cross Abstract: This work presents a novel distributed algorithm for solving parameterized constraint-coupled optimization problems in continuous time. Our approach, based on contraction theory, guarantees constraint satisfaction with continuous solutions, maintains efficient...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 48,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Asymmetric Zero-Error Distributed Function Compression: A Set-Theoretic Approach",
-      "link": "https://arxiv.org/abs/2612.16398",
-      "summary": "arXiv:2612.16398v1 Announce Type: new Abstract: In this paper, we develop a set-theoretic approach to the problem of asymmetric zero-error distributed function compression. In this model, the encoder $\\Enone$ can observe two correlated information sources~$X$ and $Y$, whereas the encoder $\\Entwo$ can observe only $Y$;...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 45,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Quantum Channel Simulation With Unreliable Resources",
-      "link": "https://arxiv.org/abs/2612.15748",
-      "summary": "arXiv:2612.15748v1 Announce Type: cross Abstract: We study the quantum reverse Shannon problem with unreliable resources. In the conventional setting, quantum channel simulation relies on noiseless quantum communication and pre-shared entanglement. However, these resources may not always be available, particularly...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 45,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Age of Processed Information in Age-Threshold Edge/Cloud Offloading with Task Buffering: A Fredholm Integral Equation Approach",
-      "link": "https://arxiv.org/abs/2612.16565",
-      "summary": "arXiv:2612.16565v1 Announce Type: cross Abstract: We study age-dependent server selection in a status update system with random arrivals and task buffering. Tasks generated by a single source arrive according to a Poisson process and are processed by one of two heterogeneous servers, namely a low-cost edge server or a...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 45,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Quantised GBP: Information Theoretic Compression For Multi-Robot Communication",
-      "link": "https://arxiv.org/abs/2612.17096",
-      "summary": "arXiv:2612.17096v1 Announce Type: cross Abstract: Gaussian Belief Propagation (GBP) is an increasingly popular distributed factor graph optimiser for robot SLAM systems that proceeds via message-passing, but high correlation between successive messages results in significant communication redundancy. We propose an...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 45,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Hermitian hull-variation of vector rank-metric codes and self-orthogonal generalized Gabidulin codes",
-      "link": "https://arxiv.org/abs/2605.20109",
-      "summary": "arXiv:2605.20109v2 Announce Type: replace Abstract: We study the Hermitian hull-variation problem for vector rank-metric codes of length $n$ over $\\mathbb{F}_{q^{2m}}/\\mathbb{F}_q$. Except when $(q, n) = (2, 2)$ and $m$ is odd, we show that the Hermitian hull dimension of such a code can be reduced to any smaller...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 45,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Double Toeplitz codes and their average weight enumerators",
-      "link": "https://arxiv.org/abs/2603.20699",
-      "summary": "arXiv:2603.20699v3 Announce Type: replace-cross Abstract: Recently, double Toeplitz codes have been introduced as a generalization of double circulant codes. In this paper, we study the average weight enumerators of double Toeplitz codes. As an application, we consider the existence of double Toeplitz codes over...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 45,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Predictive Thermal Management for Liquid-Cooled BESS via Data-Driven Modeling and EMS Integration",
-      "link": "https://arxiv.org/abs/2612.15558",
-      "summary": "arXiv:2612.15558v1 Announce Type: new Abstract: Battery Energy Storage Systems (BESS) require effective thermal management to ensure performance, safety, and longevity. This paper presents a practical AI-based thermal management framework that combines Energy Management System (EMS)-based battery thermal load...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 41,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Integrated EV Charging Infrastructure Planning and Scheduling via Priority-Based Control and Improved Column Generation",
-      "link": "https://arxiv.org/abs/2612.15795",
-      "summary": "arXiv:2612.15795v1 Announce Type: new Abstract: We study an integrated charging infrastructure planning and scheduling problem for battery electric vehicle (BEV) fleets across multiple charging zones. To model fleet charging operations, we construct a time-expanded network for each vehicle, where feasible paths...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 41,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Policy Iteration Algorithm for Chen Equation based Decision Making Problems",
-      "link": "https://arxiv.org/abs/2612.16439",
-      "summary": "arXiv:2612.16439v1 Announce Type: new Abstract: The Bellman equation underlies dynamic programming and reinforcement learning, but its classical formulation assumes that the objective is additive over time. The Chen equation was recently proposed to generalize the Bellman equation by replacing the sum of rewards with...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 41,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
-    },
-    {
-      "title": "Zero-Shot Multi-Agent Graph Reinforcement Learning for Distributed Active Voltage Control",
-      "link": "https://arxiv.org/abs/2612.16236",
-      "summary": "arXiv:2612.16236v1 Announce Type: cross Abstract: Multi-agent reinforcement learning (MARL) has emerged as a promising approach to active voltage control in distribution networks, with controllable devices (e.g. photovoltaic inverters) treated as agents that keep voltages within limits. However, existing distributed...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 41,
-      "date": "2026-12-11T05:00:00+00:00",
-      "ts": 1796965200.0
     },
     {
       "title": "FCC Proposes 275 MHz Spectrum Auction in 7 GHz Band to Accelerate US 6G Network Development",
@@ -1756,20 +1345,6 @@
       "ts": 0
     },
     {
-      "title": "Sugar Land’s industrial legacy enters the AI era",
-      "link": "https://www.fierce-network.com/sponsored/sugar-lands-industrial-legacy-enters-ai-era",
-      "summary": "AOI’s FAB2 expansion connects Sugar Land’s industrial roots to the manufacturing and fiber infrastructure behind AI.",
-      "source": "Fierce Network",
-      "themes": [
-        "fibra"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 23,
-      "date": null,
-      "ts": 0
-    },
-    {
       "title": "California copper fight is boiling down to court decisions",
       "link": "https://www.fierce-network.com/broadband/california-copper-fight-boiling-down-court-decisions",
       "summary": "AT&T really, really wants out of its obligation to be a Carrier of Last Resort (COLR) in California, in a saga that’s been going on since March 2023.",
@@ -1815,6 +1390,20 @@
       "title": "Physical AI has an infrastructure problem",
       "link": "https://www.fierce-network.com/wireless/physical-ai-has-infrastructure-problem",
       "summary": "The industrial market for physical AI extends far beyond humanoid robots, but legacy infrastructure, proprietary control systems and fragmented operational data stand in the way of widespread deployment.",
+      "source": "Fierce Network",
+      "themes": [
+        "geral"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 23,
+      "date": null,
+      "ts": 0
+    },
+    {
+      "title": "FAA ground stop in November caused by telecom routers plus a dash of AI",
+      "link": "https://www.fierce-network.com/broadband/faa-ground-stop-november-caused-telecom-routers-plus-dash-ai",
+      "summary": "Fierce spoke with a routing expert who equated the telecom failure at the FAA last month to a DDoS attack, which overwhelmed the network.",
       "source": "Fierce Network",
       "themes": [
         "geral"
