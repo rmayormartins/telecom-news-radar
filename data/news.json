@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T20:32:00.946125+00:00",
-  "count": 112,
+  "generated_at": "2026-12-17T03:49:08.189052+00:00",
+  "count": 109,
   "theme_counts": {
-    "moveis": 57,
+    "moveis": 56,
     "fibra": 15,
     "antenas": 10,
     "iot": 3,
-    "satelite": 24,
-    "radar_militar": 12,
+    "satelite": 20,
+    "radar_militar": 11,
     "radiocom": 0,
     "tv": 1,
-    "geral": 24
+    "geral": 25
   },
   "country_counts": {
     "br": 1,
@@ -50,7 +50,7 @@
     },
     {
       "source": "TelecomTV",
-      "status": "ERRO: HTTP Error 404: Not Found",
+      "status": "ERRO: The read operation timed out",
       "kept": 0
     },
     {
@@ -60,7 +60,7 @@
     },
     {
       "source": "The Fast Mode",
-      "status": "ok (0 itens)",
+      "status": "ERRO: HTTP Error 415: Unsupported Media Type",
       "kept": 0
     },
     {
@@ -75,7 +75,7 @@
     },
     {
       "source": "Telecoms Tech News",
-      "status": "ERRO: HTTP Error 502: Bad Gateway",
+      "status": "ok (0 itens)",
       "kept": 0
     },
     {
@@ -181,7 +181,7 @@
     {
       "source": "Via Satellite",
       "status": "ok (10 itens)",
-      "kept": 7
+      "kept": 5
     },
     {
       "source": "Advanced Television",
@@ -191,7 +191,7 @@
     {
       "source": "SatNews",
       "status": "ok (10 itens)",
-      "kept": 3
+      "kept": 2
     },
     {
       "source": "European Spaceflight",
@@ -200,6 +200,34 @@
     }
   ],
   "items": [
+    {
+      "title": "Scale-Across DCI: Comparing the Forecasts and the Optical Options (800ZR, 800G ZR+, 1600ZR, Coherent-Lite)",
+      "link": "https://techblog.comsoc.org/2026/12/16/scale-across-dci-comparing-the-forecasts-and-the-optical-options-800zr-800g-zr-1600zr-coherent-lite/",
+      "summary": "Disclaimer: The author selected the topic, directed the research, and reviewed, edited and is responsible for the final content. Perplexity AI was used to help gather sources, draft text and check technical details, through an extended series of challenges and checkpoints required by the author. Figures and quotations...",
+      "source": "IEEE ComSoc Tech Blog",
+      "themes": [
+        "geral"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 32,
+      "date": "2026-12-17T01:56:20+00:00",
+      "ts": 1797472580.0
+    },
+    {
+      "title": "Viasat and ESA Launch New ELEOSYS Initiative for European D2D",
+      "link": "https://www.satellitetoday.com/connectivity/2026/12/16/viasat-and-esa-launch-new-eleosys-initiative-for-european-d2d/",
+      "summary": "Viasat and the European Space Agency (ESA) announced a new initiative in Europe for direct-to-device (D2D) called ELEOSYS, a multi-year project to advance Low-Earth Orbit (LEO) technology for D2D and […] The post Viasat and ESA Launch New ELEOSYS Initiative for European D2D appeared first on Via Satellite .",
+      "source": "Via Satellite",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 24,
+      "date": "2026-12-16T21:08:03+00:00",
+      "ts": 1797455283.0
+    },
     {
       "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
       "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
@@ -880,20 +908,6 @@
       "ts": 1797350308.0
     },
     {
-      "title": "Globalstar, Elveo Mobile, and Starlink Mobile Advocate Global Market Access for European S-Band D2D Constellations",
-      "link": "https://satnews.com/2026/12/15/globalstar-elveo-mobile-and-starlink-mobile-advocate-global-market-access-for-european-s-band-d2d-constellations/",
-      "summary": "Globalstar, Elveo Mobile, and Starlink Mobile argue that only unfettered access to a truly global market can justify the capital investment required for their direct-to-device (D2D) satellite constellations using 2 […]",
-      "source": "SatNews",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 50,
-      "date": "2026-12-15T15:32:37+00:00",
-      "ts": 1797348757.0
-    },
-    {
       "title": "ISAC in 3GPP: How Integrated Sensing and Communication Moves from Release 19 to 6G",
       "link": "https://tecknexus.com/isac-3gpp-release-19-release-20-6g/",
       "summary": "ISAC is now part of formal 3GPP work. This guide maps every key specification: Release 19 service requirements and sensing channel models, the Release 20 sensing architecture TS 23.137 and completed radio and privacy studies, the 6G studies that build sensing in from the start, ETSI's pre-standardisation reports and...",
@@ -1059,14 +1073,14 @@
     {
       "title": "Co-Designing Telco AI Factories and AI-Native 6G Networks: A Reference Architecture for Asia-Pacific Operators",
       "link": "https://techblog.comsoc.org/2026/12/14/co-designing-telco-ai-factories-and-ai-native-6g-networks-a-reference-architecture-for-asia-pacific-operators/",
-      "summary": "by Saad Sheikh, Principal Architect – AI, HPC & Multicloud Introduction: Asia-Pacific (APAC) operators are making two large bets on artificial intelligence (AI) at the same time. The first is the AI factory: rack-scale graphics processing unit (GPU) campuses that train and serve models, sold as GPU-as-a-service...",
+      "summary": "by Saad Sheikh, Principal Architect – AI, HPC & Multicloud, with Shazia Hasnie, PhD (IEEE Techblog Editorial Team Member) Introduction: Asia-Pacific (APAC) operators are making two large bets on artificial intelligence (AI) at the same time. The first is the AI factory: rack-scale graphics processing unit (GPU)...",
       "source": "IEEE ComSoc Tech Blog",
       "themes": [
         "moveis"
       ],
       "research": false,
       "countries": [],
-      "relevance": 55,
+      "relevance": 58,
       "date": "2026-12-14T21:47:04+00:00",
       "ts": 1797284824.0
     },
@@ -1101,20 +1115,6 @@
       "ts": 1797265952.0
     },
     {
-      "title": "AST SpaceMobile and AT&T Reach New Data Handoff Milestone",
-      "link": "https://www.satellitetoday.com/mobility/2026/12/14/ast-spacemobile-and-att-reach-new-data-handoff-milestone/",
-      "summary": "AST SpaceMobile and AT&T have announced a key technical milestone around seamless voice and data handoff integration. The two companies have done handoffs of live voice calls and data on […] The post AST SpaceMobile and AT&T Reach New Data Handoff Milestone appeared first on Via Satellite .",
-      "source": "Via Satellite",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 32,
-      "date": "2026-12-14T16:29:22+00:00",
-      "ts": 1797265762.0
-    },
-    {
       "title": "Analysis: Broadband Forum Publishes TR-474 Issue 1 on Subscriber Session Steering (3S)",
       "link": "https://techblog.comsoc.org/2026/12/11/analysis-broadband-forum-publishes-tr-474-issue-1-on-subscriber-session-steering-3s/",
       "summary": "Disclaimer: ChatGPT assisted with topic selection, research and preparation of this article. The author reviewed, edited, fact-checked, and supplemented the material with information from Broadband Forum documents and the press release. He is 100% responsible for its content and conclusions....",
@@ -1128,35 +1128,6 @@
       "relevance": 39,
       "date": "2026-12-11T21:09:01+00:00",
       "ts": 1797023341.0
-    },
-    {
-      "title": "Planet Wins Huge European Defense Deal",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/11/planet-wins-huge-european-defense-deal/",
-      "summary": "Planet Labs (Planet) has won a huge multi-year European defense deal worth 450 million euros ($487.6 million). It is a contract expansion deal with a European defense and intelligence customer […] The post Planet Wins Huge European Defense Deal appeared first on Via Satellite .",
-      "source": "Via Satellite",
-      "themes": [
-        "satelite",
-        "radar_militar"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 24,
-      "date": "2026-12-11T16:35:44+00:00",
-      "ts": 1797006944.0
-    },
-    {
-      "title": "Meridian Space and SES Partner to Target Sovereign Space Market",
-      "link": "https://www.satellitetoday.com/technology/2026/12/11/meridian-space-and-ses-partner-to-target-sovereign-space-market/",
-      "summary": "Meridian Space and SES are going to work together as both companies look to exploit opportunities in the growing sovereign space market. The two companies will look to advance interoperability […] The post Meridian Space and SES Partner to Target Sovereign Space Market appeared first on Via Satellite .",
-      "source": "Via Satellite",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 32,
-      "date": "2026-12-11T16:33:27+00:00",
-      "ts": 1797006807.0
     },
     {
       "title": "T-Mobile Signs Multi-Year Deal to Connect 1,700 Serve Robotics Delivery Robots on 5G Advanced",
@@ -1435,21 +1406,6 @@
       "relevance": 51,
       "date": "2026-12-03T16:51:00+00:00",
       "ts": 1796316660.0
-    },
-    {
-      "title": "Ericsson’s Modest 5G Traffic Forecast Miss; AI Uplink and AI-RAN Efficiency Will Complicate Future Traffic Forecasts",
-      "link": "https://techblog.comsoc.org/2026/12/02/ericssons-modest-5g-traffic-forecast-miss-ai-uplink-and-ai-ran-efficiency-complicate-future-forecasts/",
-      "summary": "Disclaimer: With an extremely long set of back and forth discussions, Perplexity.ai assisted with research, organization and drafting of this article. The author verified the figures against the cited sources and is solely responsible for the content. Introduction: Ericsson’s November 2026 Mobility Report (EMR)...",
-      "source": "IEEE ComSoc Tech Blog",
-      "themes": [
-        "moveis",
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 58,
-      "date": "2026-12-02T23:52:33+00:00",
-      "ts": 1796255553.0
     },
     {
       "title": "Huawei Verdict Hardens U.S.-China Telecom Rift",
