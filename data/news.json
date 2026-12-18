@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-17T21:36:25.041498+00:00",
-  "count": 110,
+  "generated_at": "2026-12-18T03:03:02.551712+00:00",
+  "count": 101,
   "theme_counts": {
-    "moveis": 63,
+    "moveis": 55,
     "fibra": 13,
-    "antenas": 12,
+    "antenas": 11,
     "iot": 2,
-    "satelite": 20,
+    "satelite": 19,
     "radar_militar": 11,
     "radiocom": 0,
     "tv": 0,
-    "geral": 23
+    "geral": 22
   },
   "country_counts": {
     "br": 1,
     "ru": 0,
     "il": 1,
     "in": 1,
-    "jp": 2,
-    "kr": 2,
+    "jp": 1,
+    "kr": 0,
     "cn": 4
   },
   "research_count": 31,
@@ -45,8 +45,8 @@
     },
     {
       "source": "Mobile World Live",
-      "status": "ok (30 itens)",
-      "kept": 10
+      "status": "ERRO: HTTP Error 403: Forbidden",
+      "kept": 0
     },
     {
       "source": "TelecomTV",
@@ -191,7 +191,7 @@
     {
       "source": "SatNews",
       "status": "ok (10 itens)",
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "European Spaceflight",
@@ -200,6 +200,62 @@
     }
   ],
   "items": [
+    {
+      "title": "Eutelsat CEO Says OneWeb and IRIS² Will Rival SpaceX’s Starshield",
+      "link": "https://satnews.com/2026/12/17/eutelsat-ceo-says-oneweb-and-iris%c2%b2-will-rival-spacexs-starshield/",
+      "summary": "Eutelsat Chief Executive Officer Jean-François Fallacher stated in a Dec. 16, 2026 interview with Reuters that the company’s OneWeb low Earth orbit (LEO) satellite constellation could eventually provide a sovereign […]",
+      "source": "SatNews",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 51,
+      "date": "2026-12-17T22:52:08+00:00",
+      "ts": 1797547928.0
+    },
+    {
+      "title": "York CEO Explains How Satellite-Tasked Autonomy Demo Previews Unmanned Systems Strategy",
+      "link": "https://www.satellitetoday.com/technology/2026/12/17/york-ceo-explains-how-satellite-tasked-autonomy-demo-previews-unmanned-systems-strategy/",
+      "summary": "York Space Systems has demonstrated an architecture for using satellite communications to task unmanned vehicles, then allowing them to carry out a preloaded mission without maintaining an active communications link. […] The post York CEO Explains How Satellite-Tasked Autonomy Demo Previews Unmanned Systems Strategy...",
+      "source": "Via Satellite",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 29,
+      "date": "2026-12-17T22:11:16+00:00",
+      "ts": 1797545476.0
+    },
+    {
+      "title": "IEEE GLOBECOM 2026 Industry Panels: Commercial and Standards Realities",
+      "link": "https://techblog.comsoc.org/2026/12/17/ieee-globecom-2026-industry-panels-commercial-standards-realities-f/",
+      "summary": "Introduction: While last week’s IEEE GLOBECOM 2026 keynotes in Macau explored long-term 6G physical-layer and architectural concepts, the conference’s 13 industry panels (IPA-01 through IPA-13) focused squarely on near-term deployment economics, standards fragmentation, and return on investment. Held December 7–11 at...",
+      "source": "IEEE ComSoc Tech Blog",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 40,
+      "date": "2026-12-17T21:59:58+00:00",
+      "ts": 1797544798.0
+    },
+    {
+      "title": "FCC Approves New Framework for Spectrum Sharing, Reviews Foreign Market Reciprocity",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/17/fcc-approves-new-framework-for-spectrum-sharing-reviews-foreign-market-reciprocity/",
+      "summary": "The FCC on Thursday approved a “light licensing” framework for spectrum sharing, including for satellite operators, and began a proceeding to examine global reciprocity in market access for satellite operations. […] The post FCC Approves New Framework for Spectrum Sharing, Reviews Foreign Market Reciprocity appeared...",
+      "source": "Via Satellite",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 55,
+      "date": "2026-12-17T21:36:59+00:00",
+      "ts": 1797543419.0
+    },
     {
       "title": "Airbus to Build 2 GEO Missile Warning Satellites for Germany",
       "link": "https://www.satellitetoday.com/government-military/2026/12/17/airbus-to-build-2-geo-missile-warning-satellites-for-germany/",
@@ -216,7 +272,7 @@
       "ts": 1797542810.0
     },
     {
-      "title": "IEEE GLOBECOM 2026 Keynotes vs. 3GPP & ITU-R 6G/IMT 2030 Realities",
+      "title": "IEEE GLOBECOM 2026 Keynotes address future 3GPP 6G specs & ITU-R IMT-2030 RIT/SRIT standards",
       "link": "https://techblog.comsoc.org/2026/12/17/ieee-globecom-2026-keynotes-vs-3gpp-itu-r-6g-imt-2030-realities/",
       "summary": "Introduction: Last week’s IEEE GLOBECOM 2026 conference in Macau showcased ambitious visions for AI-native 6G air interfaces, cloud-converged core services, semantic communications, and holographic antennas. Held December 7th-to-11th at The Venetian Macao and sponsored by the IEEE Communications Society (ComSoc), this...",
       "source": "IEEE ComSoc Tech Blog",
@@ -301,20 +357,6 @@
       "ts": 1797512203.0
     },
     {
-      "title": "Boldyn lands Heathrow Airport 5G remit",
-      "link": "https://www.mobileworldlive.com/industry/boldyn-lands-heathrow-airport-5g-remit/",
-      "summary": "Neutral host provider Boldyn Networks inked a multi-year deal to install and operate a shared 5G network in Heathrow Airport’s four operating terminals and on an express railway service connecting it to central London. The post Boldyn lands Heathrow Airport 5G remit appeared first on Mobile World Live .",
-      "source": "Mobile World Live",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 51,
-      "date": "2026-12-17T11:13:17+00:00",
-      "ts": 1797505997.0
-    },
-    {
       "title": "Marvell can avoid doomsday in 5G after Nokia, Samsung setbacks",
       "link": "https://www.lightreading.com/5g/marvell-can-avoid-doomsday-in-5g-after-nokia-samsung-setbacks",
       "summary": "Nokia is shifting to Nvidia and Samsung to Intel, but all is not lost for Marvell in the tough market for radio access network products.",
@@ -327,22 +369,6 @@
       "relevance": 63,
       "date": "2026-12-17T11:03:03+00:00",
       "ts": 1797505383.0
-    },
-    {
-      "title": "SK Telecom joins O-RAN Alliance board",
-      "link": "https://www.mobileworldlive.com/network-tech/sk-telecom-joins-o-ran-alliance-board/",
-      "summary": "South Korean operator SK Telecom has been elected to the board of the O-RAN Alliance, as the industry consortium looks ahead to 6G and AI-native networks. The post SK Telecom joins O-RAN Alliance board appeared first on Mobile World Live .",
-      "source": "Mobile World Live",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [
-        "kr"
-      ],
-      "relevance": 62,
-      "date": "2026-12-17T09:25:28+00:00",
-      "ts": 1797499528.0
     },
     {
       "title": "AT&T brings Nokia back in cozy open RAN with Ericsson",
@@ -878,20 +904,6 @@
       "ts": 1797446409.0
     },
     {
-      "title": "AT&T hits 70% open RAN traffic target",
-      "link": "https://www.mobileworldlive.com/ranvendors/att-hits-70-open-ran-traffic-target/",
-      "summary": "AT&T achieved its open RAN goal on schedule with 70% of its wireless network traffic now running on open-capable platforms, delivering on a target it set three years ago when it struck a deal with Ericsson worth up to $14 billion. The post AT&T hits 70% open RAN traffic target appeared first on Mobile World Live .",
-      "source": "Mobile World Live",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 60,
-      "date": "2026-12-16T16:57:53+00:00",
-      "ts": 1797440273.0
-    },
-    {
       "title": "Digita and STREAMWIDE Keep Private 5G Communications Running When External Networks Fail",
       "link": "https://tecknexus.com/digita-streamwide-mission-critical-private-5g-nordics/",
       "summary": "Digita and STREAMWIDE have partnered to embed mission-critical communications in Digita's private 5G service, so voice, video and data keep working when external connections are lost. TeckNexus explains how the managed service works, what it replaces, each partner's track record, the civil and defence angle, and what...",
@@ -977,66 +989,6 @@
       "ts": 1797424692.0
     },
     {
-      "title": "Mplify contributes standards to OTel 2.5",
-      "link": "https://www.mobileworldlive.com/ai-cloud/mplify-contributes-standards-to-otel-2-5/",
-      "summary": "Industry alliance Mplify contributed selected standards material to AT&T's OTel 2.5 telecom-specific large language model through the GSMA’s Open Telco AI initiative, aiming to automate network-as-a-service supply chains for AI. The post Mplify contributes standards to OTel 2.5 appeared first on Mobile World Live .",
-      "source": "Mobile World Live",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 47,
-      "date": "2026-12-16T09:54:19+00:00",
-      "ts": 1797414859.0
-    },
-    {
-      "title": "Samsung, KDDI broaden AI-RAN push",
-      "link": "https://www.mobileworldlive.com/samsung/samsung-kddi-broaden-ai-ran-push/",
-      "summary": "Samsung Electronics and KDDI expanded a partnership to speed AI-native open RAN rollouts across Japan, pairing a new baseband unit with software developed for the technology's workloads. The post Samsung, KDDI broaden AI-RAN push appeared first on Mobile World Live .",
-      "source": "Mobile World Live",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [
-        "jp",
-        "kr"
-      ],
-      "relevance": 44,
-      "date": "2026-12-16T09:42:43+00:00",
-      "ts": 1797414163.0
-    },
-    {
-      "title": "Rocket Lab wins FCC approval for $8B Iridium deal",
-      "link": "https://www.mobileworldlive.com/north-america/rocket-lab-wins-fcc-approval-for-8b-iridium-deal/",
-      "summary": "The US Federal Communications Commission approved Rocket Lab's $8 billion acquisition of Iridium Communications, clearing the way for it to take over the satellite operator's 66-satellite constellation and L-band spectrum for direct-to-device services. The post Rocket Lab wins FCC approval for $8B Iridium deal...",
-      "source": "Mobile World Live",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 46,
-      "date": "2026-12-16T09:37:55+00:00",
-      "ts": 1797413875.0
-    },
-    {
-      "title": "LG, T-Mobile US test AI automotive antenna",
-      "link": "https://www.mobileworldlive.com/industry/lg-t-mobile-us-test-ai-automotive-antenna/",
-      "summary": "LG Electronics dialled-up the role software-defined antennas would play in delivering telematics systems using AI, lining up presentations of its approach following tests using T-Mobile US’ 5G network. The post LG, T-Mobile US test AI automotive antenna appeared first on Mobile World Live .",
-      "source": "Mobile World Live",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 58,
-      "date": "2026-12-16T09:22:42+00:00",
-      "ts": 1797412962.0
-    },
-    {
       "title": "ISAC and RF Drone Detection: Building a Layered Picture with Sensor Fusion",
       "link": "https://tecknexus.com/isac-rf-drone-detection-sensor-fusion/",
       "summary": "RF detectors hear drone control links and locate pilots; ISAC sees physical reflections, including drones that transmit nothing. This article explains what each sensor sees, compares ISAC with RF, radar, acoustic, optical and Remote ID sensors, shows how 2026 programmes in Poland, the US and Germany combine them, and...",
@@ -1095,20 +1047,6 @@
       "ts": 1797347390.0
     },
     {
-      "title": "Rocket Lab Signs $591 Million Manufacturing Contract with Viasat",
-      "link": "https://www.satellitetoday.com/manufacturing/2026/12/15/rocket-lab-signs-591-million-manufacturing-contract-with-viasat/",
-      "summary": "Rocket Lab has won a huge new satellite contract from Viasat, as the operator looks to make its mark in the Direct-to-Device (D2D) space. It is a $591 million contract […] The post Rocket Lab Signs $591 Million Manufacturing Contract with Viasat appeared first on Via Satellite .",
-      "source": "Via Satellite",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 32,
-      "date": "2026-12-15T14:58:49+00:00",
-      "ts": 1797346729.0
-    },
-    {
       "title": "Eurobites: BT extends IP core contract with Nokia as it braces for AI onslaught",
       "link": "https://www.lightreading.com/network-platforms/eurobites-bt-extends-ip-core-contract-with-nokia-as-it-braces-for-ai-onslaught",
       "summary": "Also in today's EMEA regional roundup: Sparkle, Bezeq team up on new Italy-Israel route; Vodafone touts 5G SA network slice for businesses;. EE adds a sprinkling of Google's Gemini AI.",
@@ -1125,21 +1063,6 @@
       "ts": 1797337334.0
     },
     {
-      "title": "Podcast: Is D2D revolutionising connectivity?",
-      "link": "https://www.mobileworldlive.com/network-tech/podcast-is-d2d-revolutionising-connectivity/",
-      "summary": "In the last of our 5G mini-series focused on the 5G evolution, Mobile World Live is joined by Syniverse, GSMA, Ookla and HispaSat to discuss the rise of direct-to-device and how satellite is shaking up connectivity across the industry. The post Podcast: Is D2D revolutionising connectivity? appeared first on Mobile...",
-      "source": "Mobile World Live",
-      "themes": [
-        "moveis",
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 48,
-      "date": "2026-12-15T12:19:14+00:00",
-      "ts": 1797337154.0
-    },
-    {
       "title": "China Mobile Jiangsu & Huawei build next-gen agentic BSS, transforming telecom operations from AI-driven to AI-native",
       "link": "https://totaltele.com/china-mobile-jiangsu-huawei-build-next-gen-agentic-bss-transforming-telecom-operations-from-ai-driven-to-ai-native/",
       "summary": "Press Release As growth in the traditional telecommunications sector moderates and the market enters an era requiring balanced growth across new and existing customers, operators can no longer rely solely on subscriber expansion and basic connectivity services to sustain revenue and business growth. Customer...",
@@ -1154,48 +1077,6 @@
       "relevance": 47,
       "date": "2026-12-15T10:30:46+00:00",
       "ts": 1797330646.0
-    },
-    {
-      "title": "Verizon CTO applauds 3GPP 6G migration moves",
-      "link": "https://www.mobileworldlive.com/5g/verizon-cto-applauds-3gpp-6g-migration-moves/",
-      "summary": "Verizon CTO Yago Tenorio hailed 3GPP's decision on a 6G migration route, but several major operators and vendors pushed back against the compromise reached last week. The post Verizon CTO applauds 3GPP 6G migration moves appeared first on Mobile World Live .",
-      "source": "Mobile World Live",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 54,
-      "date": "2026-12-15T09:24:32+00:00",
-      "ts": 1797326672.0
-    },
-    {
-      "title": "La 5G ya mueve más de una cuarta parte del tráfico móvil en España",
-      "link": "https://www.mobileworldlive.com/spanish/la-5g-ya-mueve-mas-de-una-cuarta-parte-del-trafico-movil-en-espana/",
-      "summary": "El tráfico de datos a través de la 5G ha crecido un 56% interanual en el tercer trimestre de 2026, Read more... The post La 5G ya mueve más de una cuarta parte del tráfico móvil en España appeared first on Mobile World Live .",
-      "source": "Mobile World Live",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 47,
-      "date": "2026-12-15T08:46:34+00:00",
-      "ts": 1797324394.0
-    },
-    {
-      "title": "Sovereignty Through Control: A Practical Path for Allied Space Communications",
-      "link": "https://www.satellitetoday.com/opinion/2026/12/14/sovereignty-through-control-a-practical-path-for-allied-space-communications/",
-      "summary": "For many allied nations, the sovereign-space debate begins with questions around what a country should own in orbit. The more practical question is what it must be able to control […] The post Sovereignty Through Control: A Practical Path for Allied Space Communications appeared first on Via Satellite .",
-      "source": "Via Satellite",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 24,
-      "date": "2026-12-14T22:07:09+00:00",
-      "ts": 1797286029.0
     },
     {
       "title": "Co-Designing Telco AI Factories and AI-Native 6G Networks: A Reference Architecture for Asia-Pacific Operators",
@@ -1387,20 +1268,6 @@
       "relevance": 52,
       "date": "2026-12-06T02:50:21+00:00",
       "ts": 1796525421.0
-    },
-    {
-      "title": "3GPP SA#114 Boston Preview: 6G Core Deadlock, Network Operator Pushback",
-      "link": "https://techblog.comsoc.org/2026/12/05/3gpp-sa114-boston-preview-6g-core-deadlock-network-operator-pushback/",
-      "summary": "Disclaimer: Portions of this article were researched and drafted with the assistance of Google Gemini, based on technical analysis, editorial direction, and 3GPP specification context provided by the author who is 100% responsible for the contents of this article. Introduction: In our October 5, 2026 IEEE Techblog...",
-      "source": "IEEE ComSoc Tech Blog",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 58,
-      "date": "2026-12-05T23:16:12+00:00",
-      "ts": 1796512572.0
     },
     {
       "title": "Another Broken 5G Business Model",
