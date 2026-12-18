@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-18T03:03:02.551712+00:00",
-  "count": 101,
+  "generated_at": "2026-12-18T11:43:56.934045+00:00",
+  "count": 113,
   "theme_counts": {
-    "moveis": 55,
-    "fibra": 13,
+    "moveis": 62,
+    "fibra": 17,
     "antenas": 11,
-    "iot": 2,
-    "satelite": 19,
-    "radar_militar": 11,
+    "iot": 1,
+    "satelite": 21,
+    "radar_militar": 17,
     "radiocom": 0,
     "tv": 0,
-    "geral": 22
+    "geral": 19
   },
   "country_counts": {
-    "br": 1,
+    "br": 2,
     "ru": 0,
     "il": 1,
-    "in": 1,
-    "jp": 1,
-    "kr": 0,
-    "cn": 4
+    "in": 2,
+    "jp": 2,
+    "kr": 2,
+    "cn": 5
   },
   "research_count": 31,
   "sources": [
@@ -45,8 +45,8 @@
     },
     {
       "source": "Mobile World Live",
-      "status": "ERRO: HTTP Error 403: Forbidden",
-      "kept": 0
+      "status": "ok (30 itens)",
+      "kept": 10
     },
     {
       "source": "TelecomTV",
@@ -96,7 +96,7 @@
     {
       "source": "Telecom Lead",
       "status": "ok (10 itens)",
-      "kept": 5
+      "kept": 6
     },
     {
       "source": "3G4G Blog",
@@ -150,7 +150,7 @@
     },
     {
       "source": "arXiv eess.SP",
-      "status": "ok (55 itens)",
+      "status": "ok (39 itens)",
       "kept": 8
     },
     {
@@ -160,12 +160,12 @@
     },
     {
       "source": "arXiv cs.IT",
-      "status": "ok (50 itens)",
+      "status": "ok (66 itens)",
       "kept": 8
     },
     {
       "source": "arXiv eess.SY",
-      "status": "ok (56 itens)",
+      "status": "ok (55 itens)",
       "kept": 5
     },
     {
@@ -186,7 +186,7 @@
     {
       "source": "Advanced Television",
       "status": "ok (10 itens)",
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "SatNews",
@@ -200,6 +200,530 @@
     }
   ],
   "items": [
+    {
+      "title": "Deutsche Telekom to carry on with Huawei in 5G upgrade",
+      "link": "https://www.lightreading.com/5g/deutsche-telekom-to-carry-on-with-huawei-in-5g-upgrade",
+      "summary": "Around 7,700 mobile sites provided by Huawei, Ericsson and Nokia are to be modernized by Deutsche Telekom next year.",
+      "source": "Light Reading",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [
+        "cn"
+      ],
+      "relevance": 61,
+      "date": "2026-12-18T09:59:26+00:00",
+      "ts": 1797587966.0
+    },
+    {
+      "title": "FCC proposes auction of 7GHz spectrum for 6G",
+      "link": "https://www.mobileworldlive.com/fcc/fcc-proposes-auction-of-7ghz-spectrum-for-6g/",
+      "summary": "The Federal Communications Commission (FCC) voted to propose an auction of 275MHz of spectrum in the 7GHz band, part of an effort to clear federal airwaves for high capacity 6G networks. The post FCC proposes auction of 7GHz spectrum for 6G appeared first on Mobile World Live .",
+      "source": "Mobile World Live",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 58,
+      "date": "2026-12-18T09:29:29+00:00",
+      "ts": 1797586169.0
+    },
+    {
+      "title": "Telecom news: Fidium, 6G Technology Trial, Golden State Fiber, Colombo Dockyard",
+      "link": "https://telecomlead.com/news/telecom-news-fidium-6g-technology-trial-golden-state-fiber-colombo-dockyard-129178",
+      "summary": "The latest telecom news include announcements on Fidium, 6G Technology Trial, Golden State Fiber, Colombo Dockyard, and others. Golden State Fiber Begins Construction of 426-Mile Broadband Network Covering 9,500 California Homes Golden State Connect Authority has commenced construction of a 426-mile fiber broadband...",
+      "source": "Telecom Lead",
+      "themes": [
+        "moveis",
+        "fibra"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 52,
+      "date": "2026-12-18T06:44:31+00:00",
+      "ts": 1797576271.0
+    },
+    {
+      "title": "Telecom news: SpaceX, Starlink, EE, 2G Network Switch-Off, PTCL Flash Fiber",
+      "link": "https://telecomlead.com/news/telecom-news-spacex-starlink-ee-2g-network-switch-off-ptcl-flash-fiber-129176",
+      "summary": "The latest telecom news include announcements on SpaceX, Starlink, EE, 2G Network Switch-Off, PTCL Flash Fiber, and others. Starlink Seeks Two-Year Trial Spectrum in India as Government Considers 5% Spectrum Usage Charge SpaceX-owned Starlink has requested a two-year spectrum allocation from India’s Department of...",
+      "source": "Telecom Lead",
+      "themes": [
+        "fibra",
+        "satelite"
+      ],
+      "research": false,
+      "countries": [
+        "in"
+      ],
+      "relevance": 57,
+      "date": "2026-12-18T06:41:20+00:00",
+      "ts": 1797576080.0
+    },
+    {
+      "title": "Telecom news: Brisanet, Ooredoo, Zain, Spectrum Deployment in Nigeria",
+      "link": "https://telecomlead.com/news/telecom-news-brisanet-ooredoo-zain-spectrum-deployment-in-nigeria-129174",
+      "summary": "The latest telecom news include announcements on Brisanet, Ooredoo, Zain, Spectrum Deployment in Nigeria, and others. Brisanet Secures $87.3 Million Financing for Standalone 5G Expansion Across Nine Brazilian States Brazilian telecom operator Brisanet has signed a R$503.5 million ($87.3 million) financing agreement...",
+      "source": "Telecom Lead",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [
+        "br"
+      ],
+      "relevance": 57,
+      "date": "2026-12-18T06:38:08+00:00",
+      "ts": 1797575888.0
+    },
+    {
+      "title": "Telecom news: AT&T, Nokia, Ericsson, WOW! Internet, Turk Telekom",
+      "link": "https://telecomlead.com/news/telecom-news-att-nokia-ericsson-wow-internet-turk-telekom-129172",
+      "summary": "The latest telecom news include announcements on AT&T, Nokia, Ericsson, WOW! Internet, Turk Telekom, and others. AT&T Selects Nokia and Ericsson for 600 MHz Radios as Open RAN Carries 70% of Wireless Traffic AT&T has selected Nokia and Ericsson to supply new 600 MHz radio equipment as part of its Open RAN network...",
+      "source": "Telecom Lead",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 47,
+      "date": "2026-12-18T06:34:58+00:00",
+      "ts": 1797575698.0
+    },
+    {
+      "title": "Orientation-Aware Deep Learning Framework for RSSI-Based Indoor Localization in RIS-Aided mmWave Systems",
+      "link": "https://arxiv.org/abs/2610.21043",
+      "summary": "arXiv:2610.21043v2 Announce Type: replace-cross Abstract: Reconfigurable intelligent surface (RIS)-aided millimeter wave (mmWave) systems provide directional measurements of received power for indoor localization, but device orientation changes the fingerprints. This work proposes an orientation-aware dual-stream...",
+      "source": "arXiv eess.SP",
+      "themes": [
+        "moveis",
+        "antenas"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 72,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Performance Analysis of Multi-RIS-assisted Integrated Sensing and Communication Networks",
+      "link": "https://arxiv.org/abs/2612.27306",
+      "summary": "arXiv:2612.27306v1 Announce Type: cross Abstract: Integrated sensing and communication (ISAC) is emerging as a key sixth-generation (6G) enabling technology by tightly integrating wireless sensing and data transmission through shared spectrum, waveforms, and hardware. However, blockage-sensitive high-frequency links...",
+      "source": "arXiv cs.NI",
+      "themes": [
+        "moveis",
+        "antenas",
+        "radar_militar"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 71,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Waveform Selection for Terahertz-Band UAV-to-UAV Integrated Sensing and Communications: A Comparative Study",
+      "link": "https://arxiv.org/abs/2612.28256",
+      "summary": "arXiv:2612.28256v1 Announce Type: new Abstract: The selection of the integrated sensing and communication (ISAC) waveform is critical for addressing the performance-complexity trade-off in Terahertz (THz) band uncrewed aerial vehicle (UAV) scenarios. This study compares six ISAC waveforms, namely orthogonal frequency...",
+      "source": "arXiv eess.SP",
+      "themes": [
+        "radar_militar"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 70,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "6G NeXt - Joint Communication and Compute Mobile Network: Use Cases and Architecture",
+      "link": "https://arxiv.org/abs/2612.28095",
+      "summary": "arXiv:2612.28095v1 Announce Type: cross Abstract: The research on the new generation mobile networks is currently in the phase of defining the key technologies to make 6G successful. Hereby, the research project 6G NeXt is aiming to provide a tight integration between the communication network, consisting of the radio...",
+      "source": "arXiv eess.SP",
+      "themes": [
+        "moveis"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 70,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Power Amplifier Distortion Compensation in OFDM ISAC via Cross-Frame Response Transfer",
+      "link": "https://arxiv.org/abs/2612.28390",
+      "summary": "arXiv:2612.28390v1 Announce Type: new Abstract: Orthogonal frequency division multiplexing (OFDM)-based integrated sensing and communication (ISAC) supports target detection and estimation by reusing communication waveforms, but power amplifier (PA) nonlinearity and memory effect degrade the sensing performance....",
+      "source": "arXiv eess.SP",
+      "themes": [
+        "radar_militar"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 66,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Spatially Generalizable 3D Human Pose Estimation Using Distributed Streamlined mmWave Radars",
+      "link": "https://arxiv.org/abs/2612.28641",
+      "summary": "arXiv:2612.28641v1 Announce Type: cross Abstract: Millimeter-wave (mmWave) radar offers privacy advantages and robustness to lighting variations for 3D human pose estimation. However, limited spatial generalization and the cost of high-resolution radar hardware hinder its widespread application. To address these...",
+      "source": "arXiv eess.SP",
+      "themes": [
+        "moveis",
+        "radar_militar"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 66,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Diversity and Multiplexing in MIMO ISAC",
+      "link": "https://arxiv.org/abs/2612.28202",
+      "summary": "arXiv:2612.28202v1 Announce Type: new Abstract: In multiple-input and multiple-output (MIMO) integrated sensing and communication (ISAC) systems, sensing and communication (S&C) compete over shared resources, bringing the S&C tradeoff to the forefront of research. However, a joint characterization of the three-way...",
+      "source": "arXiv cs.IT",
+      "themes": [
+        "moveis",
+        "antenas",
+        "radar_militar"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 66,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Robust Transmission Optimization for Multi-RIS-Assisted Cell-Free Networks via Operator-Valued Free Probability",
+      "link": "https://arxiv.org/abs/2612.28447",
+      "summary": "arXiv:2612.28447v1 Announce Type: new Abstract: This paper investigates robust transmission optimization in multi-RIS-assisted cell-free networks under uplink-downlink channel uncertainty. To address the challenges posed by non-centered channels, complex spatial correlations, and multi-link coupling in ergodic SINR...",
+      "source": "arXiv cs.IT",
+      "themes": [
+        "antenas",
+        "satelite"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 64,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "3D Obstacle Aware Mobile Integrated Access and Backhaul Deployment for Seaports with OAI Calibration",
+      "link": "https://arxiv.org/abs/2612.27268",
+      "summary": "arXiv:2612.27268v1 Announce Type: new Abstract: Industrial environments such as seaports pose significant challenges to wireless communications due to dense obstacles and severe propagation impairments. This limits the effectiveness of conventional fixed base station deployments. This work investigates terrestrial...",
+      "source": "arXiv cs.NI",
+      "themes": [
+        "moveis"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 63,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Uplink Channel Estimation for Multi-User MISO Systems Assisted by a Fluid Reconfigurable Intelligent Surface",
+      "link": "https://arxiv.org/abs/2605.16609",
+      "summary": "arXiv:2605.16609v2 Announce Type: replace Abstract: Fluid reconfigurable intelligent surfaces (FRISs) have recently emerged as a promising paradigm for wireless communications, wherein the reflecting elements can dynamically select their effective radiating positions from a dense preset grid, thereby introducing an...",
+      "source": "arXiv eess.SP",
+      "themes": [
+        "antenas",
+        "satelite"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 62,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "On Pareto-Optimal Input Distributions for Integrated Sensing and Communications",
+      "link": "https://arxiv.org/abs/2611.27022",
+      "summary": "arXiv:2611.27022v4 Announce Type: replace Abstract: ISAC systems enable simultaneous data transmission and environmental sensing leveraging a common stochastic waveform. Characterizing the optimal statistical structure of the waveform and the associated estimation-information performance limits is of central interest...",
+      "source": "arXiv eess.SP",
+      "themes": [
+        "radar_militar"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 62,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Reference Signal Pattern Design for Multi-Target Sensing in OFDM ISAC Systems",
+      "link": "https://arxiv.org/abs/2612.27621",
+      "summary": "arXiv:2612.27621v1 Announce Type: new Abstract: This paper proposes a reference signal (RS) pattern-design framework for multi-target sensing in OFDM-based ISAC systems. To begin with, we formulate a sparse delay-Doppler sensing model and prove that the mutual coherence of the sensing dictionary equals the normalized...",
+      "source": "arXiv eess.SP",
+      "themes": [
+        "radar_militar"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 60,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "The CRB--Rate Region of MIMO Integrated Sensing and Communication: Exact Structure and Second-Order Asymptotics in the Coherence Length",
+      "link": "https://arxiv.org/abs/2612.27528",
+      "summary": "arXiv:2612.27528v1 Announce Type: new Abstract: In multi-antenna integrated sensing and communication, one block of T channel uses carries data and probes a target; the Cramer-Rao bound for sensing is governed by the sample covariance of the block, whereas the rate requires a random block. Closed-form results exist...",
+      "source": "arXiv cs.IT",
+      "themes": [
+        "moveis",
+        "antenas",
+        "radar_militar"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 60,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Toward Wireless Foundation Models: Architecture, Training Pipeline, and Case Study",
+      "link": "https://arxiv.org/abs/2612.27269",
+      "summary": "arXiv:2612.27269v1 Announce Type: new Abstract: Driven by the intelligentization of 6G networks, Wireless Foundation Models (WFMs) have become a new paradigm of future networks by establishing unified representations for heterogeneous communication and sensing data, while supporting multimodal inputs, multi-task...",
+      "source": "arXiv cs.NI",
+      "themes": [
+        "moveis"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 58,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "From Explainability to Operational Verification using Symbolic AI for Deep Reinforcement Learning in Mobile Networks",
+      "link": "https://arxiv.org/abs/2612.27424",
+      "summary": "arXiv:2612.27424v1 Announce Type: new Abstract: The operational success of future 6th-generation (6G) mobile networks will depend on the effective deployment of Deep Reinforcement Learning (DRL) agents that optimize network decisions in real-time. However, their closed-box nature hinders adoption, as they lack both...",
+      "source": "arXiv cs.NI",
+      "themes": [
+        "moveis"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 58,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Vessel Speed and Course from Single Subsea Telecom Fiber Using a Dual-Component Velocity Network",
+      "link": "https://arxiv.org/abs/2612.28476",
+      "summary": "arXiv:2612.28476v1 Announce Type: new Abstract: We present a DAS-based ML framework that estimates vessel speed and course from a subsea telecom fiber without AIS. Over 23 test days, it achieves median errors of 0.57 m/s and 4.0$^\\circ$ across 286 vessels.",
+      "source": "arXiv cs.NI",
+      "themes": [
+        "fibra"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 57,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "An Orthogonal Approximate Message Passing Framework for Multiuser Communications",
+      "link": "https://arxiv.org/abs/2606.26777",
+      "summary": "arXiv:2606.26777v2 Announce Type: replace Abstract: We solve the open problem of constructing a Bayes-optimal iterative signal recovery algorithm for linear-Gaussian \\emph{multiuser} communication systems with random precoding at the transmitters. Specifically, we consider the received signal model $\\yv = \\sum_{u}...",
+      "source": "arXiv cs.IT",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 55,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Intelligent Sensing-Aware Network Control: Joint Orchestration of SOP and DAS Monitoring in a ROADM Mesh Network",
+      "link": "https://arxiv.org/abs/2612.28079",
+      "summary": "arXiv:2612.28079v1 Announce Type: new Abstract: We demonstrate sensing-aware control of a four-ROADM mesh, combining SOP monitoring, shared DAS and link telemetry. A typed decision model coordinates sensing assignments with lightpath protection and restoration, with execution feedback informing subsequent decisions.",
+      "source": "arXiv cs.NI",
+      "themes": [
+        "fibra"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 54,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "WiScout: A Radio-Visual Digital Twin for On-Site WiFi Deployment Planning",
+      "link": "https://arxiv.org/abs/2612.28046",
+      "summary": "arXiv:2612.28046v1 Announce Type: cross Abstract: WiFi deployment planning traditionally requires technicians to evaluate candidate access point (AP) placements using prior layout information. Recent wireless digital twins enable site-specific propagation modeling and deployment optimization, but often depend on...",
+      "source": "arXiv cs.NI",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 54,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "A Generalized Plant Perspective on Linear-Convex Feedback Optimization",
+      "link": "https://arxiv.org/abs/2606.14471",
+      "summary": "arXiv:2606.14471v3 Announce Type: replace Abstract: Feedback optimization is a control approach for driving dynamical systems to the solution of an optimization problem by interconnecting the plant with an algorithm. Existing stability guarantees typically rely on timescale separation, enforced by conservative gain...",
+      "source": "arXiv eess.SY",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 53,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Entropic $q$-polymatroids and representability by rank-metric codes",
+      "link": "https://arxiv.org/abs/2612.29205",
+      "summary": "arXiv:2612.29205v1 Announce Type: new Abstract: We study entropic $q$-polymatroids and their representability by rank-metric codes. We show that every representable $q$-polymatroid is entropic and that the closure of the entropic $q$-rank region is compact and convex. Transferring information and linear-rank...",
+      "source": "arXiv cs.IT",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 52,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Online Model Splitting and Layer Migration for Split Federated Learning in Wireless Networks",
+      "link": "https://arxiv.org/abs/2612.27874",
+      "summary": "arXiv:2612.27874v1 Announce Type: new Abstract: We study online model splitting for split federated learning (SFL) over time-varying wireless networks under long-term client communication-computing budgets. While dynamic cut-layer selection is essential for SFL under time-varying wireless channels, it introduces...",
+      "source": "arXiv cs.NI",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 51,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Port-Symmetry Limits and Joint Row-Port Mixing for Single-Packet Blind-Mode Recovery in Pattern-Reconfigurable MIMO",
+      "link": "https://arxiv.org/abs/2612.27721",
+      "summary": "arXiv:2612.27721v1 Announce Type: new Abstract: Pattern-reconfigurable MIMO (PR-MIMO) arrays switch modes between sounding and data, making single-packet recovery of unsounded (blind) modes vital to avoid $M$-fold pilot overhead. We prove a converse law: transmit-port equivariance ($G_1 \\subset \\cdots \\subset K$)...",
+      "source": "arXiv cs.IT",
+      "themes": [
+        "moveis",
+        "antenas"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 50,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Transport-Aware Digital-Model based Distributed Control Approach for Job Shops with Autonomous Vehicles",
+      "link": "https://arxiv.org/abs/2612.28116",
+      "summary": "arXiv:2612.28116v1 Announce Type: new Abstract: In flexible manufacturing systems served by mobile vehicles, transport delays and congestion affect production scheduling. This paper extends the digital-model-driven Distributed Control Approach (DCA) for multi-job-shop scheduling to include autonomous vehicles...",
+      "source": "arXiv eess.SY",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 48,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Matryoshka Semantic Learning: Goal-Oriented Wireless Communication",
+      "link": "https://arxiv.org/abs/2612.29112",
+      "summary": "arXiv:2612.29112v1 Announce Type: new Abstract: Semantic communication seeks to transmit only task-relevant information. In practice, the available communication bandwidth, computing power, and task requirements are often unknown during model training and can change at deployment. A fixed-capacity semantic...",
+      "source": "arXiv eess.SY",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 48,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Uncertainty-Aware Deep Kernel Gaussian Process Estimation for Proximal Policy Optimisation Control in Mixed Autonomy Traffic Systems",
+      "link": "https://arxiv.org/abs/2612.28538",
+      "summary": "arXiv:2612.28538v1 Announce Type: cross Abstract: Autonomous vehicle (AV) control with reinforcement learning (RL) policy generation has been an active area of research. However, most state-of-the-art methods assume that data is available and sufficient for training, whereas in a practical traffic system, some data...",
+      "source": "arXiv eess.SY",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 48,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "A Hybrid Dynamic Model and Parameter Estimation Method for Accurately Simulating Overhead Cranes With Friction",
+      "link": "https://arxiv.org/abs/2509.13330",
+      "summary": "arXiv:2509.13330v3 Announce Type: replace Abstract: This article presents a new approach to accurately simulating 3D overhead cranes with friction. Although nonlinear friction dynamics has a significant impact on these systems, accurately modeling this phenomenon in simulations is a significant challenge. Traditional...",
+      "source": "arXiv eess.SY",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 48,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Characterization of Galois Self-Orthogonal BCH Codes and Solutions to Two Open Problems",
+      "link": "https://arxiv.org/abs/2612.28379",
+      "summary": "arXiv:2612.28379v1 Announce Type: new Abstract: In this paper, we extend the study of Euclidean and Hermitian self-orthogonal Bose--Chaudhuri--Hocquenghem (BCH) codes to the \\(\\ell\\)-Galois setting. We establish a sufficient and necessary condition to BCH \\(\\ell\\)-Galois self-orthogonality. Applying this criterion, we...",
+      "source": "arXiv cs.IT",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 45,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Feedback Capacity and Coding for Channels with Norm-Limited Deterministic Noise",
+      "link": "https://arxiv.org/abs/2612.29259",
+      "summary": "arXiv:2612.29259v1 Announce Type: new Abstract: We study a real additive channel with noiseless feedback and deterministic noise subject to a power constraint $V$. We show that its feedback capacity is $\\frac{1}{2}\\log(1+P/V)$, where $P$ is the input power constraint averaged over messages and maximized over...",
+      "source": "arXiv cs.IT",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 45,
+      "date": "2026-12-18T05:00:00+00:00",
+      "ts": 1797570000.0
+    },
+    {
+      "title": "Eutelsat deploys OneWeb LEO service in Nambia",
+      "link": "https://www.advanced-television.com/2026/12/18/eutelsat-deploys-oneweb-leo-service-in-nambia/",
+      "summary": "Eutelsat has announced the successful deployment of its OneWeb low Earth orbit (LEO) satellite services in partnership with Q-KON to enhance mobile connectivity for Namibia’s mobile network operator, Mobile Telecommunications Limited (MTC). Delivered by Q-KON in partnership with Oblixx Communication Networks (OCN), a...",
+      "source": "Advanced Television",
+      "themes": [
+        "moveis",
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 64,
+      "date": "2026-12-18T00:18:53+00:00",
+      "ts": 1797553133.0
+    },
     {
       "title": "Eutelsat CEO Says OneWeb and IRIS² Will Rival SpaceX’s Starshield",
       "link": "https://satnews.com/2026/12/17/eutelsat-ceo-says-oneweb-and-iris%c2%b2-will-rival-spacexs-starshield/",
@@ -357,6 +881,20 @@
       "ts": 1797512203.0
     },
     {
+      "title": "Boldyn lands Heathrow Airport 5G remit",
+      "link": "https://www.mobileworldlive.com/industry/boldyn-lands-heathrow-airport-5g-remit/",
+      "summary": "Neutral host provider Boldyn Networks inked a multi-year deal to install and operate a shared 5G network in Heathrow Airport’s four operating terminals and on an express railway service connecting it to central London. The post Boldyn lands Heathrow Airport 5G remit appeared first on Mobile World Live .",
+      "source": "Mobile World Live",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 51,
+      "date": "2026-12-17T11:13:17+00:00",
+      "ts": 1797505997.0
+    },
+    {
       "title": "Marvell can avoid doomsday in 5G after Nokia, Samsung setbacks",
       "link": "https://www.lightreading.com/5g/marvell-can-avoid-doomsday-in-5g-after-nokia-samsung-setbacks",
       "summary": "Nokia is shifting to Nvidia and Samsung to Intel, but all is not lost for Marvell in the tough market for radio access network products.",
@@ -369,6 +907,22 @@
       "relevance": 63,
       "date": "2026-12-17T11:03:03+00:00",
       "ts": 1797505383.0
+    },
+    {
+      "title": "SK Telecom joins O-RAN Alliance board",
+      "link": "https://www.mobileworldlive.com/network-tech/sk-telecom-joins-o-ran-alliance-board/",
+      "summary": "South Korean operator SK Telecom has been elected to the board of the O-RAN Alliance, as the industry consortium looks ahead to 6G and AI-native networks. The post SK Telecom joins O-RAN Alliance board appeared first on Mobile World Live .",
+      "source": "Mobile World Live",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [
+        "kr"
+      ],
+      "relevance": 62,
+      "date": "2026-12-17T09:25:28+00:00",
+      "ts": 1797499528.0
     },
     {
       "title": "AT&T brings Nokia back in cozy open RAN with Ericsson",
@@ -400,452 +954,6 @@
       "relevance": 57,
       "date": "2026-12-17T06:39:59+00:00",
       "ts": 1797489599.0
-    },
-    {
-      "title": "Apple Signs $8.5 Billion Micron Memory Chip Deal to Strengthen 5G Modem and US Semiconductor Supply Chain",
-      "link": "https://telecomlead.com/semiconductor/apple-micron-8-5-billion-memory-chip-deal-5g-modems-129154",
-      "summary": "Apple and Micron Technology have expanded their semiconductor partnership through agreements involving approximately $8.5 billion in financial commitments, securing American-made memory chips for Apple’s internally developed 5G cellular modems amid a global memory supply shortage driven by artificial intelligence...",
-      "source": "Telecom Lead",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 43,
-      "date": "2026-12-17T05:02:56+00:00",
-      "ts": 1797483776.0
-    },
-    {
-      "title": "Spoofing Detection in Cooperative Multistatic ISAC via Delay-Doppler Geometric Consistency",
-      "link": "https://arxiv.org/abs/2612.26824",
-      "summary": "arXiv:2612.26824v1 Announce Type: new Abstract: Integrated sensing and communication (ISAC) is a key technology for sixth-generation (6G) networks, enabling communication and sensing within a unified system. However, the sensing functionality of ISAC systems is vulnerable to malicious attacks. In this paper, we study...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis",
-        "radar_militar"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 69,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "A Unified PHY-MAC Queuing Theoretical Framework for MU-MIMO Optimization",
-      "link": "https://arxiv.org/abs/2612.26323",
-      "summary": "arXiv:2612.26323v1 Announce Type: new Abstract: We propose a PHY-MAC analytical model for multicell Multi-User (MU) MIMO networks with flow-level traffic. This model enables the analysis and optimization of MU-MIMO design parameters under realistic traffic dynamics. Each base station is modeled as a generalized...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 69,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Split to Assist: A Cross layer model for Inter-Cell Transmission Points in Massive MIMO Networks",
-      "link": "https://arxiv.org/abs/2612.26330",
-      "summary": "arXiv:2612.26330v1 Announce Type: new Abstract: Cell-edge inter-cell transmission/reception points (I-TRPs) can relieve base station (BS) congestion by offloading parts of cell-edge user traffic, but may create additional interference on shared spectrum. We develop a cross-layer model for massive MIMO networks with...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 67,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Distributed Multi-User Spectrum Allocation in NOMA Networks: A CSMA-Based Auction Approach",
-      "link": "https://arxiv.org/abs/2612.26798",
-      "summary": "arXiv:2612.26798v1 Announce Type: new Abstract: We study distributed multi-user spectrum allocation in large-scale wireless networks employing non-orthogonal multiple access (NOMA). Unlike conventional spectrum allocation under orthogonal multiple access (OMA), in NOMA networks the achievable rates depend not only on...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 67,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "A Fully Wave-Domain Wideband MU MIMO OFDM Transmitter via Stacked Intelligent Metasurfaces",
-      "link": "https://arxiv.org/abs/2609.09727",
-      "summary": "arXiv:2609.09727v2 Announce Type: replace Abstract: This paper proposes a fully wave-domain realization of a wideband multiuser multiple-input multiple-output orthogonal frequency-division multiplexing (MU-MIMO OFDM) transmitter. A cascaded stacked intelligent metasurface (SIM) structure implements transmitter-side...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 66,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Multi-AP Cooperative Distance Bounding in Cell-Free Massive MIMO Networks",
-      "link": "https://arxiv.org/abs/2612.25185",
-      "summary": "arXiv:2612.25185v1 Announce Type: new Abstract: Distance bounding (DB) protocols enable a verifier to establish a provable upper bound on its physical distance to a prover by measuring the round-trip time of challenge-response exchanges. This paper introduces multi-access point (AP) cooperative distance bounding...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 66,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Nosy Neighbors: Real-Time Cross-Operator SRS Acquisition with O-RAN dApps",
-      "link": "https://arxiv.org/abs/2612.27047",
-      "summary": "arXiv:2612.27047v1 Announce Type: new Abstract: Cooperative spectrum sharing lets operators reuse a band by protecting each other's users with spatial nulls, but it requires each base station to know the channel toward the other operator's users. We show that this foreign channel can be acquired over the air today,...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "moveis"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 66,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Impact of Joint Reciprocity Calibration Errors on Backscatter Communication in Distributed MIMO",
-      "link": "https://arxiv.org/abs/2612.26267",
-      "summary": "arXiv:2612.26267v1 Announce Type: new Abstract: This paper investigates how joint reciprocity calibration errors degrade coherent beamforming gain and direct-link interference suppression in a distributed antenna system serving a passive backscatter device. A signal model incorporating phase calibration uncertainty is...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 64,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "ResEMGNet: A Lightweight Residual Deep Learning Architecture for Neuromuscular Disorder Detection from Raw EMG Signals",
-      "link": "https://arxiv.org/abs/2309.10756",
-      "summary": "arXiv:2309.10756v5 Announce Type: replace Abstract: Amyotrophic Lateral Sclerosis (ALS) and Myopathy are debilitating neuromuscular disorders that demand accurate and efficient diagnostic approaches. In this study, we harness the power of deep learning techniques to detect ALS and Myopathy. Convolutional Neural...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 64,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Early Reactive Jamming Detection in LoRaWAN for Resource-Constrained Gateways",
-      "link": "https://arxiv.org/abs/2612.25173",
-      "summary": "arXiv:2612.25173v1 Announce Type: new Abstract: The rapid growth of Internet of Things deployments has increased the vulnerability of wireless networks to security threats, particularly reactive jamming in low power wide area networks, such as LoRaWAN. Reactive jamming poses a severe yet difficult to detect threat due...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "iot",
-        "radar_militar"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 64,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Shape-Conditioned Autoencoder for Multiple Nakagami-m Interference Distributions",
-      "link": "https://arxiv.org/abs/2612.26782",
-      "summary": "arXiv:2612.26782v1 Announce Type: new Abstract: In spectrum-sharing systems, interference with identical average power can exhibit different statistical properties, requiring different constellation geometries and detection rules. To avoid separate transceiver optimization for each interference condition, we propose a...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "satelite"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 63,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Bias-Aware Joint Optimization of Task Processing and Synchronization in Task-Driven Cognitive Digital Twins",
-      "link": "https://arxiv.org/abs/2612.25250",
-      "summary": "arXiv:2612.25250v1 Announce Type: cross Abstract: Cognitive digital twins (CDTs) support complex task execution by integrating semantic communication, digital twin (DT) state representation, knowledge retrieval, and contextual reasoning. In this paper, we study the joint optimization of task processing and...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 62,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Joint Design of Transmit and Pinching Beamforming for Multi-User Wideband Pinching Antenna Systems",
-      "link": "https://arxiv.org/abs/2612.26029",
-      "summary": "arXiv:2612.26029v1 Announce Type: new Abstract: The pinching antenna system (PASS) offers a promising approach to spatial channel reconfiguration in high-frequency wireless communications through flexible antenna deployment along waveguides. However, most existing beamforming designs for PASS have been developed under...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 60,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Edge AI-Enabled Task-Oriented Semantic Communications for Next-Generation Wireless Mobile Networks",
-      "link": "https://arxiv.org/abs/2612.25655",
-      "summary": "arXiv:2612.25655v1 Announce Type: new Abstract: Task-oriented semantic communication reduces network load by transmitting only task-relevant semantic information rather than all raw data, and its effectiveness depends on the matched knowledge bases (KBs) between the transmitter and receiver. However, KB matching...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 60,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Control-Compute Governance in Agentic AI-RAN: AI Agents as Both Controllers and Workloads",
-      "link": "https://arxiv.org/abs/2610.04578",
-      "summary": "arXiv:2610.04578v2 Announce Type: replace Abstract: Recent advances in artificial intelligence-radio access network (AI-RAN) are placing large language model (LLM)-driven agents within the open RAN (O-RAN) control hierarchy. A promising deployment for this agentic AI-RAN co-locates LLM inference with physical-layer...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "moveis"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 59,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Alias-Aware Channel Extrapolation for Upper Mid-Band Systems under Mobility: A Spatial-Frequency-Temporal Tensor Learning Approach",
-      "link": "https://arxiv.org/abs/2607.24330",
-      "summary": "arXiv:2607.24330v2 Announce Type: replace Abstract: Upper mid-band massive multiple-input multiple-output (MIMO) offers a favorable capacity-coverage trade-off for next-generation wireless systems, but its large antenna arrays, wide bandwidths, and faster temporal variation under mobility substantially increase the...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 58,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Robust Site-Specific Learning for Cellular Positioning Using Digital Twins",
-      "link": "https://arxiv.org/abs/2612.04913",
-      "summary": "arXiv:2612.04913v2 Announce Type: replace Abstract: We investigate data-driven models for positioning based on uplink RF signatures in wideband MIMO cellular systems, focusing on dense urban environments where GNSS-based positioning often incurs large errors. Multipath propagation in such settings leads to...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis",
-        "antenas",
-        "satelite"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 58,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Block Tensor Rank of Sum-Rank Metric Codes",
-      "link": "https://arxiv.org/abs/2606.14205",
-      "summary": "arXiv:2606.14205v2 Announce Type: replace Abstract: Sum-rank codes provide a generalized framework for Hamming and rank-metric codes, with codewords represented as tuples of matrices and weight given by the sum of the block ranks. In this paper, we introduce and study a block-tensor-rank invariant for sum-rank metric...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 58,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "The Capacity of a One-Bit MIMO Channel Almost Never Has an Exact Expression: Non-Analyticity in the Power",
-      "link": "https://arxiv.org/abs/2612.27133",
-      "summary": "arXiv:2612.27133v1 Announce Type: new Abstract: We study the capacity $C(H,P)$ of the MIMO channel with one-bit output quantization, $Y=\\mathrm{sign}(Hx+Z)$, with channel knowledge at the transmitter, as a function of the power $P$. We call a function an exact expression if it equals $C(H,\\cdot)$ on $(0,\\infty)$ and...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 56,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Inertial Sensor-Based Estimation of Vertebral Orientation Changes for Image-Guided Spinal Surgery",
-      "link": "https://arxiv.org/abs/2612.26813",
-      "summary": "arXiv:2612.26813v1 Announce Type: new Abstract: Goal: The aim of this work is a proof of concept for vertebra displacement detection during computed tomography (CT)-based spinal surgery to reduce risks of complications and serious injuries. Methods: We propose an online estimation scheme for changes in vertebrae...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 53,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Feedback Capacity of ARMA Gaussian Channels: A Hermite Interpolation Approach",
-      "link": "https://arxiv.org/abs/2612.26803",
-      "summary": "arXiv:2612.26803v1 Announce Type: new Abstract: We study higher-order Schalkwijk--Kailath (SK) linear feedback schemes for discrete-time additive Gaussian channels with stationary, causally invertible autoregressive moving-average noise of order $(p, q)$, denoted by ARMA$(p, q)$. In an order-$d$ scheme SK$(d)$, a...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 52,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Privacy-Preserving Multi-Agent Reinforcement Learning for Fair Peer-to-Peer Energy Trading in Community Microgrids",
-      "link": "https://arxiv.org/abs/2612.25925",
-      "summary": "arXiv:2612.25925v1 Announce Type: new Abstract: The objective of this study is to train peer-to-peer (P2P) trading agents for a community microgrid with a formal privacy guarantee for household data and a fairness term in the reward. The proposed method, DPF-MAPPO, pretrains a shared multi-agent policy on public...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 48,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Neural Control of Nonlinear Systems with Guaranteed Stability via Direct Parameterization and Lipschitz Bound",
-      "link": "https://arxiv.org/abs/2612.26351",
-      "summary": "arXiv:2612.26351v1 Announce Type: new Abstract: In this study, we address a challenging question in learning-based control: how to employ a neural controller for nonlinear systems while still guaranteeing stability of the system. This study introduces an entirely new training approach for feedforward neural networks,...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 48,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Interpretable Models for Reinforcement Learning in Constrained Control",
-      "link": "https://arxiv.org/abs/2612.25553",
-      "summary": "arXiv:2612.25553v1 Announce Type: cross Abstract: Model-based reinforcement learning for constrained control requires interpretable models of how actions and physical mechanisms determine state evolution. We study model-based reinforcement learning for systems with known convex state constraints, nonsmooth dissipative...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 48,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Performance Analysis of Differential Space-Time Line Code",
-      "link": "https://arxiv.org/abs/2612.25582",
-      "summary": "arXiv:2612.25582v1 Announce Type: new Abstract: We analytically characterize the bit error rate (BER) performance of M-ary phase-shift keying (M-PSK) differential space-time line code (Diff-STLC). We first show that the bounded maximum-likelihood (ML) receiver preserves the decision regions of the conventional joint...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 45,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Finite-Alphabet Action-Risk Design for Semantic Communication under Packet Erasures",
-      "link": "https://arxiv.org/abs/2612.26515",
-      "summary": "arXiv:2612.26515v1 Announce Type: new Abstract: Semantic communication for control is ultimately judged by the physical action applied after decoding and fallback. We develop a source-conditioned excess-drift matrix that assigns a one-step Lyapunov cost to each source--action pair and scores finite-alphabet...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 45,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Field Sizes of Maximum Distance Profile Convolutional Codes: Constructions and Lower Bounds",
-      "link": "https://arxiv.org/abs/2612.26570",
-      "summary": "arXiv:2612.26570v1 Announce Type: new Abstract: Convolutional codes are well suited to delay-sensitive communication owing to their ability to recover sequentially generated data through sliding-window decoding. In this paper, we study the field-size requirements of maximum distance profile (MDP) convolutional codes...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 45,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Understanding the Behavior of Belief Propagation",
-      "link": "https://arxiv.org/abs/2209.05464",
-      "summary": "arXiv:2209.05464v1 Announce Type: cross Abstract: Probabilistic graphical models are a powerful concept for modeling high-dimensional distributions. Besides modeling distributions, probabilistic graphical models also provide an elegant framework for performing statistical inference; because of the high-dimensional...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 45,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Data-Driven Global Stabilization of Unknown Infinite Networks",
-      "link": "https://arxiv.org/abs/2604.11024",
-      "summary": "arXiv:2604.11024v2 Announce Type: replace Abstract: This paper develops a direct data-driven framework for infinite networks with unknown nonlinear polynomial subsystems, enabling the synthesis of controllers that ensure the entire network is uniformly globally asymptotically stable (UGAS). To address scalability...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 44,
-      "date": "2026-12-17T05:00:00+00:00",
-      "ts": 1797483600.0
-    },
-    {
-      "title": "Telecom News: VodafoneZiggo, Eutelsat, Germany 5G Spectrum",
-      "link": "https://telecomlead.com/news/telecom-news-vodafoneziggo-eutelsat-germany-5g-spectrum-mds-telecom-geespace-ooredoo-129149",
-      "summary": "The latest telecom news includes announcements on VodafoneZiggo, Eutelsat, Germany 5G Spectrum, and others. VodafoneZiggo Deploys Over 2,200 5G Sites in Two Years Using Sitetracker Dutch telecom operator VodafoneZiggo has completed more than 2,200 new and upgraded 5G sites over two years using Sitetracker’s Asset...",
-      "source": "Telecom Lead",
-      "themes": [
-        "moveis",
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 55,
-      "date": "2026-12-17T04:43:52+00:00",
-      "ts": 1797482632.0
     },
     {
       "title": "Scale-Across DCI: Comparing the Forecasts and the Optical Options (800ZR, 800G ZR+, 1600ZR, Coherent-Lite)",
@@ -904,6 +1012,20 @@
       "ts": 1797446409.0
     },
     {
+      "title": "AT&T hits 70% open RAN traffic target",
+      "link": "https://www.mobileworldlive.com/ranvendors/att-hits-70-open-ran-traffic-target/",
+      "summary": "AT&T achieved its open RAN goal on schedule with 70% of its wireless network traffic now running on open-capable platforms, delivering on a target it set three years ago when it struck a deal with Ericsson worth up to $14 billion. The post AT&T hits 70% open RAN traffic target appeared first on Mobile World Live .",
+      "source": "Mobile World Live",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 60,
+      "date": "2026-12-16T16:57:53+00:00",
+      "ts": 1797440273.0
+    },
+    {
       "title": "Digita and STREAMWIDE Keep Private 5G Communications Running When External Networks Fail",
       "link": "https://tecknexus.com/digita-streamwide-mission-critical-private-5g-nordics/",
       "summary": "Digita and STREAMWIDE have partnered to embed mission-critical communications in Digita's private 5G service, so voice, video and data keep working when external connections are lost. TeckNexus explains how the managed service works, what it replaces, each partner's track record, the civil and defence angle, and what...",
@@ -931,6 +1053,20 @@
       "relevance": 39,
       "date": "2026-12-16T16:14:56+00:00",
       "ts": 1797437696.0
+    },
+    {
+      "title": "Verizon scores neutral host network deal with credit union",
+      "link": "https://www.mobileworldlive.com/verizon/verizon-scores-neutral-host-network-deal-with-credit-union/",
+      "summary": "Verizon Business will replace end-of-life distributed antenna systems across US credit union Navy Federal's main campuses with neutral host networks built on an Ericsson platform. The post Verizon scores neutral host network deal with credit union appeared first on Mobile World Live .",
+      "source": "Mobile World Live",
+      "themes": [
+        "antenas"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 43,
+      "date": "2026-12-16T14:20:27+00:00",
+      "ts": 1797430827.0
     },
     {
       "title": "SpaceX targets historic rocket recovery on next Starship flight",
@@ -975,18 +1111,78 @@
       "ts": 1797426371.0
     },
     {
-      "title": "Europe Launches €225 Million 6G Funding Program to Accelerate AI-Native Networks and Commercial Deployment",
-      "link": "https://telecomlead.com/6g/europe-6g-funding-2027-ai-native-telecom-networks-129145",
-      "summary": "The Smart Networks and Services Joint Undertaking (SNS JU) has unveiled its Research and Innovation Work Programme 2027, allocating €225 million in European Union funding to accelerate 6G technology development, large-scale network trials, AI-native telecommunications infrastructure, cybersecurity and semiconductor...",
-      "source": "Telecom Lead",
+      "title": "Skylo launches D2D operator stack",
+      "link": "https://www.mobileworldlive.com/network-tech/skylo-launches-d2d-operator-stack/",
+      "summary": "Skylo Technologies launched its full direct-to-device stack for operators, asserting a significant advance in the ability to add satellite connectivity to existing technology mixes. The post Skylo launches D2D operator stack appeared first on Mobile World Live .",
+      "source": "Mobile World Live",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 43,
+      "date": "2026-12-16T11:58:05+00:00",
+      "ts": 1797422285.0
+    },
+    {
+      "title": "Mplify contributes standards to OTel 2.5",
+      "link": "https://www.mobileworldlive.com/ai-cloud/mplify-contributes-standards-to-otel-2-5/",
+      "summary": "Industry alliance Mplify contributed selected standards material to AT&T's OTel 2.5 telecom-specific large language model through the GSMA’s Open Telco AI initiative, aiming to automate network-as-a-service supply chains for AI. The post Mplify contributes standards to OTel 2.5 appeared first on Mobile World Live .",
+      "source": "Mobile World Live",
+      "themes": [
+        "geral"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 47,
+      "date": "2026-12-16T09:54:19+00:00",
+      "ts": 1797414859.0
+    },
+    {
+      "title": "Samsung, KDDI broaden AI-RAN push",
+      "link": "https://www.mobileworldlive.com/samsung/samsung-kddi-broaden-ai-ran-push/",
+      "summary": "Samsung Electronics and KDDI expanded a partnership to speed AI-native open RAN rollouts across Japan, pairing a new baseband unit with software developed for the technology's workloads. The post Samsung, KDDI broaden AI-RAN push appeared first on Mobile World Live .",
+      "source": "Mobile World Live",
       "themes": [
         "moveis"
       ],
       "research": false,
+      "countries": [
+        "jp",
+        "kr"
+      ],
+      "relevance": 44,
+      "date": "2026-12-16T09:42:43+00:00",
+      "ts": 1797414163.0
+    },
+    {
+      "title": "Rocket Lab wins FCC approval for $8B Iridium deal",
+      "link": "https://www.mobileworldlive.com/north-america/rocket-lab-wins-fcc-approval-for-8b-iridium-deal/",
+      "summary": "The US Federal Communications Commission approved Rocket Lab's $8 billion acquisition of Iridium Communications, clearing the way for it to take over the satellite operator's 66-satellite constellation and L-band spectrum for direct-to-device services. The post Rocket Lab wins FCC approval for $8B Iridium deal...",
+      "source": "Mobile World Live",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
       "countries": [],
-      "relevance": 56,
-      "date": "2026-12-16T12:38:12+00:00",
-      "ts": 1797424692.0
+      "relevance": 46,
+      "date": "2026-12-16T09:37:55+00:00",
+      "ts": 1797413875.0
+    },
+    {
+      "title": "LG, T-Mobile US test AI automotive antenna",
+      "link": "https://www.mobileworldlive.com/industry/lg-t-mobile-us-test-ai-automotive-antenna/",
+      "summary": "LG Electronics dialled-up the role software-defined antennas would play in delivering telematics systems using AI, lining up presentations of its approach following tests using T-Mobile US’ 5G network. The post LG, T-Mobile US test AI automotive antenna appeared first on Mobile World Live .",
+      "source": "Mobile World Live",
+      "themes": [
+        "moveis",
+        "antenas"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 58,
+      "date": "2026-12-16T09:22:42+00:00",
+      "ts": 1797412962.0
     },
     {
       "title": "ISAC and RF Drone Detection: Building a Layered Picture with Sensor Fusion",
@@ -1197,20 +1393,6 @@
       "relevance": 43,
       "date": "2026-12-09T17:03:11+00:00",
       "ts": 1796835791.0
-    },
-    {
-      "title": "Equatys targets mobile satellite services by end 2029",
-      "link": "https://www.lightreading.com/satellite/equatys-targets-mobile-satellite-services-by-end-2029",
-      "summary": "Space42 and Viasat formally establish direct-to-device mobile satellite joint venture Equatys and award contract to Viasat for the first 160 satellites for $2.6 billion. #pressrelease",
-      "source": "Light Reading",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 39,
-      "date": "2026-12-09T16:56:55+00:00",
-      "ts": 1796835415.0
     },
     {
       "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
