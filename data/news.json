@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19T02:58:40.348319+00:00",
-  "count": 111,
+  "generated_at": "2026-12-19T11:11:51.384310+00:00",
+  "count": 79,
   "theme_counts": {
-    "moveis": 56,
-    "fibra": 18,
-    "antenas": 11,
+    "moveis": 43,
+    "fibra": 15,
+    "antenas": 4,
     "iot": 1,
-    "satelite": 22,
-    "radar_militar": 18,
+    "satelite": 20,
+    "radar_militar": 10,
     "radiocom": 0,
     "tv": 0,
-    "geral": 23
+    "geral": 12
   },
   "country_counts": {
     "br": 2,
@@ -19,9 +19,9 @@
     "in": 3,
     "jp": 1,
     "kr": 1,
-    "cn": 6
+    "cn": 5
   },
-  "research_count": 31,
+  "research_count": 2,
   "sources": [
     {
       "source": "Light Reading",
@@ -65,8 +65,8 @@
     },
     {
       "source": "Total Telecom",
-      "status": "ok (10 itens)",
-      "kept": 3
+      "status": "ERRO: HTTP Error 403: Forbidden",
+      "kept": 0
     },
     {
       "source": "TeckNexus",
@@ -75,7 +75,7 @@
     },
     {
       "source": "Telecoms Tech News",
-      "status": "ok (0 itens)",
+      "status": "ERRO: HTTP Error 502: Bad Gateway",
       "kept": 0
     },
     {
@@ -150,23 +150,23 @@
     },
     {
       "source": "arXiv eess.SP",
-      "status": "ok (39 itens)",
-      "kept": 8
+      "status": "ok (0 itens)",
+      "kept": 0
     },
     {
       "source": "arXiv cs.NI",
-      "status": "ok (26 itens)",
-      "kept": 8
+      "status": "ok (0 itens)",
+      "kept": 0
     },
     {
       "source": "arXiv cs.IT",
-      "status": "ok (66 itens)",
-      "kept": 8
+      "status": "ok (0 itens)",
+      "kept": 0
     },
     {
       "source": "arXiv eess.SY",
-      "status": "ok (55 itens)",
-      "kept": 5
+      "status": "ok (0 itens)",
+      "kept": 0
     },
     {
       "source": "FCC Headlines",
@@ -454,423 +454,6 @@
       "relevance": 47,
       "date": "2026-12-18T06:34:58+00:00",
       "ts": 1797575698.0
-    },
-    {
-      "title": "Orientation-Aware Deep Learning Framework for RSSI-Based Indoor Localization in RIS-Aided mmWave Systems",
-      "link": "https://arxiv.org/abs/2610.21043",
-      "summary": "arXiv:2610.21043v2 Announce Type: replace-cross Abstract: Reconfigurable intelligent surface (RIS)-aided millimeter wave (mmWave) systems provide directional measurements of received power for indoor localization, but device orientation changes the fingerprints. This work proposes an orientation-aware dual-stream...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 72,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Performance Analysis of Multi-RIS-assisted Integrated Sensing and Communication Networks",
-      "link": "https://arxiv.org/abs/2612.27306",
-      "summary": "arXiv:2612.27306v1 Announce Type: cross Abstract: Integrated sensing and communication (ISAC) is emerging as a key sixth-generation (6G) enabling technology by tightly integrating wireless sensing and data transmission through shared spectrum, waveforms, and hardware. However, blockage-sensitive high-frequency links...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "moveis",
-        "antenas",
-        "radar_militar"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 71,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Waveform Selection for Terahertz-Band UAV-to-UAV Integrated Sensing and Communications: A Comparative Study",
-      "link": "https://arxiv.org/abs/2612.28256",
-      "summary": "arXiv:2612.28256v1 Announce Type: new Abstract: The selection of the integrated sensing and communication (ISAC) waveform is critical for addressing the performance-complexity trade-off in Terahertz (THz) band uncrewed aerial vehicle (UAV) scenarios. This study compares six ISAC waveforms, namely orthogonal frequency...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "radar_militar"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 70,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "6G NeXt - Joint Communication and Compute Mobile Network: Use Cases and Architecture",
-      "link": "https://arxiv.org/abs/2612.28095",
-      "summary": "arXiv:2612.28095v1 Announce Type: cross Abstract: The research on the new generation mobile networks is currently in the phase of defining the key technologies to make 6G successful. Hereby, the research project 6G NeXt is aiming to provide a tight integration between the communication network, consisting of the radio...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 70,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Power Amplifier Distortion Compensation in OFDM ISAC via Cross-Frame Response Transfer",
-      "link": "https://arxiv.org/abs/2612.28390",
-      "summary": "arXiv:2612.28390v1 Announce Type: new Abstract: Orthogonal frequency division multiplexing (OFDM)-based integrated sensing and communication (ISAC) supports target detection and estimation by reusing communication waveforms, but power amplifier (PA) nonlinearity and memory effect degrade the sensing performance....",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "radar_militar"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 66,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Spatially Generalizable 3D Human Pose Estimation Using Distributed Streamlined mmWave Radars",
-      "link": "https://arxiv.org/abs/2612.28641",
-      "summary": "arXiv:2612.28641v1 Announce Type: cross Abstract: Millimeter-wave (mmWave) radar offers privacy advantages and robustness to lighting variations for 3D human pose estimation. However, limited spatial generalization and the cost of high-resolution radar hardware hinder its widespread application. To address these...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis",
-        "radar_militar"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 66,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Diversity and Multiplexing in MIMO ISAC",
-      "link": "https://arxiv.org/abs/2612.28202",
-      "summary": "arXiv:2612.28202v1 Announce Type: new Abstract: In multiple-input and multiple-output (MIMO) integrated sensing and communication (ISAC) systems, sensing and communication (S&C) compete over shared resources, bringing the S&C tradeoff to the forefront of research. However, a joint characterization of the three-way...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "moveis",
-        "antenas",
-        "radar_militar"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 66,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Robust Transmission Optimization for Multi-RIS-Assisted Cell-Free Networks via Operator-Valued Free Probability",
-      "link": "https://arxiv.org/abs/2612.28447",
-      "summary": "arXiv:2612.28447v1 Announce Type: new Abstract: This paper investigates robust transmission optimization in multi-RIS-assisted cell-free networks under uplink-downlink channel uncertainty. To address the challenges posed by non-centered channels, complex spatial correlations, and multi-link coupling in ergodic SINR...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "antenas",
-        "satelite"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 64,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "3D Obstacle Aware Mobile Integrated Access and Backhaul Deployment for Seaports with OAI Calibration",
-      "link": "https://arxiv.org/abs/2612.27268",
-      "summary": "arXiv:2612.27268v1 Announce Type: new Abstract: Industrial environments such as seaports pose significant challenges to wireless communications due to dense obstacles and severe propagation impairments. This limits the effectiveness of conventional fixed base station deployments. This work investigates terrestrial...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "moveis"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 63,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Uplink Channel Estimation for Multi-User MISO Systems Assisted by a Fluid Reconfigurable Intelligent Surface",
-      "link": "https://arxiv.org/abs/2605.16609",
-      "summary": "arXiv:2605.16609v2 Announce Type: replace Abstract: Fluid reconfigurable intelligent surfaces (FRISs) have recently emerged as a promising paradigm for wireless communications, wherein the reflecting elements can dynamically select their effective radiating positions from a dense preset grid, thereby introducing an...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "antenas",
-        "satelite"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 62,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "On Pareto-Optimal Input Distributions for Integrated Sensing and Communications",
-      "link": "https://arxiv.org/abs/2611.27022",
-      "summary": "arXiv:2611.27022v4 Announce Type: replace Abstract: ISAC systems enable simultaneous data transmission and environmental sensing leveraging a common stochastic waveform. Characterizing the optimal statistical structure of the waveform and the associated estimation-information performance limits is of central interest...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "radar_militar"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 62,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Reference Signal Pattern Design for Multi-Target Sensing in OFDM ISAC Systems",
-      "link": "https://arxiv.org/abs/2612.27621",
-      "summary": "arXiv:2612.27621v1 Announce Type: new Abstract: This paper proposes a reference signal (RS) pattern-design framework for multi-target sensing in OFDM-based ISAC systems. To begin with, we formulate a sparse delay-Doppler sensing model and prove that the mutual coherence of the sensing dictionary equals the normalized...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "radar_militar"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 60,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "The CRB--Rate Region of MIMO Integrated Sensing and Communication: Exact Structure and Second-Order Asymptotics in the Coherence Length",
-      "link": "https://arxiv.org/abs/2612.27528",
-      "summary": "arXiv:2612.27528v1 Announce Type: new Abstract: In multi-antenna integrated sensing and communication, one block of T channel uses carries data and probes a target; the Cramer-Rao bound for sensing is governed by the sample covariance of the block, whereas the rate requires a random block. Closed-form results exist...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "moveis",
-        "antenas",
-        "radar_militar"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 60,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Toward Wireless Foundation Models: Architecture, Training Pipeline, and Case Study",
-      "link": "https://arxiv.org/abs/2612.27269",
-      "summary": "arXiv:2612.27269v1 Announce Type: new Abstract: Driven by the intelligentization of 6G networks, Wireless Foundation Models (WFMs) have become a new paradigm of future networks by establishing unified representations for heterogeneous communication and sensing data, while supporting multimodal inputs, multi-task...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "moveis"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 58,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "From Explainability to Operational Verification using Symbolic AI for Deep Reinforcement Learning in Mobile Networks",
-      "link": "https://arxiv.org/abs/2612.27424",
-      "summary": "arXiv:2612.27424v1 Announce Type: new Abstract: The operational success of future 6th-generation (6G) mobile networks will depend on the effective deployment of Deep Reinforcement Learning (DRL) agents that optimize network decisions in real-time. However, their closed-box nature hinders adoption, as they lack both...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "moveis"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 58,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Vessel Speed and Course from Single Subsea Telecom Fiber Using a Dual-Component Velocity Network",
-      "link": "https://arxiv.org/abs/2612.28476",
-      "summary": "arXiv:2612.28476v1 Announce Type: new Abstract: We present a DAS-based ML framework that estimates vessel speed and course from a subsea telecom fiber without AIS. Over 23 test days, it achieves median errors of 0.57 m/s and 4.0$^\\circ$ across 286 vessels.",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "fibra"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 57,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "An Orthogonal Approximate Message Passing Framework for Multiuser Communications",
-      "link": "https://arxiv.org/abs/2606.26777",
-      "summary": "arXiv:2606.26777v2 Announce Type: replace Abstract: We solve the open problem of constructing a Bayes-optimal iterative signal recovery algorithm for linear-Gaussian \\emph{multiuser} communication systems with random precoding at the transmitters. Specifically, we consider the received signal model $\\yv = \\sum_{u}...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 55,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Intelligent Sensing-Aware Network Control: Joint Orchestration of SOP and DAS Monitoring in a ROADM Mesh Network",
-      "link": "https://arxiv.org/abs/2612.28079",
-      "summary": "arXiv:2612.28079v1 Announce Type: new Abstract: We demonstrate sensing-aware control of a four-ROADM mesh, combining SOP monitoring, shared DAS and link telemetry. A typed decision model coordinates sensing assignments with lightpath protection and restoration, with execution feedback informing subsequent decisions.",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "fibra"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 54,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "WiScout: A Radio-Visual Digital Twin for On-Site WiFi Deployment Planning",
-      "link": "https://arxiv.org/abs/2612.28046",
-      "summary": "arXiv:2612.28046v1 Announce Type: cross Abstract: WiFi deployment planning traditionally requires technicians to evaluate candidate access point (AP) placements using prior layout information. Recent wireless digital twins enable site-specific propagation modeling and deployment optimization, but often depend on...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 54,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "A Generalized Plant Perspective on Linear-Convex Feedback Optimization",
-      "link": "https://arxiv.org/abs/2606.14471",
-      "summary": "arXiv:2606.14471v3 Announce Type: replace Abstract: Feedback optimization is a control approach for driving dynamical systems to the solution of an optimization problem by interconnecting the plant with an algorithm. Existing stability guarantees typically rely on timescale separation, enforced by conservative gain...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 53,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Entropic $q$-polymatroids and representability by rank-metric codes",
-      "link": "https://arxiv.org/abs/2612.29205",
-      "summary": "arXiv:2612.29205v1 Announce Type: new Abstract: We study entropic $q$-polymatroids and their representability by rank-metric codes. We show that every representable $q$-polymatroid is entropic and that the closure of the entropic $q$-rank region is compact and convex. Transferring information and linear-rank...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 52,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Online Model Splitting and Layer Migration for Split Federated Learning in Wireless Networks",
-      "link": "https://arxiv.org/abs/2612.27874",
-      "summary": "arXiv:2612.27874v1 Announce Type: new Abstract: We study online model splitting for split federated learning (SFL) over time-varying wireless networks under long-term client communication-computing budgets. While dynamic cut-layer selection is essential for SFL under time-varying wireless channels, it introduces...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 51,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Port-Symmetry Limits and Joint Row-Port Mixing for Single-Packet Blind-Mode Recovery in Pattern-Reconfigurable MIMO",
-      "link": "https://arxiv.org/abs/2612.27721",
-      "summary": "arXiv:2612.27721v1 Announce Type: new Abstract: Pattern-reconfigurable MIMO (PR-MIMO) arrays switch modes between sounding and data, making single-packet recovery of unsounded (blind) modes vital to avoid $M$-fold pilot overhead. We prove a converse law: transmit-port equivariance ($G_1 \\subset \\cdots \\subset K$)...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 50,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Transport-Aware Digital-Model based Distributed Control Approach for Job Shops with Autonomous Vehicles",
-      "link": "https://arxiv.org/abs/2612.28116",
-      "summary": "arXiv:2612.28116v1 Announce Type: new Abstract: In flexible manufacturing systems served by mobile vehicles, transport delays and congestion affect production scheduling. This paper extends the digital-model-driven Distributed Control Approach (DCA) for multi-job-shop scheduling to include autonomous vehicles...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 48,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Matryoshka Semantic Learning: Goal-Oriented Wireless Communication",
-      "link": "https://arxiv.org/abs/2612.29112",
-      "summary": "arXiv:2612.29112v1 Announce Type: new Abstract: Semantic communication seeks to transmit only task-relevant information. In practice, the available communication bandwidth, computing power, and task requirements are often unknown during model training and can change at deployment. A fixed-capacity semantic...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 48,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Uncertainty-Aware Deep Kernel Gaussian Process Estimation for Proximal Policy Optimisation Control in Mixed Autonomy Traffic Systems",
-      "link": "https://arxiv.org/abs/2612.28538",
-      "summary": "arXiv:2612.28538v1 Announce Type: cross Abstract: Autonomous vehicle (AV) control with reinforcement learning (RL) policy generation has been an active area of research. However, most state-of-the-art methods assume that data is available and sufficient for training, whereas in a practical traffic system, some data...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 48,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "A Hybrid Dynamic Model and Parameter Estimation Method for Accurately Simulating Overhead Cranes With Friction",
-      "link": "https://arxiv.org/abs/2509.13330",
-      "summary": "arXiv:2509.13330v3 Announce Type: replace Abstract: This article presents a new approach to accurately simulating 3D overhead cranes with friction. Although nonlinear friction dynamics has a significant impact on these systems, accurately modeling this phenomenon in simulations is a significant challenge. Traditional...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 48,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Characterization of Galois Self-Orthogonal BCH Codes and Solutions to Two Open Problems",
-      "link": "https://arxiv.org/abs/2612.28379",
-      "summary": "arXiv:2612.28379v1 Announce Type: new Abstract: In this paper, we extend the study of Euclidean and Hermitian self-orthogonal Bose--Chaudhuri--Hocquenghem (BCH) codes to the \\(\\ell\\)-Galois setting. We establish a sufficient and necessary condition to BCH \\(\\ell\\)-Galois self-orthogonality. Applying this criterion, we...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 45,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
-    },
-    {
-      "title": "Feedback Capacity and Coding for Channels with Norm-Limited Deterministic Noise",
-      "link": "https://arxiv.org/abs/2612.29259",
-      "summary": "arXiv:2612.29259v1 Announce Type: new Abstract: We study a real additive channel with noiseless feedback and deterministic noise subject to a power constraint $V$. We show that its feedback capacity is $\\frac{1}{2}\\log(1+P/V)$, where $P$ is the input power constraint averaged over messages and maximized over...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 45,
-      "date": "2026-12-18T05:00:00+00:00",
-      "ts": 1797570000.0
     },
     {
       "title": "Eutelsat CEO Says OneWeb and IRIS² Will Rival SpaceX’s Starshield",
@@ -1277,22 +860,6 @@
       "ts": 1797337334.0
     },
     {
-      "title": "China Mobile Jiangsu & Huawei build next-gen agentic BSS, transforming telecom operations from AI-driven to AI-native",
-      "link": "https://totaltele.com/china-mobile-jiangsu-huawei-build-next-gen-agentic-bss-transforming-telecom-operations-from-ai-driven-to-ai-native/",
-      "summary": "Press Release As growth in the traditional telecommunications sector moderates and the market enters an era requiring balanced growth across new and existing customers, operators can no longer rely solely on subscriber expansion and basic connectivity services to sustain revenue and business growth. Customer...",
-      "source": "Total Telecom",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [
-        "cn"
-      ],
-      "relevance": 47,
-      "date": "2026-12-15T10:30:46+00:00",
-      "ts": 1797330646.0
-    },
-    {
       "title": "Co-Designing Telco AI Factories and AI-Native 6G Networks: A Reference Architecture for Asia-Pacific Operators",
       "link": "https://techblog.comsoc.org/2026/12/14/co-designing-telco-ai-factories-and-ai-native-6g-networks-a-reference-architecture-for-asia-pacific-operators/",
       "summary": "by Saad Sheikh, Principal Architect – AI, HPC & Multicloud, with Shazia Hasnie, PhD (IEEE Techblog Editorial Team Member) Introduction: Asia-Pacific (APAC) operators are making two large bets on artificial intelligence (AI) at the same time. The first is the AI factory: rack-scale graphics processing unit (GPU)...",
@@ -1458,20 +1025,6 @@
       "ts": 1796231089.0
     },
     {
-      "title": "Verizon and Boldyn switch on 5G in New York City Subway tunnels",
-      "link": "https://totaltele.com/verizon-and-boldyn-switch-on-5g-in-new-york-city-subway-tunnels/",
-      "summary": "The partnership brings Verizon cell service to key segments of the G and 4/5 lines, enhancing connectivity for riders across Brooklyn, Queens, and Lower Manhattan The post Verizon and Boldyn switch on 5G in New York City Subway tunnels appeared first on Total Telecom .",
-      "source": "Total Telecom",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 51,
-      "date": "2026-12-02T15:07:59+00:00",
-      "ts": 1796224079.0
-    },
-    {
       "title": "one6G Vice-Chair moderates Huawei-UPV 6G workshop",
       "link": "https://one6g.org/one6g-vice-chair-moderates-huawei-upv-6g-workshop/",
       "summary": "one6G Vice-Chair, Prof. Narcís Cardona, moderated the workshop “6G: The Future of Telecommunications” at the Polytechnic University of Valencia (UPV) in Valencia, Spain, on November 30, 2026. Organized by the Huawei-UPV Joint Innovation Center (JIC) and the iTEAM […] The post one6G Vice-Chair moderates Huawei-UPV 6G...",
@@ -1486,21 +1039,6 @@
       "relevance": 50,
       "date": "2026-12-01T12:08:50+00:00",
       "ts": 1796126930.0
-    },
-    {
-      "title": "GeoLinks Expands Intracom Telecom Partnership to Scale Licensed mmWave FWA Across the U.S.",
-      "link": "https://totaltele.com/geolinks-expands-intracom-telecom-partnership-to-scale-licensed-mmwave-fwa-across-the-u-s/",
-      "summary": "Spectrum as a Service meets fiber-class FWA, creating new opportunities for U.S. service providers The post GeoLinks Expands Intracom Telecom Partnership to Scale Licensed mmWave FWA Across the U.S. appeared first on Total Telecom .",
-      "source": "Total Telecom",
-      "themes": [
-        "moveis",
-        "fibra"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 60,
-      "date": "2026-12-01T09:29:28+00:00",
-      "ts": 1796117368.0
     },
     {
       "title": "one6G and Telebrasil sign MoU to strengthen 6G collaboration",
