@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-23T12:50:44.857215+00:00",
-  "count": 119,
+  "generated_at": "2026-12-23T22:23:27.929636+00:00",
+  "count": 99,
   "theme_counts": {
-    "moveis": 54,
-    "fibra": 15,
+    "moveis": 47,
+    "fibra": 8,
     "antenas": 9,
     "iot": 2,
-    "satelite": 29,
-    "radar_militar": 14,
+    "satelite": 24,
+    "radar_militar": 13,
     "radiocom": 0,
     "tv": 0,
-    "geral": 32
+    "geral": 26
   },
   "country_counts": {
     "br": 1,
-    "ru": 1,
+    "ru": 0,
     "il": 1,
-    "in": 2,
-    "jp": 2,
+    "in": 0,
+    "jp": 1,
     "kr": 1,
     "cn": 9
   },
@@ -30,8 +30,8 @@
     },
     {
       "source": "Fierce Network",
-      "status": "ok (25 itens)",
-      "kept": 12
+      "status": "ERRO: HTTP Error 403: Forbidden",
+      "kept": 0
     },
     {
       "source": "Telecoms.com",
@@ -60,7 +60,7 @@
     },
     {
       "source": "The Fast Mode",
-      "status": "ok (0 itens)",
+      "status": "ERRO: HTTP Error 415: Unsupported Media Type",
       "kept": 0
     },
     {
@@ -75,7 +75,7 @@
     },
     {
       "source": "Telecoms Tech News",
-      "status": "ERRO: HTTP Error 502: Bad Gateway",
+      "status": "ok (0 itens)",
       "kept": 0
     },
     {
@@ -86,7 +86,7 @@
     {
       "source": "DataCenterDynamics",
       "status": "ok (20 itens)",
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "Capacity Media",
@@ -95,8 +95,8 @@
     },
     {
       "source": "Telecom Lead",
-      "status": "ok (10 itens)",
-      "kept": 8
+      "status": "ERRO: <urlopen error [Errno 101] Network is unreachable>",
+      "kept": 0
     },
     {
       "source": "3G4G Blog",
@@ -181,7 +181,7 @@
     {
       "source": "Via Satellite",
       "status": "ok (10 itens)",
-      "kept": 6
+      "kept": 5
     },
     {
       "source": "Advanced Television",
@@ -195,11 +195,84 @@
     },
     {
       "source": "European Spaceflight",
-      "status": "ok (10 itens)",
+      "status": "ERRO: HTTP Error 403: Forbidden",
       "kept": 0
     }
   ],
   "items": [
+    {
+      "title": "SpaceX Confirms It Slowed Ukraine’s Starlink Access",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/",
+      "summary": "SpaceX confirmed it lowered speeds for Starlink service in Ukraine, in a statement released Dec. 23, more than two months after the disruptions began. SpaceX stated it made the restrictions […] The post SpaceX Confirms It Slowed Ukraine’s Starlink Access appeared first on Via Satellite .",
+      "source": "Via Satellite",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 52,
+      "date": "2026-12-23T21:23:22+00:00",
+      "ts": 1798061002.0
+    },
+    {
+      "title": "Vodafone leverages physical AI for 4G and 5G antenna trials in Athens, Greece",
+      "link": "https://www.datacenterdynamics.com/en/news/vodafone-leverages-physical-ai-for-4g-and-5g-antenna-trials-in-athens-greece/",
+      "summary": "Network seeks to automate its antennas",
+      "source": "DataCenterDynamics",
+      "themes": [
+        "moveis",
+        "antenas"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 57,
+      "date": "2026-12-23T14:49:44+00:00",
+      "ts": 1798037384.0
+    },
+    {
+      "title": "Private 5G and LTE Market Outlook 2027: Who Builds Networks After the Vendor Shake-Up?",
+      "link": "https://tecknexus.com/private-5g-lte-market-outlook-2027/",
+      "summary": "The private 5G and LTE market is changing hands. As Nokia and Ericsson restructure their enterprise businesses, operators, integrators and neutral hosts are taking on a greater role in delivering and operating networks. TeckNexus examines what this means for enterprises, critical infrastructure and the private...",
+      "source": "TeckNexus",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 60,
+      "date": "2026-12-23T14:34:51+00:00",
+      "ts": 1798036491.0
+    },
+    {
+      "title": "FCC opens early payout path for $835M in Dish Wireless settlements",
+      "link": "https://www.lightreading.com/regulatory-politics/fcc-opens-early-payout-path-for-835m-in-dish-wireless-settlements",
+      "summary": "The FCC cleared a faster payout path for more than 900 Dish Wireless claimants. Payouts will dip into a $2.4 billion trust the FCC set up as a condition of EchoStar's spectrum sales to AT&T and SpaceX.",
+      "source": "Light Reading",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 46,
+      "date": "2026-12-23T14:30:00+00:00",
+      "ts": 1798036200.0
+    },
+    {
+      "title": "7GHz spectrum auction needs a 'use it or share it' rule",
+      "link": "https://www.lightreading.com/wifi/7ghz-spectrum-auction-needs-a-use-it-or-share-it-rule",
+      "summary": "The US and China disagree on whether 6GHz or 7GHz matters more for 6G. Dean Bubley has a different guess: most mobile operators won't make much use of either.",
+      "source": "Light Reading",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [
+        "cn"
+      ],
+      "relevance": 56,
+      "date": "2026-12-23T14:00:00+00:00",
+      "ts": 1798034400.0
+    },
     {
       "title": "A Novel Low-Complexity ISAC Beamforming for Multiuser Massive MIMO",
       "link": "https://arxiv.org/abs/2612.37367",
@@ -619,21 +692,6 @@
       "ts": 1798002000.0
     },
     {
-      "title": "Indonesia Telecom Market: Telkomsel, Indosat and XLSMART Accelerate 5G and Fiber Investments to Drive Revenue Growth",
-      "link": "https://telecomlead.com/4g-lte/indonesia-telecom-market-5g-capex-subscribers-arpu-129210",
-      "summary": "Indonesia’s telecom market is entering a new phase of competition as Telkomsel, Indosat Ooredoo Hutchison and XLSMART expand 5G networks, consolidate infrastructure and strengthen their mobile data and fixed broadband businesses. Rising smartphone penetration, growing demand for video streaming, digital payments,...",
-      "source": "Telecom Lead",
-      "themes": [
-        "moveis",
-        "fibra"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 56,
-      "date": "2026-12-23T04:46:51+00:00",
-      "ts": 1798001211.0
-    },
-    {
       "title": "Next US spectrum auction could top $21bn",
       "link": "https://www.advanced-television.com/2026/12/23/next-us-spectrum-auction-could-top-21bn/",
       "summary": "In April 2027 the FCC will auction off spectrum freed up by the satellite industry (mostly the SES/Intelsat fleet of satellites). The FCC says an initial 25 MHz in the auction is in the “prime, mid-band spectrum” and is for terrestrial usage. While the notice of the upcoming auction (as a Notice of Potential...",
@@ -662,53 +720,6 @@
       "relevance": 45,
       "date": "2026-12-23T01:10:34+00:00",
       "ts": 1797988234.0
-    },
-    {
-      "title": "Telecom news: Rakuten Symphony, VNPT, Two-Year Spectrum Licenses from FCC",
-      "link": "https://telecomlead.com/news/telecom-news-rakuten-symphony-vnpt-two-year-spectrum-licenses-from-fcc-129208",
-      "summary": "The latest telecom news includes announcements on Rakuten Symphony, VNPT, Two-Year Spectrum Licenses from FCC, and others. FCC Introduces Two-Year Spectrum Licenses for Sports and Entertainment Events The Federal Communications Commission (FCC) has introduced streamlined spectrum licensing procedures for sporting...",
-      "source": "Telecom Lead",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [
-        "jp"
-      ],
-      "relevance": 46,
-      "date": "2026-12-23T01:08:10+00:00",
-      "ts": 1797988090.0
-    },
-    {
-      "title": "Telecom news: Yas Kenya, 5G Network Trial in Ghana, T-Mobile, Serve Robotics",
-      "link": "https://telecomlead.com/news/telecom-news-yas-kenya-5g-network-trial-in-ghana-t-mobile-serve-robotics-129204",
-      "summary": "The latest telecom news includes announcements on Yas Kenya, 5G Network Trial in Ghana, T-Mobile, Serve Robotics, and others. EBRD Mobilises €50 Million for Yas’s 4G, 5G and Fiber Network Expansion The European Bank for Reconstruction and Development (EBRD) has completed a €50 million loan syndication to finance Yas’s...",
-      "source": "Telecom Lead",
-      "themes": [
-        "moveis",
-        "fibra"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 59,
-      "date": "2026-12-23T01:01:41+00:00",
-      "ts": 1797987701.0
-    },
-    {
-      "title": "Telecom news: Spectrum Transfers in Nigeria, SK Broadband, Spectrum Licence Extension in Portugal",
-      "link": "https://telecomlead.com/news/telecom-news-spectrum-transfers-in-nigeria-sk-broadband-spectrum-licence-extension-in-portugal-129202",
-      "summary": "The latest telecom news includes announcements on Spectrum Transfers in Nigeria, SK Broadband, Spectrum Licence Extension in Portugal, and others. Nigeria Approves Spectrum Transfers to MTN, Airtel and Globacom The Nigerian Communications Commission (NCC) has provisionally approved spectrum transfers involving Airtel...",
-      "source": "Telecom Lead",
-      "themes": [
-        "fibra"
-      ],
-      "research": false,
-      "countries": [
-        "in"
-      ],
-      "relevance": 49,
-      "date": "2026-12-23T00:58:18+00:00",
-      "ts": 1797987498.0
     },
     {
       "title": "3GPP Boston Plenaries (TSG #114): 6G RAN Progress & Guardrails for 6G Core Network Architecture",
@@ -839,83 +850,6 @@
       "ts": 1797940238.0
     },
     {
-      "title": "FCC opens early payout path for $835M in Dish Wireless settlements",
-      "link": "https://www.lightreading.com/regulatory-politics/fcc-opens-early-payout-path-for-835m-in-dish-wireless-settlements",
-      "summary": "The FCC cleared a faster payout path for more than 900 Dish Wireless claimants. Payouts will dip into a $2.4 billion trust the FCC set up as a condition of EchoStar's spectrum sales to AT&T and SpaceX.",
-      "source": "Light Reading",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 46,
-      "date": "2026-12-22T05:00:00+00:00",
-      "ts": 1797915600.0
-    },
-    {
-      "title": "Telecom news: Nokia, Airtel Africa, Converge, Orange, Russia’s TTK and T8",
-      "link": "https://telecomlead.com/news/telecom-news-nokia-airtel-africa-converge-orange-russias-ttk-and-t8-129198",
-      "summary": "The latest telecom news includes announcements on Nokia, Airtel Africa, Converge, Orange, Russia’s TTK and T8, and others. Nokia and Airtel Africa Deploy Dual-Band Massive MIMO Technology in Zambia Nokia and Airtel Africa have activated what they describe as the world’s first field deployment of dual-band frequency...",
-      "source": "Telecom Lead",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": false,
-      "countries": [
-        "ru",
-        "in"
-      ],
-      "relevance": 48,
-      "date": "2026-12-22T01:07:02+00:00",
-      "ts": 1797901622.0
-    },
-    {
-      "title": "Telecom news: VodafoneZiggo and Ericsson, Global Fiber Peru, Jazz, du",
-      "link": "https://telecomlead.com/news/telecom-news-vodafoneziggo-and-ericsson-global-fiber-peru-jazz-du-129196",
-      "summary": "The latest telecom news includes announcements on VodafoneZiggo, Ericsson, Global Fiber Peru, Jazz, du, and others. VodafoneZiggo and Ericsson Test Upper 6 GHz Spectrum in Netherlands VodafoneZiggo and Ericsson have conducted an upper 6 GHz spectrum trial on a live mobile network in Breda, Netherlands. The field trial...",
-      "source": "Telecom Lead",
-      "themes": [
-        "moveis",
-        "fibra"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 47,
-      "date": "2026-12-22T01:03:00+00:00",
-      "ts": 1797901380.0
-    },
-    {
-      "title": "Telecom news: Eutelsat, MTC Namibia, Optimum, AT&T, T-Mobile, Verizon, AST SpaceMobile",
-      "link": "https://telecomlead.com/news/telecom-news-eutelsat-mtc-namibia-optimum-att-t-mobile-verizon-ast-spacemobile-129194",
-      "summary": "The latest telecom news includes announcements on Eutelsat, MTC Namibia, Optimum, AT&T, T-Mobile, Verizon, AST SpaceMobile, and others. Eutelsat Deploys OneWeb Satellite Backhaul for MTC in Namibia Eutelsat has completed the deployment of OneWeb low Earth orbit satellite connectivity for Mobile Telecommunications...",
-      "source": "Telecom Lead",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 62,
-      "date": "2026-12-22T00:58:25+00:00",
-      "ts": 1797901105.0
-    },
-    {
-      "title": "Telecom news: Deutsche Telekom, Verizon, Optimum",
-      "link": "https://telecomlead.com/news/telecom-news-deutsche-telekom-verizon-optimum-129192",
-      "summary": "The latest telecom news includes announcements on Deutsche Telekom, Huawei, Ericsson, Nokia, Verizon, Optimum, and others. Deutsche Telekom Plans 7,700 Mobile Site Upgrades and 1,300 New Sites in 2027 Deutsche Telekom plans to modernize 7,700 existing mobile sites and construct 1,300 additional sites in Germany during...",
-      "source": "Telecom Lead",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [
-        "cn"
-      ],
-      "relevance": 43,
-      "date": "2026-12-22T00:55:24+00:00",
-      "ts": 1797900924.0
-    },
-    {
       "title": "SpaceX Achieves Historic, Double-Catch Milestone in Starship Launch",
       "link": "https://www.satellitetoday.com/launch/2026/12/21/spacex-catches-super-heavy-booster-and-sends-starship-to-orbit/",
       "summary": "SpaceX caught both the Starship Super Heavy booster and the Starship upper stage for the first time on Tuesday, in a milestone the company called the “holy grail” of rocketry. […] The post SpaceX Achieves Historic, Double-Catch Milestone in Starship Launch appeared first on Via Satellite .",
@@ -986,21 +920,6 @@
       "ts": 1797826763.0
     },
     {
-      "title": "Ovzon Secures Defense Renewal from NATO Customer",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/18/ovzon-secures-defense-renewal-from-nato-customer/",
-      "summary": "Ovzon continues to make progress in the European defense market by winning a new order worth 296 million Swedish krona ($27.9 million). It is a contract renewal with an existing […] The post Ovzon Secures Defense Renewal from NATO Customer appeared first on Via Satellite .",
-      "source": "Via Satellite",
-      "themes": [
-        "satelite",
-        "radar_militar"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 32,
-      "date": "2026-12-18T22:15:18+00:00",
-      "ts": 1797632118.0
-    },
-    {
       "title": "FCC Plans 275 MHz Lower 7 GHz (7125–7400 MHz) Auction ahead of WRC-27 and ITU-R IMT-2030 Frequency Arrangements",
       "link": "https://techblog.comsoc.org/2026/12/18/fcc-plans-275-mhz-lower-7-ghz-7125-7400-mhz-auction-ahead-of-wrc-27-and-itu-r-imt-2030-frequency-arrangements/",
       "summary": "Disclaimer: Google Gemini assisted the author in research and organization of this article. All timelines for 3GPP Release 21 specifications and ITU-R WP5D IMT-2030 RIT/SRIT recommendations (standards), technical claims, and reference links were verified by the author who is 100% responsible for its content....",
@@ -1013,21 +932,6 @@
       "relevance": 39,
       "date": "2026-12-18T21:03:09+00:00",
       "ts": 1797627789.0
-    },
-    {
-      "title": "Senate Democrats Question Commerce Secretary on SpaceX’s Role in BEAD Program",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/18/senate-democrats-question-commerce-secretary-on-spacexs-role-in-bead-program/",
-      "summary": "A group of Democratic senators are questioning Secretary of Commerce Howard Lutnick about delays in the BEAD federal broadband program and SpaceX’s role in the program, alleging that the program […] The post Senate Democrats Question Commerce Secretary on SpaceX’s Role in BEAD Program appeared first on Via Satellite .",
-      "source": "Via Satellite",
-      "themes": [
-        "fibra",
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 32,
-      "date": "2026-12-18T19:46:25+00:00",
-      "ts": 1797623185.0
     },
     {
       "title": "Penang Port Private 5G Reaches 99.95% Availability. Its Data Could Shape Malaysia’s Next Port Networks",
@@ -1376,20 +1280,6 @@
       "ts": 1797429600.0
     },
     {
-      "title": "Eurobites: UK government greenlights BT's takeover of TalkTalk",
-      "link": "https://www.lightreading.com/regulatory-politics/eurobites-uk-government-greenlights-bt-s-takeover-of-talktalk",
-      "summary": "Also in today's EMEA regional roundup: Shareholders launch bid for towerco Inwit; KPN goes 5G SA; Orange boosts West African network.",
-      "source": "Light Reading",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 40,
-      "date": "2026-12-16T13:06:11+00:00",
-      "ts": 1797426371.0
-    },
-    {
       "title": "ISAC and RF Drone Detection: Building a Layered Picture with Sensor Fusion",
       "link": "https://tecknexus.com/isac-rf-drone-detection-sensor-fusion/",
       "summary": "RF detectors hear drone control links and locate pilots; ISAC sees physical reflections, including drones that transmit nothing. This article explains what each sensor sees, compares ISAC with RF, radar, acoustic, optical and Remote ID sensors, shows how 2026 programmes in Poland, the US and Germany combine them, and...",
@@ -1521,21 +1411,6 @@
       "relevance": 39,
       "date": "2026-12-11T21:09:01+00:00",
       "ts": 1797023341.0
-    },
-    {
-      "title": "T-Mobile Signs Multi-Year Deal to Connect 1,700 Serve Robotics Delivery Robots on 5G Advanced",
-      "link": "https://tecknexus.com/t-mobile-serve-robotics-1700-delivery-robots-5g-advanced/",
-      "summary": "T-Mobile and Serve Robotics have signed a multi-year partnership to connect 1,700 autonomous delivery robots to T-Mobile's 5G network and jointly develop physical AI capabilities. We look at what the deal covers, how it builds on December's AI-RAN stadium trial, what is live versus planned, and why uplink, edge...",
-      "source": "TeckNexus",
-      "themes": [
-        "moveis",
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 58,
-      "date": "2026-12-11T15:50:43+00:00",
-      "ts": 1797004243.0
     },
     {
       "title": "Airships and Satellites Square Off to Connect 6G Phones",
@@ -1766,174 +1641,6 @@
       "relevance": 52,
       "date": "2026-11-11T13:13:55+00:00",
       "ts": 1794402835.0
-    },
-    {
-      "title": "Private 5G in 2026: Nokia and Ericsson reshuffle the deck",
-      "link": "https://www.fierce-network.com/wireless/private-5g-2026-nokia-and-ericsson-reshuffle-deck",
-      "summary": "Private 5G is still growing in 2026, but more slowly than expected as Nokia and Ericsson rethink their enterprise bets.",
-      "source": "Fierce Network",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 58,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "FCC advances 7 GHz auction for 5G and 6G",
-      "link": "https://www.fierce-network.com/wireless/fcc-advances-7-ghz-auction-5g-and-6g",
-      "summary": "To the delight of mobile carriers, the FCC is moving ahead with an auction of the lower 7 GHz in 2028.",
-      "source": "Fierce Network",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 55,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "AST SpaceMobile wins first spot with Big 3 JV",
-      "link": "https://www.fierce-network.com/wireless/ast-spacemobile-wins-first-spot-big-3-jv",
-      "summary": "The joint venture formed by AT&T, T-Mobile and Verizon has agreed in principle to a new partnership with AST SpaceMobile as its first strategic direct-to-device (D2D) satellite partner.",
-      "source": "Fierce Network",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 47,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "AT&T says 70% of its traffic now runs on ‘open-capable’ platforms",
-      "link": "https://www.fierce-network.com/wireless/att-says-70-its-traffic-now-runs-open-capable-platforms",
-      "summary": "AT&T achieved what it set out to do: Three years into its open RAN journey, 70% of its wireless traffic is now running on “open-capable” platforms – and Nokia is back, to a degree. Still, analysts question whether “open-capable” is truly open RAN.",
-      "source": "Fierce Network",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 44,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "Intel bets CPUs can carry AI-RAN while Nvidia pushes GPUs",
-      "link": "https://www.fierce-network.com/wireless/intel-bets-cpus-can-carry-ai-ran-while-nvidia-pushes-gpus",
-      "summary": "Intel says its Xeon CPUs can carry AI-RAN today, but can the vRAN leader hold off Nvidia and AMD?",
-      "source": "Fierce Network",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 33,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "SpaceX wants BEAD completely cancelled",
-      "link": "https://www.fierce-network.com/broadband/spacex-wants-bead-completely-cancelled",
-      "summary": "SpaceX says, “To be direct, the existence of Starlink effectively has obviated the need for BEAD, and the program should be cancelled with all of the federal funding returned to U.S. taxpayers in some manner.\"",
-      "source": "Fierce Network",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 33,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "Broadband’s next big challenge: Turning investment into execution",
-      "link": "https://www.fierce-network.com/broadband/broadbands-next-big-challenge-turning-investment-execution",
-      "summary": "From BEAD construction to AI-driven fiber demand, Fierce Network’s latest special report examines the forces reshaping broadband in 2026 and beyond.",
-      "source": "Fierce Network",
-      "themes": [
-        "fibra"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 31,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "Verizon wins deal to overhaul indoor DAS for Navy credit union",
-      "link": "https://www.fierce-network.com/wireless/verizon-wins-deal-overhaul-indoor-das-navy-credit-union",
-      "summary": "Verizon Business announced a new multisite wireless infrastructure contract with Navy Federal Credit Union, the world’s largest credit union.",
-      "source": "Fierce Network",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 31,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "BT's Bannon: AI could drive a revival of private networking",
-      "link": "https://www.fierce-network.com/broadband/bts-bannon-ai-could-drive-revival-private-networking",
-      "summary": "BT’s CTO warns that AI is changing both the economics of networking and the risks of putting critical infrastructure on the public internet.",
-      "source": "Fierce Network",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 23,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "Muscogee Nation turns broadband investment into workforce training opportunity",
-      "link": "https://www.fierce-network.com/broadband/idle-directional-drill-offers-new-workforce-opportunity-muscogee-nation",
-      "summary": "An idle directional drill inspired the Muscogee Nation’s plans to train its own fiber workforce.",
-      "source": "Fierce Network",
-      "themes": [
-        "fibra"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 23,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "The new optical tech poised to rule the data center: NPO, CPO explained",
-      "link": "https://www.fierce-network.com/cloud/new-optical-tech-poised-rule-data-center-npo-cpo-explained",
-      "summary": "Pluggables are running out of road. Near-packaged and co-packaged optics promise to fix AI's networking bottleneck.",
-      "source": "Fierce Network",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 23,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "Orange's Ensarguet: Just using open source isn’t enough",
-      "link": "https://www.fierce-network.com/cloud/just-using-open-source-isnt-enough",
-      "summary": "Orange’s Philippe Ensarguet says carriers must help build, fund and govern the code beneath their networks — or risk losing control of their own infrastructure.",
-      "source": "Fierce Network",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 23,
-      "date": null,
-      "ts": 0
     }
   ]
 }
