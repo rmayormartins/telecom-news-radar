@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-26T21:11:12.761014+00:00",
-  "count": 88,
+  "generated_at": "2026-12-27T03:16:59.230013+00:00",
+  "count": 70,
   "theme_counts": {
-    "moveis": 44,
-    "fibra": 9,
+    "moveis": 35,
+    "fibra": 7,
     "antenas": 2,
-    "iot": 2,
-    "satelite": 23,
+    "iot": 1,
+    "satelite": 20,
     "radar_militar": 5,
     "radiocom": 0,
-    "tv": 1,
-    "geral": 19
+    "tv": 0,
+    "geral": 15
   },
   "country_counts": {
     "br": 1,
     "ru": 0,
     "il": 1,
-    "in": 3,
-    "jp": 2,
-    "kr": 3,
+    "in": 0,
+    "jp": 1,
+    "kr": 2,
     "cn": 9
   },
   "research_count": 1,
@@ -30,8 +30,8 @@
     },
     {
       "source": "Fierce Network",
-      "status": "ok (25 itens)",
-      "kept": 12
+      "status": "ERRO: HTTP Error 403: Forbidden",
+      "kept": 0
     },
     {
       "source": "Telecoms.com",
@@ -60,7 +60,7 @@
     },
     {
       "source": "The Fast Mode",
-      "status": "ok (0 itens)",
+      "status": "ERRO: HTTP Error 415: Unsupported Media Type",
       "kept": 0
     },
     {
@@ -95,8 +95,8 @@
     },
     {
       "source": "Telecom Lead",
-      "status": "ok (10 itens)",
-      "kept": 7
+      "status": "ERRO: <urlopen error [Errno 101] Network is unreachable>",
+      "kept": 0
     },
     {
       "source": "3G4G Blog",
@@ -191,7 +191,7 @@
     {
       "source": "SatNews",
       "status": "ok (10 itens)",
-      "kept": 4
+      "kept": 5
     },
     {
       "source": "European Spaceflight",
@@ -200,6 +200,35 @@
     }
   ],
   "items": [
+    {
+      "title": "Analysis – Proprietary LEO Broadband vs. 3GPP NTN Specifications/ITU-R Standards",
+      "link": "https://techblog.comsoc.org/2026/12/26/analysis-proprietary-leo-broadband-vs-3gpp-ntn-specifications-itu-r-standards/",
+      "summary": "Disclaimer: The author conducted the primary research for this article using official 3GPP Non-Terrestrial Network (NTN) technical documentation, ITU-R Working Party 4B (WP 4B) records, and industry trial announcements. Google Gemini assisted with comparative structuring, editorial organization, and generating the...",
+      "source": "IEEE ComSoc Tech Blog",
+      "themes": [
+        "fibra",
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 65,
+      "date": "2026-12-27T01:16:49+00:00",
+      "ts": 1798334209.0
+    },
+    {
+      "title": "SpaceX Issues First On-Record Explanation for October Ukraine Starlink Speed Limits",
+      "link": "https://satnews.com/2026/12/26/spacex-issues-first-on-record-explanation-for-october-ukraine-starlink-speed-limits/",
+      "summary": "SpaceX issued its first on-record explanation on Wednesday, Dec. 23, 2026, for the October satellite service disruptions in Ukraine, acknowledging that the company imposed velocity restrictions on Starlink terminals operating […]",
+      "source": "SatNews",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 47,
+      "date": "2026-12-27T00:24:53+00:00",
+      "ts": 1798331093.0
+    },
     {
       "title": "Why Taiwan Needs More Than Subsidies to Speed Up Subsea Cable Repairs",
       "link": "https://circleid.com/posts/why-taiwan-needs-more-than-subsidies-to-speed-up-subsea-cable-repairs",
@@ -213,34 +242,6 @@
       "relevance": 40,
       "date": "2026-12-25T15:50:00+00:00",
       "ts": 1798213800.0
-    },
-    {
-      "title": "Telecom Network News: Starlink in Panama, Nepal Telecom, Spectrum for Private Telecom Networks in Colombia",
-      "link": "https://telecomlead.com/news/telecom-network-news-starlink-in-panama-nepal-telecom-spectrum-for-private-telecom-networks-in-colombia-129228",
-      "summary": "The latest telecom network news includes announcements on Starlink in Panama, Nepal Telecom, spectrum for private telecom networks in Colombia, and others. Panama Rejects Seven of 15 Telecommunications Applications, Including Starlink Panama’s telecommunications regulator rejected seven of 15 applications submitted by...",
-      "source": "Telecom Lead",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 55,
-      "date": "2026-12-25T06:40:10+00:00",
-      "ts": 1798180810.0
-    },
-    {
-      "title": "Beyond Authentication: AI-Assisted Collusion-Aware Resource Allocation in Mobile Networks- Part II.",
-      "link": "https://techblog.comsoc.org/2026/12/24/beyond-authentication-ai-assisted-collusion-aware-resource-allocation-in-mobile-networks-part-ii/",
-      "summary": "This is the second of a two part guest blog article. The first is at https://techblog.comsoc.org/2026/12/24/beyond-authentication-ai-assisted-collusion-aware-resource-allocation-in-mobile-networks/ by Sameer Ali with Sridhar Talari, IEEE Techblog Editorial Team member Disclosure: OpenAI’s ChatGPT was used to assist...",
-      "source": "IEEE ComSoc Tech Blog",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 24,
-      "date": "2026-12-24T23:06:36+00:00",
-      "ts": 1798153596.0
     },
     {
       "title": "Beyond Authentication: AI-Assisted Collusion-Aware Resource Allocation in Mobile Networks- Part I.",
@@ -272,55 +273,6 @@
       "ts": 1798124403.0
     },
     {
-      "title": "Best mobile network in Tirupati and Tirumala: Jio leads 5G speed, Vodafone Idea tops call quality, BSNL struggles",
-      "link": "https://telecomlead.com/4g-lte/best-mobile-network-tirupati-tirumala-jio-airtel-vi-bsnl-2026-129223",
-      "summary": "Reliance Jio delivered the fastest 5G download speed and the best network coverage across Tirupati, Tirumala and nearby areas in Andhra Pradesh, while Vodafone Idea emerged as the leading telecom operator in 5G upload speeds, call drop rates and speech quality, according to the latest Drive Test released by the...",
-      "source": "Telecom Lead",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [
-        "in"
-      ],
-      "relevance": 58,
-      "date": "2026-12-24T12:14:27+00:00",
-      "ts": 1798114467.0
-    },
-    {
-      "title": "Best mobile network in Bhubaneswar: Jio leads 5G speed, Airtel tops coverage, Vodafone Idea excels in voice quality",
-      "link": "https://telecomlead.com/4g-lte/best-mobile-network-bhubaneswar-jio-airtel-vi-bsnl-trai-2026-129220",
-      "summary": "Reliance Jio, Bharti Airtel, Vodafone Idea and BSNL recorded significant differences in mobile network performance across Bhubaneswar and Khordha district in Odisha, according to the latest Independent Drive Test (IDT) conducted by the Telecom Regulatory Authority of India (TRAI). Reliance Jio delivered the fastest...",
-      "source": "Telecom Lead",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [
-        "in"
-      ],
-      "relevance": 58,
-      "date": "2026-12-24T12:06:58+00:00",
-      "ts": 1798114018.0
-    },
-    {
-      "title": "Reliance Jio leads mobile subscriber growth, Airtel dominates M2M as India’s telecom base hits 1.38 billion",
-      "link": "https://telecomlead.com/telecom-services/india-telecom-subscribers-november-2026-jio-airtel-vi-bsnl-129218",
-      "summary": "Reliance Jio emerged as the biggest gainer in India’s mobile subscriber market in November 2026, adding 1.84 million customers, ahead of Bharti Airtel, Vodafone Idea and Bharat Sanchar Nigam Limited (BSNL). Bharti Airtel strengthened its leadership in machine-to-machine (M2M) connectivity, while Reliance Jio dominated...",
-      "source": "Telecom Lead",
-      "themes": [
-        "moveis",
-        "iot"
-      ],
-      "research": false,
-      "countries": [
-        "in"
-      ],
-      "relevance": 46,
-      "date": "2026-12-24T12:00:34+00:00",
-      "ts": 1798113634.0
-    },
-    {
       "title": "Spectrum Economics: Why the Winning Bid Is Only the Beginning",
       "link": "https://tecknexus.com/spectrum-economics-real-cost-beyond-auction-prices/",
       "summary": "A spectrum licence is only the beginning of an operator’s financial commitment. TeckNexus examines the full cost of spectrum, from clearing and recurring fees to renewals, deployment obligations and the economics of buying capacity versus building or upgrading networks. TeckNexus - INTELLIGENCE FOR TELECOM, AI AND THE...",
@@ -333,22 +285,6 @@
       "relevance": 50,
       "date": "2026-12-24T10:58:28+00:00",
       "ts": 1798109908.0
-    },
-    {
-      "title": "Telecom network news: SK Telecom, Singtel, Telecom Italia’s Sparkle, FCC",
-      "link": "https://telecomlead.com/news/telecom-network-news-sk-telecom-singtel-telecom-italias-sparkle-fcc-129214",
-      "summary": "The latest telecom network news includes announcements on SK Telecom, Singtel, Telecom Italia’s Sparkle, FCC, and others. SK Telecom and Singtel Extend 6G, AI and Network Slicing Partnership Until 2029 South Korea’s SK Telecom and Singapore’s Singtel have extended their telecommunications technology partnership by...",
-      "source": "Telecom Lead",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [
-        "kr"
-      ],
-      "relevance": 45,
-      "date": "2026-12-24T02:49:44+00:00",
-      "ts": 1798080584.0
     },
     {
       "title": "SK Telecom and Singtel Publish Joint 6G White Paper and Extend Partnership to 2029",
@@ -440,21 +376,6 @@
       "ts": 1798034400.0
     },
     {
-      "title": "Indonesia Telecom Market: Telkomsel, Indosat and XLSMART Accelerate 5G and Fiber Investments to Drive Revenue Growth",
-      "link": "https://telecomlead.com/4g-lte/indonesia-telecom-market-5g-capex-subscribers-arpu-129210",
-      "summary": "Indonesia’s telecom market is entering a new phase of competition as Telkomsel, Indosat Ooredoo Hutchison and XLSMART expand 5G networks, consolidate infrastructure and strengthen their mobile data and fixed broadband businesses. Rising smartphone penetration, growing demand for video streaming, digital payments,...",
-      "source": "Telecom Lead",
-      "themes": [
-        "moveis",
-        "fibra"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 56,
-      "date": "2026-12-23T04:46:51+00:00",
-      "ts": 1798001211.0
-    },
-    {
       "title": "Next US spectrum auction could top $21bn",
       "link": "https://www.advanced-television.com/2026/12/23/next-us-spectrum-auction-could-top-21bn/",
       "summary": "In April 2027 the FCC will auction off spectrum freed up by the satellite industry (mostly the SES/Intelsat fleet of satellites). The FCC says an initial 25 MHz in the auction is in the “prime, mid-band spectrum” and is for terrestrial usage. While the notice of the upcoming auction (as a Notice of Potential...",
@@ -468,22 +389,6 @@
       "relevance": 55,
       "date": "2026-12-23T01:35:44+00:00",
       "ts": 1797989744.0
-    },
-    {
-      "title": "Telecom news: Rakuten Symphony, VNPT, Two-Year Spectrum Licenses from FCC",
-      "link": "https://telecomlead.com/news/telecom-news-rakuten-symphony-vnpt-two-year-spectrum-licenses-from-fcc-129208",
-      "summary": "The latest telecom news includes announcements on Rakuten Symphony, VNPT, Two-Year Spectrum Licenses from FCC, and others. FCC Introduces Two-Year Spectrum Licenses for Sports and Entertainment Events The Federal Communications Commission (FCC) has introduced streamlined spectrum licensing procedures for sporting...",
-      "source": "Telecom Lead",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [
-        "jp"
-      ],
-      "relevance": 46,
-      "date": "2026-12-23T01:08:10+00:00",
-      "ts": 1797988090.0
     },
     {
       "title": "3GPP Boston Plenaries (TSG #114): 6G RAN Progress & Guardrails for 6G Core Network Architecture",
@@ -1317,175 +1222,6 @@
       "relevance": 50,
       "date": "2026-11-12T07:30:54+00:00",
       "ts": 1794468654.0
-    },
-    {
-      "title": "Private 5G in 2026: Nokia and Ericsson reshuffle the deck",
-      "link": "https://www.fierce-network.com/wireless/private-5g-2026-nokia-and-ericsson-reshuffle-deck",
-      "summary": "Private 5G is still growing in 2026, but more slowly than expected as Nokia and Ericsson rethink their enterprise bets.",
-      "source": "Fierce Network",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 58,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "FCC advances 7 GHz auction for 5G and 6G",
-      "link": "https://www.fierce-network.com/wireless/fcc-advances-7-ghz-auction-5g-and-6g",
-      "summary": "To the delight of mobile carriers, the FCC is moving ahead with an auction of the lower 7 GHz in 2028.",
-      "source": "Fierce Network",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 55,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "AST SpaceMobile wins first spot with Big 3 JV",
-      "link": "https://www.fierce-network.com/wireless/ast-spacemobile-wins-first-spot-big-3-jv",
-      "summary": "The joint venture formed by AT&T, T-Mobile and Verizon has agreed in principle to a new partnership with AST SpaceMobile as its first strategic direct-to-device (D2D) satellite partner.",
-      "source": "Fierce Network",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 47,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "AT&T says 70% of its traffic now runs on ‘open-capable’ platforms",
-      "link": "https://www.fierce-network.com/wireless/att-says-70-its-traffic-now-runs-open-capable-platforms",
-      "summary": "AT&T achieved what it set out to do: Three years into its open RAN journey, 70% of its wireless traffic is now running on “open-capable” platforms – and Nokia is back, to a degree. Still, analysts question whether “open-capable” is truly open RAN.",
-      "source": "Fierce Network",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 44,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "Intel bets CPUs can carry AI-RAN while Nvidia pushes GPUs",
-      "link": "https://www.fierce-network.com/wireless/intel-bets-cpus-can-carry-ai-ran-while-nvidia-pushes-gpus",
-      "summary": "Intel says its Xeon CPUs can carry AI-RAN today, but can the vRAN leader hold off Nvidia and AMD?",
-      "source": "Fierce Network",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 33,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "SpaceX wants BEAD completely cancelled",
-      "link": "https://www.fierce-network.com/broadband/spacex-wants-bead-completely-cancelled",
-      "summary": "SpaceX says, “To be direct, the existence of Starlink effectively has obviated the need for BEAD, and the program should be cancelled with all of the federal funding returned to U.S. taxpayers in some manner.\"",
-      "source": "Fierce Network",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 33,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "Opinion: Ring in the holidays with 6 (maybe 7) network milestones",
-      "link": "https://www.fierce-network.com/wireless/opinion-ring-holidays-6-maybe-7-network-milestones",
-      "summary": "A misprinted phone number, a talking satellite, a Christmas broadcast from the moon and other holiday moments when the network brought holiday cheer.",
-      "source": "Fierce Network",
-      "themes": [
-        "satelite",
-        "tv"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 31,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "Broadband’s next big challenge: Turning investment into execution",
-      "link": "https://www.fierce-network.com/broadband/broadbands-next-big-challenge-turning-investment-execution",
-      "summary": "From BEAD construction to AI-driven fiber demand, Fierce Network’s latest special report examines the forces reshaping broadband in 2026 and beyond.",
-      "source": "Fierce Network",
-      "themes": [
-        "fibra"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 31,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "Verizon wins deal to overhaul indoor DAS for Navy credit union",
-      "link": "https://www.fierce-network.com/wireless/verizon-wins-deal-overhaul-indoor-das-navy-credit-union",
-      "summary": "Verizon Business announced a new multisite wireless infrastructure contract with Navy Federal Credit Union, the world’s largest credit union.",
-      "source": "Fierce Network",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 31,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "2026 in Review: SpaceX disrupts like no other",
-      "link": "https://www.fierce-network.com/wireless/2026-review-spacex-disrupts-no-other",
-      "summary": "SpaceX started 2026 courting wireless carriers and ended it promising to take their customers.",
-      "source": "Fierce Network",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 23,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "BT's Bannon: AI could drive a revival of private networking",
-      "link": "https://www.fierce-network.com/broadband/bts-bannon-ai-could-drive-revival-private-networking",
-      "summary": "BT’s CTO warns that AI is changing both the economics of networking and the risks of putting critical infrastructure on the public internet.",
-      "source": "Fierce Network",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 23,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "Muscogee Nation turns broadband investment into workforce training opportunity",
-      "link": "https://www.fierce-network.com/broadband/idle-directional-drill-offers-new-workforce-opportunity-muscogee-nation",
-      "summary": "An idle directional drill inspired the Muscogee Nation’s plans to train its own fiber workforce.",
-      "source": "Fierce Network",
-      "themes": [
-        "fibra"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 23,
-      "date": null,
-      "ts": 0
     }
   ]
 }
