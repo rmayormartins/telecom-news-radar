@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-28T03:47:36.790586+00:00",
-  "count": 88,
+  "generated_at": "2026-12-28T15:01:15.638277+00:00",
+  "count": 84,
   "theme_counts": {
     "moveis": 43,
-    "fibra": 10,
+    "fibra": 8,
     "antenas": 2,
     "iot": 2,
     "satelite": 25,
-    "radar_militar": 4,
+    "radar_militar": 2,
     "radiocom": 0,
     "tv": 1,
-    "geral": 18
+    "geral": 16
   },
   "country_counts": {
     "br": 1,
     "ru": 0,
     "il": 1,
     "in": 3,
-    "jp": 2,
+    "jp": 1,
     "kr": 3,
     "cn": 9
   },
-  "research_count": 1,
+  "research_count": 0,
   "sources": [
     {
       "source": "Light Reading",
@@ -96,7 +96,7 @@
     {
       "source": "Telecom Lead",
       "status": "ok (10 itens)",
-      "kept": 7
+      "kept": 5
     },
     {
       "source": "3G4G Blog",
@@ -106,7 +106,7 @@
     {
       "source": "IEEE Spectrum (Telecom)",
       "status": "ok (30 itens)",
-      "kept": 8
+      "kept": 7
     },
     {
       "source": "Ericsson Blog",
@@ -175,7 +175,7 @@
     },
     {
       "source": "SpaceNews",
-      "status": "ok (11 itens)",
+      "status": "ok (10 itens)",
       "kept": 1
     },
     {
@@ -191,7 +191,7 @@
     {
       "source": "SatNews",
       "status": "ok (10 itens)",
-      "kept": 5
+      "kept": 4
     },
     {
       "source": "European Spaceflight",
@@ -200,6 +200,20 @@
     }
   ],
   "items": [
+    {
+      "title": "Private Networks Ecosystem & Leaders",
+      "link": "https://tecknexus.com/private-networks-ecosystem-leaders-magazine/",
+      "summary": "This edition maps who builds, runs and secures private LTE and 5G networks, and celebrates the enterprises and partners turning them into production infrastructure. It opens with the TeckNexus guide to the private network ecosystem, built on our analysis of more than 1,000 deployments, then brings together 14...",
+      "source": "TeckNexus",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 50,
+      "date": "2026-12-28T12:33:43+00:00",
+      "ts": 1798461223.0
+    },
     {
       "title": "Analysis – Proprietary LEO Broadband vs. 3GPP NTN Specifications/ITU-R Standards",
       "link": "https://techblog.comsoc.org/2026/12/26/analysis-proprietary-leo-broadband-vs-3gpp-ntn-specifications-itu-r-standards/",
@@ -455,21 +469,6 @@
       "ts": 1798034400.0
     },
     {
-      "title": "Indonesia Telecom Market: Telkomsel, Indosat and XLSMART Accelerate 5G and Fiber Investments to Drive Revenue Growth",
-      "link": "https://telecomlead.com/4g-lte/indonesia-telecom-market-5g-capex-subscribers-arpu-129210",
-      "summary": "Indonesia’s telecom market is entering a new phase of competition as Telkomsel, Indosat Ooredoo Hutchison and XLSMART expand 5G networks, consolidate infrastructure and strengthen their mobile data and fixed broadband businesses. Rising smartphone penetration, growing demand for video streaming, digital payments,...",
-      "source": "Telecom Lead",
-      "themes": [
-        "moveis",
-        "fibra"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 56,
-      "date": "2026-12-23T04:46:51+00:00",
-      "ts": 1798001211.0
-    },
-    {
       "title": "Next US spectrum auction could top $21bn",
       "link": "https://www.advanced-television.com/2026/12/23/next-us-spectrum-auction-could-top-21bn/",
       "summary": "In April 2027 the FCC will auction off spectrum freed up by the satellite industry (mostly the SES/Intelsat fleet of satellites). The FCC says an initial 25 MHz in the auction is in the “prime, mid-band spectrum” and is for terrestrial usage. While the notice of the upcoming auction (as a Notice of Potential...",
@@ -483,22 +482,6 @@
       "relevance": 55,
       "date": "2026-12-23T01:35:44+00:00",
       "ts": 1797989744.0
-    },
-    {
-      "title": "Telecom news: Rakuten Symphony, VNPT, Two-Year Spectrum Licenses from FCC",
-      "link": "https://telecomlead.com/news/telecom-news-rakuten-symphony-vnpt-two-year-spectrum-licenses-from-fcc-129208",
-      "summary": "The latest telecom news includes announcements on Rakuten Symphony, VNPT, Two-Year Spectrum Licenses from FCC, and others. FCC Introduces Two-Year Spectrum Licenses for Sports and Entertainment Events The Federal Communications Commission (FCC) has introduced streamlined spectrum licensing procedures for sporting...",
-      "source": "Telecom Lead",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [
-        "jp"
-      ],
-      "relevance": 46,
-      "date": "2026-12-23T01:08:10+00:00",
-      "ts": 1797988090.0
     },
     {
       "title": "3GPP Boston Plenaries (TSG #114): 6G RAN Progress & Guardrails for 6G Core Network Architecture",
@@ -584,21 +567,6 @@
       "relevance": 47,
       "date": "2026-12-22T15:40:39+00:00",
       "ts": 1797954039.0
-    },
-    {
-      "title": "infoXgnss Releases GNSS Jamming Report and Expands 11-Model CRPA Anti-Jamming Lineup",
-      "link": "https://satnews.com/2026/12/22/infoxgnss-releases-gnss-jamming-report-and-expands-11-model-crpa-anti-jamming-lineup/",
-      "summary": "Targeting rising satellite-navigation interference across aviation, maritime shipping lanes, and low-altitude unmanned corridors, infoXgnss announced on Tuesday, Dec. 22, 2026, the release of a free 13-page engineering white paper—GNSS Under […]",
-      "source": "SatNews",
-      "themes": [
-        "satelite",
-        "radar_militar"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 41,
-      "date": "2026-12-22T15:33:55+00:00",
-      "ts": 1797953635.0
     },
     {
       "title": "Ericsson and Telefonica demo quantum-safe 5G roaming",
@@ -1061,20 +1029,6 @@
       "ts": 1797429600.0
     },
     {
-      "title": "ISAC Companies: The Vendors, Operators and Research Leaders Building Integrated Sensing and Communication",
-      "link": "https://tecknexus.com/isac-companies-ecosystem/",
-      "summary": "Integrated sensing and communication needs radios, compute, algorithms, test tools, security integration and operators willing to run new services. This TeckNexus map of the ISAC ecosystem covers RAN vendors, compute and silicon platforms, test specialists, sensing start-ups, defence integrators, operators trialling...",
-      "source": "TeckNexus",
-      "themes": [
-        "radar_militar"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 48,
-      "date": "2026-12-15T17:06:35+00:00",
-      "ts": 1797354395.0
-    },
-    {
       "title": "ISAC and RF Drone Detection: Building a Layered Picture with Sensor Fusion",
       "link": "https://tecknexus.com/isac-rf-drone-detection-sensor-fusion/",
       "summary": "RF detectors hear drone control links and locate pilots; ISAC sees physical reflections, including drones that transmit nothing. This article explains what each sensor sees, compares ISAC with RF, radar, acoustic, optical and Remote ID sensors, shows how 2026 programmes in Poland, the US and Germany combine them, and...",
@@ -1305,20 +1259,6 @@
       "ts": 1794913204.0
     },
     {
-      "title": "Engineer Overhead Lines to Withstand Ice, Wind and FreezingRain",
-      "link": "https://content.knowledgehub.wiley.com/engineering-overhead-electric-lines-for-ice-wind-and-freezing-rain/",
-      "summary": "This White Paper explains how ice, wind and vegetation load overhead distribution lines at the same time. It shows engineers how to assess the complete line and compare resilience options. What you will learn about: How freezing rain, rime ice and wet snow add weight to conductors and change their shape in the wind....",
-      "source": "IEEE Spectrum (Telecom)",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 22,
-      "date": "2026-11-13T11:00:02+00:00",
-      "ts": 1794567602.0
-    },
-    {
       "title": "Private 5G in 2026: Nokia and Ericsson reshuffle the deck",
       "link": "https://www.fierce-network.com/wireless/private-5g-2026-nokia-and-ericsson-reshuffle-deck",
       "summary": "Private 5G is still growing in 2026, but more slowly than expected as Nokia and Ericsson rethink their enterprise bets.",
@@ -1446,6 +1386,20 @@
       "ts": 0
     },
     {
+      "title": "Opinion: 'No signal'? No problem! Satellite phones are killing a favorite suspense movie gimmick",
+      "link": "https://www.fierce-network.com/wireless/opinion-no-signal-no-problem-satellite-phones-are-killing-favorite-suspense-movie-gimmick",
+      "summary": "Screenwriters rely on mobile dead zones to keep their characters in danger. Satellite service threatens to kill the tension.",
+      "source": "Fierce Network",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 23,
+      "date": null,
+      "ts": 0
+    },
+    {
       "title": "2026 in Review: SpaceX disrupts like no other",
       "link": "https://www.fierce-network.com/wireless/2026-review-spacex-disrupts-no-other",
       "summary": "SpaceX started 2026 courting wireless carriers and ended it promising to take their customers.",
@@ -1466,20 +1420,6 @@
       "source": "Fierce Network",
       "themes": [
         "geral"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 23,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "Muscogee Nation turns broadband investment into workforce training opportunity",
-      "link": "https://www.fierce-network.com/broadband/idle-directional-drill-offers-new-workforce-opportunity-muscogee-nation",
-      "summary": "An idle directional drill inspired the Muscogee Nation’s plans to train its own fiber workforce.",
-      "source": "Fierce Network",
-      "themes": [
-        "fibra"
       ],
       "research": false,
       "countries": [],
