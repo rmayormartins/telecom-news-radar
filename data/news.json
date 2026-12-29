@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-29T14:10:05.354993+00:00",
-  "count": 106,
+  "generated_at": "2026-12-29T22:55:20.439685+00:00",
+  "count": 108,
   "theme_counts": {
-    "moveis": 55,
+    "moveis": 53,
     "fibra": 7,
-    "antenas": 13,
+    "antenas": 12,
     "iot": 6,
-    "satelite": 26,
-    "radar_militar": 9,
+    "satelite": 28,
+    "radar_militar": 10,
     "radiocom": 0,
     "tv": 2,
-    "geral": 20
+    "geral": 22
   },
   "country_counts": {
     "br": 1,
@@ -18,8 +18,8 @@
     "il": 1,
     "in": 3,
     "jp": 1,
-    "kr": 3,
-    "cn": 9
+    "kr": 2,
+    "cn": 10
   },
   "research_count": 29,
   "sources": [
@@ -81,7 +81,7 @@
     {
       "source": "CircleID (Telecom)",
       "status": "ok (15 itens)",
-      "kept": 2
+      "kept": 3
     },
     {
       "source": "DataCenterDynamics",
@@ -96,7 +96,7 @@
     {
       "source": "Telecom Lead",
       "status": "ok (10 itens)",
-      "kept": 5
+      "kept": 4
     },
     {
       "source": "3G4G Blog",
@@ -106,7 +106,7 @@
     {
       "source": "IEEE Spectrum (Telecom)",
       "status": "ok (30 itens)",
-      "kept": 7
+      "kept": 8
     },
     {
       "source": "Ericsson Blog",
@@ -191,7 +191,7 @@
     {
       "source": "SatNews",
       "status": "ok (10 itens)",
-      "kept": 1
+      "kept": 2
     },
     {
       "source": "European Spaceflight",
@@ -200,6 +200,65 @@
     }
   ],
   "items": [
+    {
+      "title": "800G & 1.6T Optical Transceiver Price Hikes Driven by 3nm/5nm DSP Shortages",
+      "link": "https://techblog.comsoc.org/2026/12/29/800g-1-6t-optical-transceiver-price-hikes-driven-by-3nm-5nm-dsp-shortages/",
+      "summary": "Disclaimer: After selecting this topic, Google Gemini assisted with research synthesis, initial drafting, and generating the architectural comparison table below for this post, at the author’s direction. All technical edits, additional content, and editorial conclusions are solely those of the author who is 100%...",
+      "source": "IEEE ComSoc Tech Blog",
+      "themes": [
+        "geral"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 32,
+      "date": "2026-12-29T17:50:31+00:00",
+      "ts": 1798566631.0
+    },
+    {
+      "title": "Kratos Study Urges ITU to Expand Interference Focus Beyond NGSO-to-GEO to Include LEO-on-LEO",
+      "link": "https://satnews.com/2026/12/29/kratos-study-urges-itu-to-expand-interference-focus-beyond-ngso-to-geo-to-include-leo-on-leo/",
+      "summary": "As global satellite operators prepare for the International Telecommunication Union’s (ITU) 2027 World Radiocommunication Conference (WRC-27), a spectrum monitoring study from Kratos Defense & Security Solutions concludes that the ITU’s […]",
+      "source": "SatNews",
+      "themes": [
+        "satelite",
+        "radar_militar"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 49,
+      "date": "2026-12-29T17:27:15+00:00",
+      "ts": 1798565235.0
+    },
+    {
+      "title": "Ericsson CEO Urges Europe’s Telecom Operators to Unite Against Musk’s Starlink",
+      "link": "https://circleid.com/posts/ericsson-ceo-urges-europes-telecom-operators-to-unite-against-musks-starlink",
+      "summary": "Ericsson CEO Per Narvinger warns that Europe's fragmented mobile markets limit investment in next-generation networks, leaving carriers at a disadvantage against satellite operators with global reach.",
+      "source": "CircleID (Telecom)",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 49,
+      "date": "2026-12-29T15:31:00+00:00",
+      "ts": 1798558260.0
+    },
+    {
+      "title": "Who Gets the Moon’s Radio Spectrum?",
+      "link": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "summary": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too. They’ll gather at the International Telecommunication Union ’s World Radiocommunication Conference 2027 (WRC-27),...",
+      "source": "IEEE Spectrum (Telecom)",
+      "themes": [
+        "geral"
+      ],
+      "research": false,
+      "countries": [
+        "cn"
+      ],
+      "relevance": 46,
+      "date": "2026-12-29T15:00:03+00:00",
+      "ts": 1798556403.0
+    },
     {
       "title": "5G-Advanced: Which Features Can Operators Charge For Today?",
       "link": "https://tecknexus.com/5g-advanced-features-operators-can-charge-for/",
@@ -818,22 +877,6 @@
       "ts": 1798109908.0
     },
     {
-      "title": "Telecom network news: SK Telecom, Singtel, Telecom Italia’s Sparkle, FCC",
-      "link": "https://telecomlead.com/news/telecom-network-news-sk-telecom-singtel-telecom-italias-sparkle-fcc-129214",
-      "summary": "The latest telecom network news includes announcements on SK Telecom, Singtel, Telecom Italia’s Sparkle, FCC, and others. SK Telecom and Singtel Extend 6G, AI and Network Slicing Partnership Until 2029 South Korea’s SK Telecom and Singapore’s Singtel have extended their telecommunications technology partnership by...",
-      "source": "Telecom Lead",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [
-        "kr"
-      ],
-      "relevance": 45,
-      "date": "2026-12-24T02:49:44+00:00",
-      "ts": 1798080584.0
-    },
-    {
       "title": "SK Telecom and Singtel Publish Joint 6G White Paper and Extend Partnership to 2029",
       "link": "https://techblog.comsoc.org/2026/12/23/sk-telecom-and-singtel-publish-joint-6g-white-paper-extend-partnership-to-2029/",
       "summary": "Disclaimer: The author researched and wrote this IEEE Techblog article without AI assistance. It was reviewed post-publication by Google Gemini for copy-editing and editorial feedback—specifically flow and tightening the closing standards commentary—with the author incorporating selected refinements into the final...",
@@ -1251,21 +1294,6 @@
       "relevance": 44,
       "date": "2026-12-17T21:59:58+00:00",
       "ts": 1797544798.0
-    },
-    {
-      "title": "IEEE GLOBECOM 2026 Keynotes address future 3GPP 6G specs & ITU-R IMT-2030 RIT/SRIT standards",
-      "link": "https://techblog.comsoc.org/2026/12/17/ieee-globecom-2026-keynotes-vs-3gpp-itu-r-6g-imt-2030-realities/",
-      "summary": "Introduction: Last week’s IEEE GLOBECOM 2026 conference in Macau showcased ambitious visions for AI-native 6G air interfaces, cloud-converged core services, semantic communications, and holographic antennas. Held December 7th-to-11th at The Venetian Macao and sponsored by the IEEE Communications Society (ComSoc), this...",
-      "source": "IEEE ComSoc Tech Blog",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 65,
-      "date": "2026-12-17T21:14:48+00:00",
-      "ts": 1797542088.0
     },
     {
       "title": "Telefonica unveils new unit as shake-up accelerates",
