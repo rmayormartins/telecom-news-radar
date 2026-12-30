@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-30T13:20:18.678824+00:00",
-  "count": 105,
+  "generated_at": "2026-12-30T23:03:11.042827+00:00",
+  "count": 95,
   "theme_counts": {
-    "moveis": 49,
-    "fibra": 9,
+    "moveis": 45,
+    "fibra": 8,
     "antenas": 7,
-    "iot": 2,
-    "satelite": 25,
+    "iot": 1,
+    "satelite": 26,
     "radar_militar": 3,
     "radiocom": 0,
     "tv": 1,
-    "geral": 31
+    "geral": 25
   },
   "country_counts": {
     "br": 1,
     "ru": 0,
     "il": 1,
-    "in": 4,
+    "in": 3,
     "jp": 1,
-    "kr": 2,
-    "cn": 10
+    "kr": 1,
+    "cn": 8
   },
   "research_count": 26,
   "sources": [
@@ -45,8 +45,8 @@
     },
     {
       "source": "Mobile World Live",
-      "status": "ok (30 itens)",
-      "kept": 10
+      "status": "ERRO: HTTP Error 403: Forbidden",
+      "kept": 0
     },
     {
       "source": "TelecomTV",
@@ -81,7 +81,7 @@
     {
       "source": "CircleID (Telecom)",
       "status": "ok (15 itens)",
-      "kept": 3
+      "kept": 4
     },
     {
       "source": "DataCenterDynamics",
@@ -96,7 +96,7 @@
     {
       "source": "Telecom Lead",
       "status": "ok (10 itens)",
-      "kept": 5
+      "kept": 4
     },
     {
       "source": "3G4G Blog",
@@ -200,6 +200,20 @@
     }
   ],
   "items": [
+    {
+      "title": "SpaceX Plans to Extend Starlink’s Reach to the Moon With Lunarlink",
+      "link": "https://circleid.com/posts/spacex-plans-to-extend-starlinks-reach-to-the-moon-with-lunarlink",
+      "summary": "SpaceX proposes deploying 288 satellites around the Moon and 317 in cislunar space, routing most traffic through Starlink while seeking regulatory waivers for access to federally reserved spectrum.",
+      "source": "CircleID (Telecom)",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 53,
+      "date": "2026-12-30T15:43:00+00:00",
+      "ts": 1798645380.0
+    },
     {
       "title": "5G-Advanced: Which Features Can Operators Charge For Today?",
       "link": "https://tecknexus.com/5g-advanced-features-operators-can-charge-for/",
@@ -796,23 +810,6 @@
       "ts": 1798114018.0
     },
     {
-      "title": "Reliance Jio leads mobile subscriber growth, Airtel dominates M2M as India’s telecom base hits 1.38 billion",
-      "link": "https://telecomlead.com/telecom-services/india-telecom-subscribers-november-2026-jio-airtel-vi-bsnl-129218",
-      "summary": "Reliance Jio emerged as the biggest gainer in India’s mobile subscriber market in November 2026, adding 1.84 million customers, ahead of Bharti Airtel, Vodafone Idea and Bharat Sanchar Nigam Limited (BSNL). Bharti Airtel strengthened its leadership in machine-to-machine (M2M) connectivity, while Reliance Jio dominated...",
-      "source": "Telecom Lead",
-      "themes": [
-        "moveis",
-        "iot"
-      ],
-      "research": false,
-      "countries": [
-        "in"
-      ],
-      "relevance": 46,
-      "date": "2026-12-24T12:00:34+00:00",
-      "ts": 1798113634.0
-    },
-    {
       "title": "Spectrum Economics: Why the Winning Bid Is Only the Beginning",
       "link": "https://tecknexus.com/spectrum-economics-real-cost-beyond-auction-prices/",
       "summary": "A spectrum licence is only the beginning of an operator’s financial commitment. TeckNexus examines the full cost of spectrum, from clearing and recurring fees to renewals, deployment obligations and the economics of buying capacity versus building or upgrading networks. TeckNexus - INTELLIGENCE FOR TELECOM, AI AND THE...",
@@ -1114,66 +1111,6 @@
       "ts": 1797598800.0
     },
     {
-      "title": "Oxio sets out plans for ex-Telefonica Mexico unit",
-      "link": "https://www.mobileworldlive.com/latin-america/oxio-sets-out-plans-for-ex-telefonica-mexico-unit/",
-      "summary": "Telecoms platform provider Oxio hailed the completion of the purchase of Movistar Mexico from Telefonica by a consortium it led, as it outlined plans to shift the provider to its cloud-native core network and software. The post Oxio sets out plans for ex-Telefonica Mexico unit appeared first on Mobile World Live .",
-      "source": "Mobile World Live",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 37,
-      "date": "2026-12-18T12:16:04+00:00",
-      "ts": 1797596164.0
-    },
-    {
-      "title": "Huawei targets 2M AI chip shipments in 2027",
-      "link": "https://www.mobileworldlive.com/huawei/huawei-targets-2m-ai-chip-shipments-in-2027/",
-      "summary": "Huawei reportedly plans to increase the volume of AI chips it supplies from 1 million to more than 2 million, ramping up competition in the segment with the likes of Nvidia. The post Huawei targets 2M AI chip shipments in 2027 appeared first on Mobile World Live .",
-      "source": "Mobile World Live",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [
-        "cn"
-      ],
-      "relevance": 31,
-      "date": "2026-12-18T12:02:27+00:00",
-      "ts": 1797595347.0
-    },
-    {
-      "title": "Huawei se propone producir más de 2 millones de chips de IA en 2027",
-      "link": "https://www.mobileworldlive.com/spanish/huawei-se-propone-producir-mas-de-2-millones-de-chips-de-ia-en-2027/",
-      "summary": "Huawei estaría planeando elevar de 1 millón a más de 2 millones los chips de IA que suministra, lo que Read more... The post Huawei se propone producir más de 2 millones de chips de IA en 2027 appeared first on Mobile World Live .",
-      "source": "Mobile World Live",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [
-        "cn"
-      ],
-      "relevance": 23,
-      "date": "2026-12-18T10:29:08+00:00",
-      "ts": 1797589748.0
-    },
-    {
-      "title": "Orange supera los 6 Gbps en Sevilla en una prueba con equipos comerciales sobre 6 GHz",
-      "link": "https://www.mobileworldlive.com/spanish/orange-supera-los-6-gbps-en-sevilla-en-una-prueba-con-equipos-comerciales-sobre-6-ghz/",
-      "summary": "Orange España ha superado los 6 Gbps de velocidad agregada en una prueba realizada en La Cartuja, en Sevilla, con Read more... The post Orange supera los 6 Gbps en Sevilla en una prueba con equipos comerciales sobre 6 GHz appeared first on Mobile World Live .",
-      "source": "Mobile World Live",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 23,
-      "date": "2026-12-18T10:15:03+00:00",
-      "ts": 1797588903.0
-    },
-    {
       "title": "Deutsche Telekom to carry on with Huawei in 5G upgrade",
       "link": "https://www.lightreading.com/5g/deutsche-telekom-to-carry-on-with-huawei-in-5g-upgrade",
       "summary": "Around 7,700 mobile sites provided by Huawei, Ericsson and Nokia are to be modernized by Deutsche Telekom next year.",
@@ -1190,48 +1127,6 @@
       "ts": 1797587966.0
     },
     {
-      "title": "T-Mobile US uses Claude to trace software faults in minutes",
-      "link": "https://www.mobileworldlive.com/t-mobile-us/t-mobile-us-uses-claude-to-trace-software-faults-in-minutes/",
-      "summary": "T-Mobile US can now trace a customer’s software problem through its systems in minutes, work which once took hours or days, using an AI system called MIRA by using Claude, according to Anthropic. The post T-Mobile US uses Claude to trace software faults in minutes appeared first on Mobile World Live .",
-      "source": "Mobile World Live",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 23,
-      "date": "2026-12-18T09:42:01+00:00",
-      "ts": 1797586921.0
-    },
-    {
-      "title": "FCC proposes auction of 7GHz spectrum for 6G",
-      "link": "https://www.mobileworldlive.com/fcc/fcc-proposes-auction-of-7ghz-spectrum-for-6g/",
-      "summary": "The Federal Communications Commission (FCC) voted to propose an auction of 275MHz of spectrum in the 7GHz band, part of an effort to clear federal airwaves for high capacity 6G networks. The post FCC proposes auction of 7GHz spectrum for 6G appeared first on Mobile World Live .",
-      "source": "Mobile World Live",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 58,
-      "date": "2026-12-18T09:29:29+00:00",
-      "ts": 1797586169.0
-    },
-    {
-      "title": "Vodafone cifra en 5.000 millones su aportación a la economía catalana desde 2000",
-      "link": "https://www.mobileworldlive.com/spanish/vodafone-cifra-en-5-000-millones-su-aportacion-a-la-economia-catalana-desde-2000/",
-      "summary": "Vodafone España calcula que ha aportado 5.000 millones de euros a la economía catalana desde 2000, sumando su contribución directa Read more... The post Vodafone cifra en 5.000 millones su aportación a la economía catalana desde 2000 appeared first on Mobile World Live .",
-      "source": "Mobile World Live",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 23,
-      "date": "2026-12-18T00:36:32+00:00",
-      "ts": 1797554192.0
-    },
-    {
       "title": "IEEE GLOBECOM 2026 Industry Panels: Commercial and Standards Realities",
       "link": "https://techblog.comsoc.org/2026/12/17/ieee-globecom-2026-industry-panels-commercial-standards-realities-f/",
       "summary": "Disclaimer: Google Gemini assisted the author with research and references for this article and the companion IEEE Globecom 2026 piece. The author is 100% responsible for its content. All timelines for 3GPP Release 21 specifications and ITU-R WP5D IMT-2030 RIT/SRIT recommendations (standards), technical claims, and...",
@@ -1246,34 +1141,6 @@
       "ts": 1797544798.0
     },
     {
-      "title": "Telefonica unveils new unit as shake-up accelerates",
-      "link": "https://www.mobileworldlive.com/telefonica/telefonica-unveils-new-unit-as-shake-up-accelerates/",
-      "summary": "Telefonica stepped up its organisational overhaul in Spain, creating a new transformation division as well as combining its B2B and Telefonica Tech operations as it looks to accelerate growth and improve efficiency. The post Telefonica unveils new unit as shake-up accelerates appeared first on Mobile World Live .",
-      "source": "Mobile World Live",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 23,
-      "date": "2026-12-17T12:09:11+00:00",
-      "ts": 1797509351.0
-    },
-    {
-      "title": "Boldyn lands Heathrow Airport 5G remit",
-      "link": "https://www.mobileworldlive.com/industry/boldyn-lands-heathrow-airport-5g-remit/",
-      "summary": "Neutral host provider Boldyn Networks inked a multi-year deal to install and operate a shared 5G network in Heathrow Airport’s four operating terminals and on an express railway service connecting it to central London. The post Boldyn lands Heathrow Airport 5G remit appeared first on Mobile World Live .",
-      "source": "Mobile World Live",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 51,
-      "date": "2026-12-17T11:13:17+00:00",
-      "ts": 1797505997.0
-    },
-    {
       "title": "Marvell can avoid doomsday in 5G after Nokia, Samsung setbacks",
       "link": "https://www.lightreading.com/5g/marvell-can-avoid-doomsday-in-5g-after-nokia-samsung-setbacks",
       "summary": "Nokia is shifting to Nvidia and Samsung to Intel, but all is not lost for Marvell in the tough market for radio access network products.",
@@ -1286,22 +1153,6 @@
       "relevance": 63,
       "date": "2026-12-17T11:03:03+00:00",
       "ts": 1797505383.0
-    },
-    {
-      "title": "SK Telecom joins O-RAN Alliance board",
-      "link": "https://www.mobileworldlive.com/network-tech/sk-telecom-joins-o-ran-alliance-board/",
-      "summary": "South Korean operator SK Telecom has been elected to the board of the O-RAN Alliance, as the industry consortium looks ahead to 6G and AI-native networks. The post SK Telecom joins O-RAN Alliance board appeared first on Mobile World Live .",
-      "source": "Mobile World Live",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [
-        "kr"
-      ],
-      "relevance": 62,
-      "date": "2026-12-17T09:25:28+00:00",
-      "ts": 1797499528.0
     },
     {
       "title": "AT&T brings Nokia back in cozy open RAN with Ericsson",
@@ -1590,6 +1441,20 @@
       "ts": 0
     },
     {
+      "title": "The top optical networking stories of 2026 – Lumentum, Ciena, Nokia, Cisco and Corning",
+      "link": "https://www.fierce-network.com/broadband/top-optical-networking-stories-2026-lumentum-ciena-nokia-cisco-and-corning",
+      "summary": "In 2026, AI turned optical networking from a supporting player into the main event.",
+      "source": "Fierce Network",
+      "themes": [
+        "geral"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 47,
+      "date": null,
+      "ts": 0
+    },
+    {
       "title": "AST SpaceMobile wins first spot with Big 3 JV",
       "link": "https://www.fierce-network.com/wireless/ast-spacemobile-wins-first-spot-big-3-jv",
       "summary": "The joint venture formed by AT&T, T-Mobile and Verizon has agreed in principle to a new partnership with AST SpaceMobile as its first strategic direct-to-device (D2D) satellite partner.",
@@ -1709,20 +1574,6 @@
       "source": "Fierce Network",
       "themes": [
         "geral"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 23,
-      "date": null,
-      "ts": 0
-    },
-    {
-      "title": "Muscogee Nation turns broadband investment into workforce training opportunity",
-      "link": "https://www.fierce-network.com/broadband/idle-directional-drill-offers-new-workforce-opportunity-muscogee-nation",
-      "summary": "An idle directional drill inspired the Muscogee Nation’s plans to train its own fiber workforce.",
-      "source": "Fierce Network",
-      "themes": [
-        "fibra"
       ],
       "research": false,
       "countries": [],
