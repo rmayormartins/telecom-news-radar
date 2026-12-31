@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-31T13:38:09.482483+00:00",
-  "count": 92,
+  "generated_at": "2026-12-31T22:55:27.114063+00:00",
+  "count": 109,
   "theme_counts": {
-    "moveis": 43,
-    "fibra": 7,
+    "moveis": 50,
+    "fibra": 9,
     "antenas": 7,
     "iot": 1,
-    "satelite": 27,
+    "satelite": 35,
     "radar_militar": 5,
     "radiocom": 2,
-    "tv": 1,
-    "geral": 25
+    "tv": 2,
+    "geral": 26
   },
   "country_counts": {
     "br": 1,
     "ru": 0,
     "il": 1,
-    "in": 1,
-    "jp": 1,
+    "in": 5,
+    "jp": 2,
     "kr": 2,
     "cn": 10
   },
@@ -30,8 +30,8 @@
     },
     {
       "source": "Fierce Network",
-      "status": "ERRO: HTTP Error 403: Forbidden",
-      "kept": 0
+      "status": "ok (25 itens)",
+      "kept": 12
     },
     {
       "source": "Telecoms.com",
@@ -60,7 +60,7 @@
     },
     {
       "source": "The Fast Mode",
-      "status": "ERRO: HTTP Error 415: Unsupported Media Type",
+      "status": "ok (0 itens)",
       "kept": 0
     },
     {
@@ -75,7 +75,7 @@
     },
     {
       "source": "Telecoms Tech News",
-      "status": "ok (0 itens)",
+      "status": "ERRO: Remote end closed connection without response",
       "kept": 0
     },
     {
@@ -86,7 +86,7 @@
     {
       "source": "DataCenterDynamics",
       "status": "ok (20 itens)",
-      "kept": 0
+      "kept": 1
     },
     {
       "source": "Capacity Media",
@@ -95,8 +95,8 @@
     },
     {
       "source": "Telecom Lead",
-      "status": "ERRO: <urlopen error [Errno 101] Network is unreachable>",
-      "kept": 0
+      "status": "ok (10 itens)",
+      "kept": 4
     },
     {
       "source": "3G4G Blog",
@@ -175,7 +175,7 @@
     },
     {
       "source": "SpaceNews",
-      "status": "ok (9 itens)",
+      "status": "ok (8 itens)",
       "kept": 1
     },
     {
@@ -200,6 +200,80 @@
     }
   ],
   "items": [
+    {
+      "title": "India’s Telecom Infrastructure Surges Past 1.36 Billion Connections; Tejas Networks wins IP/MPLS and 4G/5G Network Equipment Deals",
+      "link": "https://techblog.comsoc.org/2026/12/31/indias-telecom-infrastructure-surges-past-1-36-billion-connections-tejas-networks-wins-ip-mpls-and-4g-5g-network-equipment-deals/",
+      "summary": "Disclaimer: After the author selected this topic and drafted the opening analysis, Google Gemini assisted with research synthesis, generating the header illustration, and compiling the 5G SA vs. NSA comparison table at the author’s direction. All Indian Department of Telecommunications (DoT) metrics, TRAI subscriber...",
+      "source": "IEEE ComSoc Tech Blog",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [
+        "in"
+      ],
+      "relevance": 69,
+      "date": "2026-12-31T20:45:05+00:00",
+      "ts": 1798749905.0
+    },
+    {
+      "title": "FCC Approves Starcloud’s Data Center in Space Constellation of 88,000 Satellites",
+      "link": "https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/",
+      "summary": "The FCC has issued a second approval for a massive satellite constellation — approving Starcloud to launch 88,000 satellites to form an orbital data center constellation. It is the second […] The post FCC Approves Starcloud’s Data Center in Space Constellation of 88,000 Satellites appeared first on Via Satellite .",
+      "source": "Via Satellite",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 32,
+      "date": "2026-12-31T19:09:14+00:00",
+      "ts": 1798744154.0
+    },
+    {
+      "title": "SpaceX Files for 605-Satellite Lunarlink Constellation Around the Moon",
+      "link": "https://www.satellitetoday.com/connectivity/2026/12/31/spacex-files-for-605-satellite-lunarlink-constellation-around-the-moon/",
+      "summary": "SpaceX has filed with the FCC for permission to launch a more than 600-satellite constellation for lunar communications called Lunarlink. The Dec. 28 FCC filing details plans for a high-capacity […] The post SpaceX Files for 605-Satellite Lunarlink Constellation Around the Moon appeared first on Via Satellite .",
+      "source": "Via Satellite",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 39,
+      "date": "2026-12-31T17:56:57+00:00",
+      "ts": 1798739817.0
+    },
+    {
+      "title": "Japan’s All Nippon Airways to Adopt SES and Starlink IFC",
+      "link": "https://www.satellitetoday.com/mobility/2026/12/31/japans-all-nippon-airways-to-adopt-ses-and-starlink-ifc/",
+      "summary": "Japanese airline All Nippon Airways (ANA) will adopt in-flight connectivity from both SES and SpaceX as it expands Wi-Fi access across its fleet. ANA will equip its core international and […] The post Japan’s All Nippon Airways to Adopt SES and Starlink IFC appeared first on Via Satellite .",
+      "source": "Via Satellite",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [
+        "jp"
+      ],
+      "relevance": 58,
+      "date": "2026-12-31T17:02:07+00:00",
+      "ts": 1798736527.0
+    },
+    {
+      "title": "SpaceX files with FCC for 605 satellite 'Lunarlink' deployment for Moon network",
+      "link": "https://www.datacenterdynamics.com/en/news/spacex-files-with-fcc-for-605-satellite-lunarlink-deployment-for-moon-network/",
+      "summary": "Starlink for the Moon",
+      "source": "DataCenterDynamics",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 40,
+      "date": "2026-12-31T16:46:33+00:00",
+      "ts": 1798735593.0
+    },
     {
       "title": "Passive Uplink AoA of COTS 5G Handsets from Native SRS: From SDR Prototype to O-RAN RU",
       "link": "https://arxiv.org/abs/2608.00080",
@@ -696,6 +770,23 @@
       "ts": 1798621234.0
     },
     {
+      "title": "Global Telecom Market Q3 2026: Revenue Hits $474.7 Billion as Capex Falls 2.5%, Airtel Leads Margin Growth",
+      "link": "https://telecomlead.com/telecom-services/global-telecom-market-q3-2026-revenue-capex-profitability-129244",
+      "summary": "Global telecom operators are prioritizing profitability, fiber broadband, 5G monetization, artificial intelligence (AI), enterprise connectivity and network automation as revenue growth moderates and capital expenditure declines. Global telecom revenue increased 2.2 percent year-on-year to $474.7 billion in the third...",
+      "source": "Telecom Lead",
+      "themes": [
+        "moveis",
+        "fibra"
+      ],
+      "research": false,
+      "countries": [
+        "in"
+      ],
+      "relevance": 44,
+      "date": "2026-12-30T07:25:40+00:00",
+      "ts": 1798615540.0
+    },
+    {
       "title": "800G & 1.6T Optical Transceiver Price Hikes Driven by 3nm/5nm DSP Shortages",
       "link": "https://techblog.comsoc.org/2026/12/29/800g-1-6t-optical-transceiver-price-hikes-driven-by-3nm-5nm-dsp-shortages/",
       "summary": "Disclaimer: After selecting this topic, Google Gemini assisted with research synthesis, initial drafting, and generating the architectural comparison table below for this post, at the author’s direction. All technical edits, additional content, and editorial conclusions are solely those of the author who is 100%...",
@@ -755,20 +846,6 @@
       "ts": 1798556403.0
     },
     {
-      "title": "2026 RAN Year in Review: Separating Architectural Reality from Vendor Hype",
-      "link": "https://techblog.comsoc.org/2026/12/28/2026-ran-year-in-review-separating-architectural-reality-from-vendor-hype/",
-      "summary": "Disclaimer: The engineering perspectives, architectural critiques, and conclusions presented in this post were authored and directed by Alan J. Weissberger. Google Gemini was used as a research and editorial assistant to compile corroborating 2026 analyst reports, verify reference links, and assist with structuring...",
-      "source": "IEEE ComSoc Tech Blog",
-      "themes": [
-        "geral"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 24,
-      "date": "2026-12-28T18:18:06+00:00",
-      "ts": 1798481886.0
-    },
-    {
       "title": "Private Networks Ecosystem & Leaders",
       "link": "https://tecknexus.com/private-networks-ecosystem-leaders-magazine/",
       "summary": "This edition maps who builds, runs and secures private LTE and 5G networks, and celebrates the enterprises and partners turning them into production infrastructure. It opens with the TeckNexus guide to the private network ecosystem, built on our analysis of more than 1,000 deployments, then brings together 14...",
@@ -812,6 +889,20 @@
       "ts": 1798213800.0
     },
     {
+      "title": "Telecom Network News: Starlink in Panama, Nepal Telecom, Spectrum for Private Telecom Networks in Colombia",
+      "link": "https://telecomlead.com/news/telecom-network-news-starlink-in-panama-nepal-telecom-spectrum-for-private-telecom-networks-in-colombia-129228",
+      "summary": "The latest telecom network news includes announcements on Starlink in Panama, Nepal Telecom, spectrum for private telecom networks in Colombia, and others. Panama Rejects Seven of 15 Telecommunications Applications, Including Starlink Panama’s telecommunications regulator rejected seven of 15 applications submitted by...",
+      "source": "Telecom Lead",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 55,
+      "date": "2026-12-25T06:40:10+00:00",
+      "ts": 1798180810.0
+    },
+    {
       "title": "Beyond Authentication: AI-Assisted Collusion-Aware Resource Allocation in Mobile Networks- Part I.",
       "link": "https://techblog.comsoc.org/2026/12/24/beyond-authentication-ai-assisted-collusion-aware-resource-allocation-in-mobile-networks/",
       "summary": "Subtitle: Protecting shared telecommunications resources through behavioral risk estimation and enforceable security policies. This is the first of a two part article by Sameer Ali, UOC-Tech Research Center, Universitat Oberta de Catalunya (UOC), Barcelona, Spain by Sameer Ali with Sridhar Talari, IEEE Techblog...",
@@ -839,6 +930,38 @@
       "relevance": 64,
       "date": "2026-12-24T15:00:03+00:00",
       "ts": 1798124403.0
+    },
+    {
+      "title": "Best mobile network in Tirupati and Tirumala: Jio leads 5G speed, Vodafone Idea tops call quality, BSNL struggles",
+      "link": "https://telecomlead.com/4g-lte/best-mobile-network-tirupati-tirumala-jio-airtel-vi-bsnl-2026-129223",
+      "summary": "Reliance Jio delivered the fastest 5G download speed and the best network coverage across Tirupati, Tirumala and nearby areas in Andhra Pradesh, while Vodafone Idea emerged as the leading telecom operator in 5G upload speeds, call drop rates and speech quality, according to the latest Drive Test released by the...",
+      "source": "Telecom Lead",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [
+        "in"
+      ],
+      "relevance": 58,
+      "date": "2026-12-24T12:14:27+00:00",
+      "ts": 1798114467.0
+    },
+    {
+      "title": "Best mobile network in Bhubaneswar: Jio leads 5G speed, Airtel tops coverage, Vodafone Idea excels in voice quality",
+      "link": "https://telecomlead.com/4g-lte/best-mobile-network-bhubaneswar-jio-airtel-vi-bsnl-trai-2026-129220",
+      "summary": "Reliance Jio, Bharti Airtel, Vodafone Idea and BSNL recorded significant differences in mobile network performance across Bhubaneswar and Khordha district in Odisha, according to the latest Independent Drive Test (IDT) conducted by the Telecom Regulatory Authority of India (TRAI). Reliance Jio delivered the fastest...",
+      "source": "Telecom Lead",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [
+        "in"
+      ],
+      "relevance": 58,
+      "date": "2026-12-24T12:06:58+00:00",
+      "ts": 1798114018.0
     },
     {
       "title": "Spectrum Economics: Why the Winning Bid Is Only the Beginning",
@@ -983,48 +1106,6 @@
       "relevance": 57,
       "date": "2026-12-22T11:50:38+00:00",
       "ts": 1797940238.0
-    },
-    {
-      "title": "SpaceX Achieves Historic, Double-Catch Milestone in Starship Launch",
-      "link": "https://www.satellitetoday.com/launch/2026/12/21/spacex-catches-super-heavy-booster-and-sends-starship-to-orbit/",
-      "summary": "SpaceX caught both the Starship Super Heavy booster and the Starship upper stage for the first time on Tuesday, in a milestone the company called the “holy grail” of rocketry. […] The post SpaceX Achieves Historic, Double-Catch Milestone in Starship Launch appeared first on Via Satellite .",
-      "source": "Via Satellite",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 24,
-      "date": "2026-12-21T22:11:34+00:00",
-      "ts": 1797891094.0
-    },
-    {
-      "title": "Telco JV Signs First Satellite D2D Partnership With AST SpaceMoble",
-      "link": "https://www.satellitetoday.com/connectivity/2026/12/21/telco-jv-signs-first-satellite-d2d-partnership-with-ast-spacemoble/",
-      "summary": "The telco joint venture between AT&T, T-Mobile, and Verizon signed its first direct-to-device partnership with AST SpaceMobile, calling it a first step and a proof point toward the JV’s vision […] The post Telco JV Signs First Satellite D2D Partnership With AST SpaceMoble appeared first on Via Satellite .",
-      "source": "Via Satellite",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 53,
-      "date": "2026-12-21T20:48:39+00:00",
-      "ts": 1797886119.0
-    },
-    {
-      "title": "qBeam Details SDA-Compliant Space-to-Ground Optical Modem",
-      "link": "https://www.satellitetoday.com/technology/2026/12/21/qbeam-details-sda-compliant-space-to-ground-optical-modem/",
-      "summary": "Optical communications tech company qBeam has released a space-to-ground optical modem designed for optical ground stations, compliant with the Space Development Agency’s (SDA) optical standard. The product, released in November, […] The post qBeam Details SDA-Compliant Space-to-Ground Optical Modem appeared first on...",
-      "source": "Via Satellite",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 24,
-      "date": "2026-12-21T20:43:57+00:00",
-      "ts": 1797885837.0
     },
     {
       "title": "AT&T, T-Mobile, Verizon JV picks AST SpaceMobile as first D2D partner",
@@ -1545,6 +1626,175 @@
       "relevance": 62,
       "date": "2026-11-17T11:00:04+00:00",
       "ts": 1794913204.0
+    },
+    {
+      "title": "Private 5G in 2026: Nokia and Ericsson reshuffle the deck",
+      "link": "https://www.fierce-network.com/wireless/private-5g-2026-nokia-and-ericsson-reshuffle-deck",
+      "summary": "Private 5G is still growing in 2026, but more slowly than expected as Nokia and Ericsson rethink their enterprise bets.",
+      "source": "Fierce Network",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 58,
+      "date": null,
+      "ts": 0
+    },
+    {
+      "title": "FCC advances 7 GHz auction for 5G and 6G",
+      "link": "https://www.fierce-network.com/wireless/fcc-advances-7-ghz-auction-5g-and-6g",
+      "summary": "To the delight of mobile carriers, the FCC is moving ahead with an auction of the lower 7 GHz in 2028.",
+      "source": "Fierce Network",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 55,
+      "date": null,
+      "ts": 0
+    },
+    {
+      "title": "Fierce Network's top 10 stories of 2026 - SpaceX, T-Mobile and Verizon take top spots",
+      "link": "https://www.fierce-network.com/broadband/fierce-networks-top-10-stories-2026-spacex-t-mobile-and-verizon-take-top-spots",
+      "summary": "Our top stories of 2026 reflect the trends that impacted the telecommunications industry the most with news about SpaceX, T-Mobile and Verizon taking the top spots.",
+      "source": "Fierce Network",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 47,
+      "date": null,
+      "ts": 0
+    },
+    {
+      "title": "The top optical networking stories of 2026 – Lumentum, Ciena, Nokia, Cisco and Corning",
+      "link": "https://www.fierce-network.com/broadband/top-optical-networking-stories-2026-lumentum-ciena-nokia-cisco-and-corning",
+      "summary": "In 2026, AI turned optical networking from a supporting player into the main event.",
+      "source": "Fierce Network",
+      "themes": [
+        "geral"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 47,
+      "date": null,
+      "ts": 0
+    },
+    {
+      "title": "AST SpaceMobile wins first spot with Big 3 JV",
+      "link": "https://www.fierce-network.com/wireless/ast-spacemobile-wins-first-spot-big-3-jv",
+      "summary": "The joint venture formed by AT&T, T-Mobile and Verizon has agreed in principle to a new partnership with AST SpaceMobile as its first strategic direct-to-device (D2D) satellite partner.",
+      "source": "Fierce Network",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 47,
+      "date": null,
+      "ts": 0
+    },
+    {
+      "title": "Intel bets CPUs can carry AI-RAN while Nvidia pushes GPUs",
+      "link": "https://www.fierce-network.com/wireless/intel-bets-cpus-can-carry-ai-ran-while-nvidia-pushes-gpus",
+      "summary": "Intel says its Xeon CPUs can carry AI-RAN today, but can the vRAN leader hold off Nvidia and AMD?",
+      "source": "Fierce Network",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 33,
+      "date": null,
+      "ts": 0
+    },
+    {
+      "title": "SpaceX wants BEAD completely cancelled",
+      "link": "https://www.fierce-network.com/broadband/spacex-wants-bead-completely-cancelled",
+      "summary": "SpaceX says, “To be direct, the existence of Starlink effectively has obviated the need for BEAD, and the program should be cancelled with all of the federal funding returned to U.S. taxpayers in some manner.\"",
+      "source": "Fierce Network",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 33,
+      "date": null,
+      "ts": 0
+    },
+    {
+      "title": "Opinion: Ring in the holidays with 6 (maybe 7) network milestones",
+      "link": "https://www.fierce-network.com/wireless/opinion-ring-holidays-6-maybe-7-network-milestones",
+      "summary": "A misprinted phone number, a talking satellite, a Christmas broadcast from the moon and other holiday moments when the network brought holiday cheer.",
+      "source": "Fierce Network",
+      "themes": [
+        "satelite",
+        "tv"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 31,
+      "date": null,
+      "ts": 0
+    },
+    {
+      "title": "Broadband’s next big challenge: Turning investment into execution",
+      "link": "https://www.fierce-network.com/broadband/broadbands-next-big-challenge-turning-investment-execution",
+      "summary": "From BEAD construction to AI-driven fiber demand, Fierce Network’s latest special report examines the forces reshaping broadband in 2026 and beyond.",
+      "source": "Fierce Network",
+      "themes": [
+        "fibra"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 31,
+      "date": null,
+      "ts": 0
+    },
+    {
+      "title": "Opinion: 'No signal'? No problem! Satellite phones are killing a favorite suspense movie gimmick",
+      "link": "https://www.fierce-network.com/wireless/opinion-no-signal-no-problem-satellite-phones-are-killing-favorite-suspense-movie-gimmick",
+      "summary": "Screenwriters rely on mobile dead zones to keep their characters in danger. Satellite service threatens to kill the tension.",
+      "source": "Fierce Network",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 23,
+      "date": null,
+      "ts": 0
+    },
+    {
+      "title": "2026 in Review: SpaceX disrupts like no other",
+      "link": "https://www.fierce-network.com/wireless/2026-review-spacex-disrupts-no-other",
+      "summary": "SpaceX started 2026 courting wireless carriers and ended it promising to take their customers.",
+      "source": "Fierce Network",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 23,
+      "date": null,
+      "ts": 0
+    },
+    {
+      "title": "BT's Bannon: AI could drive a revival of private networking",
+      "link": "https://www.fierce-network.com/broadband/bts-bannon-ai-could-drive-revival-private-networking",
+      "summary": "BT’s CTO warns that AI is changing both the economics of networking and the risks of putting critical infrastructure on the public internet.",
+      "source": "Fierce Network",
+      "themes": [
+        "geral"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 23,
+      "date": null,
+      "ts": 0
     }
   ]
 }
