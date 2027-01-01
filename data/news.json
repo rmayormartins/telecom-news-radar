@@ -1,16 +1,16 @@
 {
-  "generated_at": "2027-01-01T04:30:49.793940+00:00",
-  "count": 109,
+  "generated_at": "2027-01-01T14:06:59.887730+00:00",
+  "count": 108,
   "theme_counts": {
-    "moveis": 50,
+    "moveis": 40,
     "fibra": 9,
-    "antenas": 7,
-    "iot": 1,
-    "satelite": 35,
-    "radar_militar": 5,
-    "radiocom": 2,
-    "tv": 2,
-    "geral": 26
+    "antenas": 3,
+    "iot": 2,
+    "satelite": 31,
+    "radar_militar": 7,
+    "radiocom": 0,
+    "tv": 3,
+    "geral": 32
   },
   "country_counts": {
     "br": 1,
@@ -106,7 +106,7 @@
     {
       "source": "IEEE Spectrum (Telecom)",
       "status": "ok (30 itens)",
-      "kept": 8
+      "kept": 7
     },
     {
       "source": "Ericsson Blog",
@@ -150,22 +150,22 @@
     },
     {
       "source": "arXiv eess.SP",
-      "status": "ok (25 itens)",
+      "status": "ok (36 itens)",
       "kept": 8
     },
     {
       "source": "arXiv cs.NI",
-      "status": "ok (19 itens)",
+      "status": "ok (12 itens)",
       "kept": 8
     },
     {
       "source": "arXiv cs.IT",
-      "status": "ok (41 itens)",
+      "status": "ok (55 itens)",
       "kept": 8
     },
     {
       "source": "arXiv eess.SY",
-      "status": "ok (33 itens)",
+      "status": "ok (51 itens)",
       "kept": 5
     },
     {
@@ -200,6 +200,466 @@
     }
   ],
   "items": [
+    {
+      "title": "TRAI Haryana Drive Test: Airtel Leads Mobile Coverage, Reliance Jio Tops 5G Download Speed, Vodafone Idea Excels in Voice Quality",
+      "link": "https://telecomlead.com/4g-lte/trai-haryana-drive-test-jio-airtel-vodafone-idea-bsnl-network-performance-129258",
+      "summary": "Bharti Airtel, Reliance Jio and Vodafone Idea demonstrated strengths across different mobile network performance parameters in Charkhi Dadri, Bhiwani and adjoining areas of Haryana, according to the latest drive test (IDT) findings released by the Telecom Regulatory Authority of India (TRAI). State-run BSNL recorded...",
+      "source": "Telecom Lead",
+      "themes": [
+        "moveis"
+      ],
+      "research": false,
+      "countries": [
+        "in"
+      ],
+      "relevance": 58,
+      "date": "2027-01-01T13:04:58+00:00",
+      "ts": 1798808698.0
+    },
+    {
+      "title": "Telecom news: Beeline Kazakhstan, Starlink Mobile, Benya Towers",
+      "link": "https://telecomlead.com/news/telecom-news-beeline-kazakhstan-starlink-mobile-benya-towers-129255",
+      "summary": "The latest telecom news includes announcements on Beeline Kazakhstan, Starlink Mobile, Benya Towers, and others. Beeline Kazakhstan Extends Starlink Mobile Direct-to-Device Service to iPhones Beeline Kazakhstan has expanded Starlink Mobile’s direct-to-device satellite service to compatible iPhones, extending...",
+      "source": "Telecom Lead",
+      "themes": [
+        "satelite"
+      ],
+      "research": false,
+      "countries": [],
+      "relevance": 49,
+      "date": "2027-01-01T05:56:07+00:00",
+      "ts": 1798782967.0
+    },
+    {
+      "title": "Telecom news: ATRA, Afghan Wireless Communication, Maroc Telecom, Starlink, Jio, OneWeb",
+      "link": "https://telecomlead.com/news/telecom-news-atra-afghan-wireless-communication-maroc-telecom-starlink-jio-oneweb-129251",
+      "summary": "The latest telecom news includes announcements on ATRA, Afghan Wireless Communication, Maroc Telecom, Starlink, Jio, OneWeb, and others. Afghanistan Awards AWCC Two Telecom Sites as National 4G Subscriptions Exceed 10 Million Afghanistan’s Telecommunications Regulatory Authority (ATRA) awarded Afghan Wireless...",
+      "source": "Telecom Lead",
+      "themes": [
+        "moveis",
+        "satelite"
+      ],
+      "research": false,
+      "countries": [
+        "in"
+      ],
+      "relevance": 59,
+      "date": "2027-01-01T05:49:04+00:00",
+      "ts": 1798782544.0
+    },
+    {
+      "title": "Statistical Ambiguity-Function-Aware Joint Beamforming and Subcarrier Allocation for MIMO-OFDM ISAC under Random Symbols",
+      "link": "https://arxiv.org/abs/2610.21888",
+      "summary": "arXiv:2610.21888v2 Announce Type: replace Abstract: Ambiguity function (AF) characterizes the delay--Doppler sidelobe structure that governs target resolution and masking in radar sensing. In integrated sensing and communications (ISAC), however, random communication symbols make the AF data-dependent, complicating...",
+      "source": "arXiv eess.SP",
+      "themes": [
+        "moveis",
+        "antenas",
+        "radar_militar"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 73,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Uplink-Aware Target Detection in Swarm NCR-Assisted ISAC",
+      "link": "https://arxiv.org/abs/2612.50311",
+      "summary": "arXiv:2612.50311v1 Announce Type: new Abstract: This paper considers an uplink integrated sensing and communication (ISAC) system, where a full-duplex base station (BS) transmits a probing signal to detect a passive target while it receives the data of multiple user equipments (UEs), and a swarm of network-controlled...",
+      "source": "arXiv eess.SP",
+      "themes": [
+        "moveis",
+        "satelite",
+        "radar_militar"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 69,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Achieving High Shaping Gain for MIMO-OFDM via Per-Layer Random Multiplexing with Compression",
+      "link": "https://arxiv.org/abs/2612.50837",
+      "summary": "arXiv:2612.50837v1 Announce Type: new Abstract: This paper investigates per-layer random multiplexing (RM) for multiple-input multiple-output orthogonal frequency division multiplexing (MIMO-OFDM) systems to achieve shaping gain and enhanced spectral efficiency (SE) while using standard equispaced and finite QAM...",
+      "source": "arXiv eess.SP",
+      "themes": [
+        "moveis",
+        "antenas"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 69,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Successive Multi-Target Detection in OFDM ISAC Systems Under Phase Noise",
+      "link": "https://arxiv.org/abs/2612.50475",
+      "summary": "arXiv:2612.50475v1 Announce Type: cross Abstract: As integrated sensing and communications (ISAC) systems scale to higher frequencies, oscillator phase noise (PN) emerges as a severe performance-degrading impairment. In orthogonal frequency division multiplexing (OFDM) radar, PN-induced inter-carrier interference...",
+      "source": "arXiv eess.SP",
+      "themes": [
+        "radar_militar"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 68,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "X-CEED: eXplainable CAM-based Entropy framework for joint Estimation and Detection",
+      "link": "https://arxiv.org/abs/2612.50161",
+      "summary": "arXiv:2612.50161v1 Announce Type: new Abstract: Deep Learning (DL) has emerged as a promising paradigm for wireless receivers, enabling Joint Channel Estimation and Signal Detection (JCESD) with superior performance over conventional methods. However, their black-box nature and high computational complexity hinder...",
+      "source": "arXiv eess.SP",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 66,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Neural Calibration of Priors for Circuit-Level Quantum LDPC Decoding",
+      "link": "https://arxiv.org/abs/2612.47748",
+      "summary": "arXiv:2612.47748v2 Announce Type: replace Abstract: We propose a syndrome-conditioned framework for the calibration of priors used in the decoding of error syndromes for quantum low-density parity-check (qLDPC) codes to increase both accuracy and speed. The method exploits a spacetime graph neural network (GNN) to...",
+      "source": "arXiv cs.IT",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 64,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Scalable two-stage power allocation for max-min fairness in multi-CPU cell-free massive MIMO",
+      "link": "https://arxiv.org/abs/2612.50465",
+      "summary": "arXiv:2612.50465v1 Announce Type: new Abstract: Max-min fair power allocation in cell-free massive MIMO is challenging when the access points (APs) are distributed among multiple central processing units (CPUs), since no single CPU has all the channel information needed to evaluate the users' true...",
+      "source": "arXiv eess.SP",
+      "themes": [
+        "moveis",
+        "antenas"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 62,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "X-RACE: XAI-assisted Recurrent neural network Attribution for Channel Estimation",
+      "link": "https://arxiv.org/abs/2609.11211",
+      "summary": "arXiv:2609.11211v2 Announce Type: replace Abstract: Deep learning models, notably Long Short-Term Memory (LSTM), have demonstrated promising performance in channel estimation for high-mobility vehicular environments. However, their black-box nature and architectural overhead limit trustworthiness and efficiency....",
+      "source": "arXiv eess.SP",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 62,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "A Review of Interpretable AI for Anti-Jamming and Clutter Suppression in Digital Array Radar",
+      "link": "https://arxiv.org/abs/2612.49714",
+      "summary": "arXiv:2612.49714v1 Announce Type: new Abstract: Anti-jamming and clutter suppression in digital array radar are increasingly challenged by complex electromagnetic environments and cognitive electronic warfare. The performance of conventional analytical methods is limited by model mismatch, whereas purely data-driven...",
+      "source": "arXiv eess.SP",
+      "themes": [
+        "radar_militar"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 60,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "S-Wave: An End-to-End Channel-Conditioned Neural Transceiver with Waveform Synthesis",
+      "link": "https://arxiv.org/abs/2612.49292",
+      "summary": "arXiv:2612.49292v1 Announce Type: new Abstract: Neural transceivers are emerging as a promising approach to automatically adapt wireless communication to increasingly diverse and dynamic propagation environments. However, most existing designs remain built around hand-engineered communication modules and predefined...",
+      "source": "arXiv cs.IT",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 60,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Information-Spectrum General Formulas for the Capacity Region of Classical-Quantum Multiple Access Channels",
+      "link": "https://arxiv.org/abs/2611.07462",
+      "summary": "arXiv:2611.07462v2 Announce Type: replace Abstract: For classical-quantum multiple access channels (cq-MACs) with two senders, we give several general expressions for the capacity region, valid for arbitrary sequences of channels. In the case of asymptotically vanishing error ($\\varepsilon=0$), the capacity region is...",
+      "source": "arXiv cs.IT",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 56,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Physics-Informed Neural Network for Temperature Estimation of Liquid Cooled Multi-Chip Packages",
+      "link": "https://arxiv.org/abs/2612.49637",
+      "summary": "arXiv:2612.49637v1 Announce Type: new Abstract: The cost of high-fidelity computational fluid dynamics (CFD) simulations motivates temperature estimation with few training geometries. This study develops a quick temperature estimation method using physical priors and few training geometries for a 2,700 W multi-chip...",
+      "source": "arXiv eess.SY",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 56,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Autonomous Cyber Defense in Connected Vehicles: A Multi-Agent Approach to V2X Security",
+      "link": "https://arxiv.org/abs/2608.19135",
+      "summary": "arXiv:2608.19135v2 Announce Type: replace-cross Abstract: Connected vehicles broadcast Basic Safety Messages up to ten times per second, and a compromised vehicle with valid credentials can sign false ones. Automated driving systems combine these messages with radar, camera, and lidar data, so a single false message...",
+      "source": "arXiv cs.NI",
+      "themes": [
+        "radar_militar",
+        "tv"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 55,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Safe Distributional Reinforcement Learning for OPF in Unbalanced Distribution Systems with PSCOPs",
+      "link": "https://arxiv.org/abs/2611.22220",
+      "summary": "arXiv:2611.22220v3 Announce Type: replace Abstract: This paper proposes a dual-policy hybrid imitation and safe reinforcement learning method for mitigating grid imbalance in active distribution networks with soft open points (SOPs). The framework includes a wide-margin constraint barrier recourse (WCBR) module that...",
+      "source": "arXiv eess.SY",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 53,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Spectral approach to the communication complexity of multi-party key agreement",
+      "link": "https://arxiv.org/abs/2305.01355",
+      "summary": "arXiv:2305.01355v3 Announce Type: replace Abstract: We propose a linear-algebraic method based on the spectral properties of graphs and use it to prove lower bounds in communication complexity. Our proof technique combines spectral bounds with information-theoretic inequalities. The key insight is the observation...",
+      "source": "arXiv cs.IT",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 52,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Beyond Transmission Latency: Toward Low-Latency AI-Native ISAC with Efficient Inference",
+      "link": "https://arxiv.org/abs/2612.50757",
+      "summary": "arXiv:2612.50757v1 Announce Type: new Abstract: Although artificial intelligence (AI) models have become an important enabler for the integrated sensing and communications (ISAC) system, the application of AI-enabled signal processing and decision-making introduces considerable additional inference latency,...",
+      "source": "arXiv cs.NI",
+      "themes": [
+        "radar_militar"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 51,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "SCORAS-MoE: Joint Compression and Resource-Adaptive Scheduling for MoE-VLM Inference in LEO Satellite Networks",
+      "link": "https://arxiv.org/abs/2609.36763",
+      "summary": "arXiv:2609.36763v2 Announce Type: replace Abstract: Deploying large vision-language models (VLMs) onboard satellites enables onboard data processing and reduces raw data downlink. However, onboard inference faces two resource challenges: limited memory and energy require compression and distributed deployment, while...",
+      "source": "arXiv cs.NI",
+      "themes": [
+        "satelite"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 51,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "A General Formula for Quantum Capacity of Quantum Channels via Information-Spectrum Methods",
+      "link": "https://arxiv.org/abs/2612.47504",
+      "summary": "arXiv:2612.47504v2 Announce Type: replace-cross Abstract: We establish an information-spectrum formula for the quantum capacity of arbitrary sequences of quantum channels on separable Hilbert spaces. The result allows infinite-dimensional physical systems and applies to channels with memory and time-dependent noise...",
+      "source": "arXiv cs.IT",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 50,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Ambiguity-Free Geometric Approach to Deep-Space Navigation Using Angles-Only Measurements",
+      "link": "https://arxiv.org/abs/2612.49769",
+      "summary": "arXiv:2612.49769v1 Announce Type: new Abstract: This paper presents a method for simultaneous deep-space navigation and attitude determination using angles-only measurements. Using planetary ephemerides and observations of three known celestial bodies in the spacecraft body frame, a geometric construction is developed...",
+      "source": "arXiv eess.SY",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 48,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Explainable Machine Learning for Non-Technical Loss Detection in Power Systems",
+      "link": "https://arxiv.org/abs/2612.49254",
+      "summary": "arXiv:2612.49254v1 Announce Type: cross Abstract: Non-Technical Losses (NTLs), such as electricity theft or metering irregularities, remain a persistent challenge for power distribution systems, leading to substantial financial losses and operational inefficiencies. In this study, we extend previous work on NTL...",
+      "source": "arXiv eess.SY",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 48,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Impact of Attack-Contaminated Traffic History on Unsupervised IoT Intrusion Detection",
+      "link": "https://arxiv.org/abs/2612.50930",
+      "summary": "arXiv:2612.50930v1 Announce Type: cross Abstract: Unsupervised intrusion detectors for the Internet of Things (IoT) often use the recent traffic history of a device to evaluate a new flow. In an infected device, attack flows contaminate this history. In this paper, we investigate the impact of this contamination and...",
+      "source": "arXiv eess.SY",
+      "themes": [
+        "iot"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 48,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "SpaceNASim: Contact-Aware Penetration-Testing Simulation for Satellite-Ground Systems",
+      "link": "https://arxiv.org/abs/2612.49646",
+      "summary": "arXiv:2612.49646v1 Announce Type: cross Abstract: Cyber attack paths in satellite-ground systems are constrained by orbital contact, yet network penetration-testing simulators commonly treat reachability as static. We present SpaceNASim, a Gymnasium-compatible wrapper around unmodified NASim 0.12.0 that adds mission...",
+      "source": "arXiv cs.NI",
+      "themes": [
+        "satelite"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 47,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "QP-BD3QN-RACH: Computationally Efficient QoS-Aware Random Access for Massive IoT",
+      "link": "https://arxiv.org/abs/2609.08199",
+      "summary": "arXiv:2609.08199v2 Announce Type: replace Abstract: A fixed random access channel (RACH) preamble budget couples allocation decisions across pools. With a fixed number of choices per pool, a value network that enumerates joint actions needs exponentially more outputs as pools are added. We propose the Quota-Projected...",
+      "source": "arXiv cs.NI",
+      "themes": [
+        "iot"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 47,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Arithmetic Coding as a Tool for Accelerating Constrained Codes",
+      "link": "https://arxiv.org/abs/2612.50020",
+      "summary": "arXiv:2612.50020v1 Announce Type: new Abstract: We propose a constrained coding method that exponentially reduces the encoding and decoding time complexity compared to previously known approaches. The proposed method combines arithmetic coding with a compact floating-point representation of the conditional...",
+      "source": "arXiv cs.IT",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 45,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Frozen LLMs Meet Radio: Unifying Signal Cognition and Wireless Sensing",
+      "link": "https://arxiv.org/abs/2612.49949",
+      "summary": "arXiv:2612.49949v1 Announce Type: new Abstract: Integrating the Radio Frequency (RF) modality into Large Language Models (LLMs) is promising for unified electromagnetic awareness, but existing methods largely adapt RF to vision or task-specific labels: many magnitude-spectrogram pipelines can discard phase and...",
+      "source": "arXiv cs.NI",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 43,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Online Protected In-Network Service Routing with Dedicated and Shared Backup",
+      "link": "https://arxiv.org/abs/2612.50384",
+      "summary": "arXiv:2612.50384v1 Announce Type: new Abstract: In-network services consume both communication and computing resources, and failure protection intensifies competition for capacity between current and future demands. We study Online Protected Service Routing (OPSR), which jointly makes admission decisions and selects...",
+      "source": "arXiv cs.NI",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 43,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Optimizing NetGPT via Routing-Based Synergy and Reinforcement Learning",
+      "link": "https://arxiv.org/abs/2511.22217",
+      "summary": "arXiv:2511.22217v2 Announce Type: replace Abstract: Large language model (LLM) agents at the network edge offer low-latency execution for routine queries. In contrast, complex requests often require the superior capability of cloud models, incurring higher latency and cost. To navigate this quality-cost trade-off...",
+      "source": "arXiv cs.NI",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 43,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Broadcast Identification",
+      "link": "https://arxiv.org/abs/2612.49522",
+      "summary": "arXiv:2612.49522v1 Announce Type: new Abstract: We study deterministic identification over the two-receiver physically degraded discrete memoryless broadcast channel under maximal type-I and type-II error probabilities and a per-codeword input-cost constraint. We develop a two-level superposition code based on packing...",
+      "source": "arXiv cs.IT",
+      "themes": [
+        "tv"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 41,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
+    {
+      "title": "Poisson Pulse Network: A Multi-User Poisson Channel with a Continuum of Nodes",
+      "link": "https://arxiv.org/abs/2612.49551",
+      "summary": "arXiv:2612.49551v1 Announce Type: new Abstract: We introduce a large-scale multi-user Poisson channel, called Poisson pulse network (PPN), where every point in a Euclidean space can be a node capable of emitting pulses according to a Poisson process and detecting them. A pulse propagates like a sphere with radius...",
+      "source": "arXiv cs.IT",
+      "themes": [
+        "geral"
+      ],
+      "research": true,
+      "countries": [],
+      "relevance": 41,
+      "date": "2027-01-01T05:00:00+00:00",
+      "ts": 1798779600.0
+    },
     {
       "title": "India’s Telecom Infrastructure Surges Past 1.36 Billion Connections; Tejas Networks wins IP/MPLS and 4G/5G Network Equipment Deals",
       "link": "https://techblog.comsoc.org/2026/12/31/indias-telecom-infrastructure-surges-past-1-36-billion-connections-tejas-networks-wins-ip-mpls-and-4g-5g-network-equipment-deals/",
@@ -273,427 +733,6 @@
       "relevance": 40,
       "date": "2026-12-31T16:46:33+00:00",
       "ts": 1798735593.0
-    },
-    {
-      "title": "Passive Uplink AoA of COTS 5G Handsets from Native SRS: From SDR Prototype to O-RAN RU",
-      "link": "https://arxiv.org/abs/2608.00080",
-      "summary": "arXiv:2608.00080v4 Announce Type: replace Abstract: Uplink angle of arrival (AoA) estimation from the sounding reference signal (SRS) could add positioning to 5G networks without new hardware, yet measurements with unmodified handsets on realistic receivers remain scarce. This paper estimates the AoA of commercial...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis",
-        "satelite",
-        "radiocom"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 71,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Electromagnetic Property Sensing: A New Paradigm of Integrated Sensing and Communication",
-      "link": "https://arxiv.org/abs/2312.16428",
-      "summary": "arXiv:2312.16428v4 Announce Type: replace Abstract: Integrated sensing and communication (ISAC) has opened up numerous game-changing opportunities for future wireless systems. In this paper, we develop a novel scheme that utilizes orthogonal frequency division multiplexing (OFDM) pilot signals in ISAC systems to sense...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "radar_militar"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 68,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Distributed Graph Neural Network for Scalable Beam Configuration in Cell-Free MIMO Networks",
-      "link": "https://arxiv.org/abs/2612.47462",
-      "summary": "arXiv:2612.47462v1 Announce Type: new Abstract: Cell-free MIMO networks with hybrid beamforming must decide jointly which base stations (BSs) serve each user equipment (UE) and which analog beams carry each stream. A central processor can make this decision with the channels of all BSs. Collecting these channels,...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 67,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Mechanism-Driven Input-Side Preprocessing for Cross-View Radar Gait Recognition: A Fifteen-Line Ablation and Reproducibility Study",
-      "link": "https://arxiv.org/abs/2612.47538",
-      "summary": "arXiv:2612.47538v1 Announce Type: new Abstract: Cross-view recognition is the weakest protocol in millimeter-wave (mmWave) radar gait identification, whose dominant measurable distortion is geometric: the radial micro-Doppler observation makes a change of viewing angle $\\theta$ scale the fore-aft frequency component...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis",
-        "radar_militar"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 66,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Robust Gain Control for Repeater-Assisted Massive MIMO With Imperfect CSI and Calibration Errors",
-      "link": "https://arxiv.org/abs/2612.47539",
-      "summary": "arXiv:2612.47539v1 Announce Type: new Abstract: Reciprocity-based downlink beamforming is imperative for scalable time-division duplex (TDD) massive MIMO deployments; however, the calibrated transceiver coefficients deviate over time, and/or there can be measurement errors in the calibration process itself,...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis",
-        "antenas",
-        "satelite",
-        "radiocom"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 66,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Endogenous Agile AFDM for Security in 6G and Beyond: Principles, Applications and Key Technologies",
-      "link": "https://arxiv.org/abs/2612.47652",
-      "summary": "arXiv:2612.47652v1 Announce Type: new Abstract: Future 6G space-air-ground-sea integrated network (SAGSIN) is expected to support increasingly diverse integrated sensing and communication (ISAC) requirements in highly dynamic and heterogeneous environments. Meanwhile, emerging hybrid threats such as interception,...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis",
-        "radar_militar"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 66,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "A Multi-Timescale Study of Throughput, Delay, Losses, and Queuing for OneWeb LEO Communications",
-      "link": "https://arxiv.org/abs/2612.49044",
-      "summary": "arXiv:2612.49044v1 Announce Type: new Abstract: LEO communication networks such as Starlink and OneWeb have an unmatched ability to provide global Internet connectivity. While Starlink has millions of retail customers, OneWeb focuses on commercial and government entities. To address a gap in current knowledge, this...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "satelite"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 66,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Neural Calibration of Priors for Circuit-Level Quantum LDPC Decoding",
-      "link": "https://arxiv.org/abs/2612.47748",
-      "summary": "arXiv:2612.47748v1 Announce Type: new Abstract: We propose a syndrome-conditioned framework for the calibration of priors used in the decoding of error syndromes for quantum low-density parity-check (qLDPC) codes to increase both accuracy and speed. The method exploits a spacetime graph neural network (GNN) to adjust...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 64,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "A Ray-Traced Digital Twin for 5G NR Positioning with OpenAirInterface",
-      "link": "https://arxiv.org/abs/2610.13138",
-      "summary": "arXiv:2610.13138v2 Announce Type: replace Abstract: Evaluating 5G positioning on a physical testbed ties every measurement to one propagation environment and one antenna layout, so any question about an alternative deployment requires a new field campaign. We present a ray-traced digital twin of the GEO-5G testbed at...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 64,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Heterogeneous Joint Detection for Uplink NOMA with Coexisting Semantic and Bit Users",
-      "link": "https://arxiv.org/abs/2612.47796",
-      "summary": "arXiv:2612.47796v1 Announce Type: new Abstract: As semantic communications emerge as a native-AI paradigm for 6G, the coexistence of semantic users (SUs) and bit users (BUs) is envisioned as a critical transitional phase. However, existing non-orthogonal multiple access (NOMA) schemes primarily rely on successive...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "moveis",
-        "satelite"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 63,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "WiWorld-RealData: A Real-World Multi-Modal Dataset for 6G Wireless World Models",
-      "link": "https://arxiv.org/abs/2606.24476",
-      "summary": "arXiv:2606.24476v4 Announce Type: replace Abstract: As sixth-generation wireless systems evolve from reliable connectivity toward environment intelligence, wireless world models aim to learn how physical environments and user states affect wireless propagation, requiring real-world data with explicit correspondences...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 62,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Generative Deep Learning for CSI Feedback in Massive MIMO via Channel Distribution Prediction",
-      "link": "https://arxiv.org/abs/2610.16796",
-      "summary": "arXiv:2610.16796v2 Announce Type: replace Abstract: Existing deep-learning-based channel state information (CSI) feedback methods reduce feedback overhead by compressing high-dimensional CSI into low-dimensional representations and/or exploiting historical CSI to predict future CSI. However, these methods may become...",
-      "source": "arXiv eess.SP",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 62,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Bilevel Decision-Focused Spectrum Cartography for Robust Power Control in LEO Satellite Networks",
-      "link": "https://arxiv.org/abs/2612.48873",
-      "summary": "arXiv:2612.48873v1 Announce Type: new Abstract: Spectrum cartography reconstructs spatial radio-frequency maps from sparse measurements and supports interference-aware resource allocation in beam-hopping Low Earth Orbit (LEO) satellite networks. Conventional cartography, however, optimizes reconstruction accuracy...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "satelite"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 60,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Adaptive Greedy-Bayesian PSWF Channel Estimation for Far-Field Wavenumber-Bandlimited MIMO Channels",
-      "link": "https://arxiv.org/abs/2612.47481",
-      "summary": "arXiv:2612.47481v1 Announce Type: new Abstract: Discrete prolate spheroidal sequences (DPSSs) are an efficient basis for wavenumber-bandlimited MIMO channels. A recent channel estimator based on prolate spheroidal wave functions (PSWF-CE) uses their concentration eigenvalues only to truncate the basis, which discards...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 60,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Beam Tracking Under Motion-Model Mismatch for V2I ISAC",
-      "link": "https://arxiv.org/abs/2612.48836",
-      "summary": "arXiv:2612.48836v1 Announce Type: new Abstract: This letter investigates transient beam misalignment caused by abrupt vehicle maneuvers in millimeter-wave vehicle-to-infrastructure (V2I) integrated sensing and communication (ISAC) systems with periodic sensing. Such maneuvers can invalidate the assumed motion model...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "radar_militar"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 58,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "A Knowledge-Based Framework for Topology-Aware Security Assurance in Mobile Networks",
-      "link": "https://arxiv.org/abs/2612.48555",
-      "summary": "arXiv:2612.48555v1 Announce Type: new Abstract: Modern mobile networks span multiple generations, network domains, and signaling protocols, making asset discovery and security assurance increasingly challenging. This paper presents a knowledge-based framework integrating telecom asset discovery, security control...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 57,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "UnifSrv: AP Selection for Achieving Uniformly Good Performance of CF-mMIMO in Realistic Urban Networks",
-      "link": "https://arxiv.org/abs/2602.06780",
-      "summary": "arXiv:2602.06780v3 Announce Type: replace Abstract: Under the ideal assumption of uniform propagation, cell-free massive MIMO (CF-mMIMO) provides uniformly high throughput over the network by effectively surrounding each user with its serving access point (AP) set. However, in realistic non-uniform urban propagation...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "moveis",
-        "antenas"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 57,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Toward Resilient Network Security: A Deep Learning Approach to Predicting DDoS-Induced Server Downtime",
-      "link": "https://arxiv.org/abs/2612.47364",
-      "summary": "arXiv:2612.47364v1 Announce Type: cross Abstract: Distributed Denial-of-Service (DDoS) attacks can overwhelm servers with malicious traffic and cause sudden downtime that is difficult to anticipate with conventional monitoring. We propose a deep learning framework that identifies, from short windows of server and...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 56,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "RLNC vs Reed-Solomon in Satellite Channels: Crossover Analysis and the Bridging Property",
-      "link": "https://arxiv.org/abs/2610.35649",
-      "summary": "arXiv:2610.35649v2 Announce Type: replace Abstract: Satellite links provide connectivity in remote areas and are expected to be pivotal in 6G networks, where high round-trip times and packet loss make forward error correction essential. We compare Reed-Solomon (RS) coding, Random Linear Network Coding (RLNC) and an...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "moveis",
-        "satelite"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 52,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Confidence Gated LLM Scheduling With Estimated Digital Twins for RIS Assisted LEO Downlinks",
-      "link": "https://arxiv.org/abs/2612.48397",
-      "summary": "arXiv:2612.48397v1 Announce Type: new Abstract: Scheduling a reconfigurable intelligent surface (RIS) for a low-Earth-orbit satellite pass requires choosing codewords before their rates are known. An estimated digital twin (DT) combines satellite ephemeris, array physics, and feedback from deployed codewords to...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "antenas",
-        "satelite"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 51,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
-      "link": "https://arxiv.org/abs/2612.49141",
-      "summary": "arXiv:2612.49141v1 Announce Type: cross Abstract: Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "moveis"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 51,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Density-Delay Scaling of Competing-Branch Depth in Longest-Chain Networks",
-      "link": "https://arxiv.org/abs/2603.26758",
-      "summary": "arXiv:2603.26758v3 Announce Type: replace-cross Abstract: We study selected-tip disagreement in an honest longest-chain network with bounded communication delays. Using the lowest common ancestor, we separate same-chain propagation lag from competing-branch depth. Regenerative analysis gives an almost-sure long-run...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 51,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "From Similarity to Feasibility: Diffusion-Refined Retrieval-Augmented Generation for Distribution Network Operation",
-      "link": "https://arxiv.org/abs/2607.15809",
-      "summary": "arXiv:2607.15809v2 Announce Type: replace Abstract: Rapidly varying distributed energy resources pose challenges to efficient and generalizable distribution network optimization. This paper introduces GridRAG, a retrieval-augmented framework that transforms optimization into a ``retrieve-and-refine'' paradigm. GridRAG...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 51,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "A General Formula for Quantum Capacity of Quantum Channels via Information-Spectrum Methods",
-      "link": "https://arxiv.org/abs/2612.47504",
-      "summary": "arXiv:2612.47504v1 Announce Type: cross Abstract: We establish an information-spectrum formula for the quantum capacity of arbitrary sequences of quantum channels on separable Hilbert spaces. The result allows infinite-dimensional physical systems and applies to channels with memory and time-dependent noise without...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 50,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Smoothed OFDM: An Alternative Waveform for Sidelobe Suppression in Wideband Communications",
-      "link": "https://arxiv.org/abs/2612.47299",
-      "summary": "arXiv:2612.47299v1 Announce Type: new Abstract: In wideband orthogonal frequency division multiplexing (OFDM), the computational cost of many sidelobe suppression methods increases with the number of active subcarriers. Windowed OFDM (W-OFDM) processes only the symbol edges, but extending the roll-off interval to...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 49,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Secure Rate-Distortion-Perception: A Randomized Distributed Function Computation (RDFC) Approach for Realism",
-      "link": "https://arxiv.org/abs/2604.20245",
-      "summary": "arXiv:2604.20245v2 Announce Type: replace Abstract: We study rate-distortion-perception coding under strong secrecy of the reconstruction. For a noiseless channel, we characterize the exact region for the trade-off between communication rate, common-randomness rate, and distortion. For a discrete memoryless broadcast...",
-      "source": "arXiv cs.IT",
-      "themes": [
-        "tv"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 49,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Scalable Two-Stage Stochastic Optimal Power Flow via Separable Approximation",
-      "link": "https://arxiv.org/abs/2504.13933",
-      "summary": "arXiv:2504.13933v3 Announce Type: replace Abstract: This paper proposes a Separable Projective Approximation Routine-Optimal Power Flow (SPAR-OPF) framework for solving two-stage stochastic optimization problems in power systems. The framework utilizes a separable piecewise linear approximation of the value function...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 48,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "Silent Mixed-Record Linkage in Network Security Telemetry: Packet-Truth Evaluation of Flow and Alert Correlation Under Observability Contracts",
-      "link": "https://arxiv.org/abs/2612.48033",
-      "summary": "arXiv:2612.48033v1 Announce Type: new Abstract: Network monitoring and security operations routinely join flow-export records with intrusion-detection alerts and treat a single surviving match as a same-session label. Export interfaces leave cross-source session identity to implementations, so identifier reuse, clock...",
-      "source": "arXiv cs.NI",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 43,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
-    },
-    {
-      "title": "An Eco-Driving Approach for Connected and Automated Vehicles at Signalized Intersections Under Queue Uncertainty",
-      "link": "https://arxiv.org/abs/2612.48419",
-      "summary": "arXiv:2612.48419v1 Announce Type: new Abstract: Residual vehicle queues at signalized intersections introduce uncertain discharge delays, limiting the effectiveness of eco-driving strategies relying solely on signal phase and timing (SPaT) information. To address this challenge, this paper proposes an eco-driving...",
-      "source": "arXiv eess.SY",
-      "themes": [
-        "geral"
-      ],
-      "research": true,
-      "countries": [],
-      "relevance": 41,
-      "date": "2026-12-31T05:00:00+00:00",
-      "ts": 1798693200.0
     },
     {
       "title": "2026 Optical Networking Year in Review: Standards Milestones, Supply Bottlenecks, and AI Infrastructure Realities",
@@ -889,20 +928,6 @@
       "ts": 1798213800.0
     },
     {
-      "title": "Telecom Network News: Starlink in Panama, Nepal Telecom, Spectrum for Private Telecom Networks in Colombia",
-      "link": "https://telecomlead.com/news/telecom-network-news-starlink-in-panama-nepal-telecom-spectrum-for-private-telecom-networks-in-colombia-129228",
-      "summary": "The latest telecom network news includes announcements on Starlink in Panama, Nepal Telecom, spectrum for private telecom networks in Colombia, and others. Panama Rejects Seven of 15 Telecommunications Applications, Including Starlink Panama’s telecommunications regulator rejected seven of 15 applications submitted by...",
-      "source": "Telecom Lead",
-      "themes": [
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 55,
-      "date": "2026-12-25T06:40:10+00:00",
-      "ts": 1798180810.0
-    },
-    {
       "title": "Beyond Authentication: AI-Assisted Collusion-Aware Resource Allocation in Mobile Networks- Part I.",
       "link": "https://techblog.comsoc.org/2026/12/24/beyond-authentication-ai-assisted-collusion-aware-resource-allocation-in-mobile-networks/",
       "summary": "Subtitle: Protecting shared telecommunications resources through behavioral risk estimation and enforceable security policies. This is the first of a two part article by Sameer Ali, UOC-Tech Research Center, Universitat Oberta de Catalunya (UOC), Barcelona, Spain by Sameer Ali with Sridhar Talari, IEEE Techblog...",
@@ -930,38 +955,6 @@
       "relevance": 64,
       "date": "2026-12-24T15:00:03+00:00",
       "ts": 1798124403.0
-    },
-    {
-      "title": "Best mobile network in Tirupati and Tirumala: Jio leads 5G speed, Vodafone Idea tops call quality, BSNL struggles",
-      "link": "https://telecomlead.com/4g-lte/best-mobile-network-tirupati-tirumala-jio-airtel-vi-bsnl-2026-129223",
-      "summary": "Reliance Jio delivered the fastest 5G download speed and the best network coverage across Tirupati, Tirumala and nearby areas in Andhra Pradesh, while Vodafone Idea emerged as the leading telecom operator in 5G upload speeds, call drop rates and speech quality, according to the latest Drive Test released by the...",
-      "source": "Telecom Lead",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [
-        "in"
-      ],
-      "relevance": 58,
-      "date": "2026-12-24T12:14:27+00:00",
-      "ts": 1798114467.0
-    },
-    {
-      "title": "Best mobile network in Bhubaneswar: Jio leads 5G speed, Airtel tops coverage, Vodafone Idea excels in voice quality",
-      "link": "https://telecomlead.com/4g-lte/best-mobile-network-bhubaneswar-jio-airtel-vi-bsnl-trai-2026-129220",
-      "summary": "Reliance Jio, Bharti Airtel, Vodafone Idea and BSNL recorded significant differences in mobile network performance across Bhubaneswar and Khordha district in Odisha, according to the latest Independent Drive Test (IDT) conducted by the Telecom Regulatory Authority of India (TRAI). Reliance Jio delivered the fastest...",
-      "source": "Telecom Lead",
-      "themes": [
-        "moveis"
-      ],
-      "research": false,
-      "countries": [
-        "in"
-      ],
-      "relevance": 58,
-      "date": "2026-12-24T12:06:58+00:00",
-      "ts": 1798114018.0
     },
     {
       "title": "Spectrum Economics: Why the Winning Bid Is Only the Beginning",
@@ -1610,22 +1603,6 @@
       "relevance": 54,
       "date": "2026-11-19T13:00:03+00:00",
       "ts": 1795093203.0
-    },
-    {
-      "title": "Understand How Satellite Links Shape IoT Device Design and Testing",
-      "link": "https://content.knowledgehub.wiley.com/5g-nr-ntn-design-and-test-challenges-for-satellite-connected-iot/",
-      "summary": "How 3GPP Releases 15, 16, and 17 brought satellite access into 5G NR, NB-IoT, and eMTC. Why satellite links suit IoT devices that send small, infrequent, and delay-tolerant messages. Where non-terrestrial networks (NTN) add value, including asset tracking, agriculture, public safety, and offshore operations. How power...",
-      "source": "IEEE Spectrum (Telecom)",
-      "themes": [
-        "moveis",
-        "iot",
-        "satelite"
-      ],
-      "research": false,
-      "countries": [],
-      "relevance": 62,
-      "date": "2026-11-17T11:00:04+00:00",
-      "ts": 1794913204.0
     },
     {
       "title": "Private 5G in 2026: Nokia and Ericsson reshuffle the deck",
